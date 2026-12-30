@@ -1,0 +1,70 @@
+project:
+  name: GeoSense-Fusion
+  version: 0.4.1-real
+  seed: 42
+  timezone: UTC
+  task: future_blockage_prediction
+
+dataset:
+  raw_dir: data/raw
+  extracted_dir: data/extracted
+  interim_dir: data/interim/real_data
+  features_dir: data/features/real_data
+  processed_dir: data/processed/real_data
+  splits_dir: data/splits/real_data
+  explicit_blockage_scenarios: [16, 17, 18, 19, 20, 21, 24, 25, 26, 27, 28, 29]
+  excluded_duplicate_scenarios:
+    22: 21
+  timestamped_scenarios: [17, 18, 19, 20, 21, 24, 25, 26, 27, 28, 29]
+  multimodal_sensor_validation_scenarios: [32]
+  modalities:
+    power: [16, 17, 18, 19, 20, 21, 24, 25, 26, 27, 28, 29]
+    rgb_camera: [16, 17, 18, 19, 20, 21, 24, 25, 26, 27, 28, 29]
+    gps: [17, 18, 19, 20, 21, 24, 25, 26, 27, 28, 29]
+    lidar_2d: [24, 25, 26, 27, 28, 29]
+    lidar_3d_ply_non_blockage: [31, 32, 33, 34]
+    radar_iq_non_blockage: [9, 31, 32, 33, 34]
+
+labels:
+  horizons_seconds: [0.5, 1.0, 2.0]
+  excluded_horizons_reason: "0.1 s is shorter than the 0.111-0.200 s sampling interval of scenarios 19-29."
+  positive_rule: "raw_value > 0 -> 1 (includes 3xx multi-digit codes in s24-29)"
+  negative_rule: "raw_value == 0 -> 0"
+  invalid_rule: "raw_value < 0 or missing file -> NaN (excluded)"
+
+splits:
+  all_11_scenarios_sensor:
+    train: [17, 18, 19, 25, 26, 29]
+    val: [20, 28]
+    test: [21, 24, 27]
+  multimodal_6_scenarios:
+    train: [17, 25]
+    val: [20, 28]
+    test: [21, 24]
+
+vision:
+  detector: yolov8n
+  weights: artifacts/yolo/yolov8n.pt
+  imgsz: 320
+  batch_size: 64
+  confidence: 0.25
+  tracker: DeepSORTTracker
+
+training:
+  window_length: 10
+  batch_size: 256
+  epochs: 20
+  learning_rate: 0.0015
+  weight_decay: 0.0001
+  early_stopping_patience: 6
+  modality_dropout: 0.25
+  use_amp: true
+  use_scheduler: true
+  seeds: [0, 1, 2]
+
+handoff:
+  switch_delay_s: 0.05
+  reactive_detect_delay_s: 0.10
+  false_alarm_interruption_s: 0.01
+  cooldown_s: 0.5
+  validity_window_s: 1.5

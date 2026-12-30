@@ -1,0 +1,5 @@
+model: persistence_pow_drop
+thresholds:
+- 0.75
+- 0.6
+- 0.05

@@ -1,0 +1,150 @@
+{
+  "device": "cuda",
+  "split": {
+    "train": [
+      31,
+      33
+    ],
+    "val": [
+      34
+    ],
+    "test": [
+      32
+    ]
+  },
+  "radar_models": {
+    "radar_cfar_aoa_gru": {
+      "params": 31683,
+      "elapsed_s": 22.61,
+      "val_range_mae_m": 10.668,
+      "test_range_mae_m": 9.584,
+      "test_range_rmse_m": 11.108,
+      "test_euclid_xy_err_m": 14.472,
+      "test_range_r2": -0.0367
+    },
+    "radar_2d_cnn_single": {
+      "params": 93795,
+      "elapsed_s": 22.21,
+      "val_range_mae_m": 11.233,
+      "test_range_mae_m": 9.332,
+      "test_range_rmse_m": 11.203,
+      "test_euclid_xy_err_m": 18.66,
+      "test_range_r2": -0.0544
+    },
+    "radar_cnn_gru": {
+      "params": 81507,
+      "elapsed_s": 104.27,
+      "val_range_mae_m": 10.857,
+      "test_range_mae_m": 10.44,
+      "test_range_rmse_m": 13.416,
+      "test_euclid_xy_err_m": 15.072,
+      "test_range_r2": -0.5123
+    },
+    "radar_cnn_tcn": {
+      "params": 135587,
+      "elapsed_s": 106.19,
+      "val_range_mae_m": 12.001,
+      "test_range_mae_m": 10.129,
+      "test_range_rmse_m": 12.658,
+      "test_euclid_xy_err_m": 15.079,
+      "test_range_r2": -0.346
+    },
+    "radar_transformer_tf": {
+      "params": 150787,
+      "elapsed_s": 48.64,
+      "val_range_mae_m": 10.803,
+      "test_range_mae_m": 10.015,
+      "test_range_rmse_m": 11.55,
+      "test_euclid_xy_err_m": 29.081,
+      "test_range_r2": -0.1207
+    },
+    "radar_pointnet_gru": {
+      "params": 28531,
+      "elapsed_s": 8.08,
+      "val_range_mae_m": 10.931,
+      "test_range_mae_m": 9.737,
+      "test_range_rmse_m": 11.392,
+      "test_euclid_xy_err_m": 20.568,
+      "test_range_r2": -0.0902
+    },
+    "radar_cnn_gru_beam8_cls": {
+      "params": 81832,
+      "elapsed_s": 103.99,
+      "val_acc": 0.3402,
+      "test_beam_sector_acc": 0.1027,
+      "test_top2_sector_acc": 0.1424
+    }
+  },
+  "lidar3d_models": {
+    "lidar3d_cluster_feats_gru": {
+      "params": 30019,
+      "elapsed_s": 14.11,
+      "val_range_mae_m": 10.998,
+      "test_range_mae_m": 10.892,
+      "test_range_rmse_m": 12.797,
+      "test_euclid_xy_err_m": 18.487,
+      "test_range_r2": -0.3758
+    },
+    "lidar3d_pointnet_gru": {
+      "params": 29635,
+      "elapsed_s": 18.02,
+      "val_range_mae_m": 10.788,
+      "test_range_mae_m": 10.215,
+      "test_range_rmse_m": 11.841,
+      "test_euclid_xy_err_m": 35.509,
+      "test_range_r2": -0.1779
+    },
+    "lidar3d_pointnetpp_gru": {
+      "params": 53219,
+      "elapsed_s": 56.52,
+      "val_range_mae_m": 10.896,
+      "test_range_mae_m": 12.977,
+      "test_range_rmse_m": 15.354,
+      "test_euclid_xy_err_m": 29.876,
+      "test_range_r2": -0.9807
+    },
+    "lidar3d_dgcnn_gru": {
+      "params": 48867,
+      "elapsed_s": 56.82,
+      "val_range_mae_m": 10.757,
+      "test_range_mae_m": 10.096,
+      "test_range_rmse_m": 11.662,
+      "test_euclid_xy_err_m": 19.07,
+      "test_range_r2": -0.1427
+    },
+    "lidar3d_voxel_bev_cnn_gru": {
+      "params": 82083,
+      "elapsed_s": 66.27,
+      "val_range_mae_m": 11.755,
+      "test_range_mae_m": 9.335,
+      "test_range_rmse_m": 10.977,
+      "test_euclid_xy_err_m": 13.633,
+      "test_range_r2": -0.0123
+    },
+    "lidar3d_point_transformer_gru": {
+      "params": 92931,
+      "elapsed_s": 77.69,
+      "val_range_mae_m": 11.574,
+      "test_range_mae_m": 10.402,
+      "test_range_rmse_m": 12.019,
+      "test_euclid_xy_err_m": 42.429,
+      "test_range_r2": -0.2137
+    },
+    "lidar3d_voxel_bev_beam8_cls": {
+      "params": 82408,
+      "elapsed_s": 61.96,
+      "val_acc": 0.3402,
+      "test_beam_sector_acc": 0.1027,
+      "test_top2_sector_acc": 0.1424
+    }
+  },
+  "radar_s09_cross_domain_zero_shot_range_mae_m": 47.643,
+  "ssl_radar_lidar3d": {
+    "n_train": 3928,
+    "n_test": 1966,
+    "elapsed_s": 34.1,
+    "test_cross_modal_top1_recall_at512": 0.002,
+    "test_cross_modal_top5_recall_at512": 0.0137,
+    "test_frozen_ssl_radar_linear_probe_range_mae_m": 9.954
+  }
+}

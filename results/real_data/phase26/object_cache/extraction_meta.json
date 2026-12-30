@@ -1,0 +1,23 @@
+{
+  "weights": "artifacts/yolo/yolov8s.pt",
+  "imgsz": 416,
+  "conf": 0.2,
+  "scenarios": [
+    {
+      "scenario_id": 18,
+      "rows": 120000,
+      "boxes": 65856,
+      "elapsed_s": 578.93,
+      "fps": 207.3,
+      "ckpt_sha": "1f47a78bf100391c"
+    },
+    {
+      "scenario_id": 29,
+      "rows": 100000,
+      "boxes": 17510,
+      "elapsed_s": 453.17,
+      "fps": 220.7,
+      "ckpt_sha": "1f47a78bf100391c"
+    }
+  ]
+}

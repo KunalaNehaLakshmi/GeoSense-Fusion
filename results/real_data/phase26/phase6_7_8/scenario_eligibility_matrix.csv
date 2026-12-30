@@ -1,0 +1,13 @@
+scenario_id,rows,episodes,blocked_frames,blk_pct,rgb_frac,pwr_frac,gps_frac,lid2d_frac,p64_cached,y8s_cached,role,duplicate_note
+16,9827,150,1790,18.22,1.0,0.9994,0.0,0.0,False,False,auxiliary_no_gps (short 150-ep),"Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+17,70000,4,1449,2.07,1.0,1.0,1.0,0.0,True,True,dev_train (MM6/ALL11),"Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+18,120000,6,3802,3.17,1.0,1.0,1.0,0.0,True,False,fresh_locked_holdout (Phase26),"Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+19,160000,8,4621,2.89,1.0,1.0,1.0,0.0,True,False,sensor_train_no_cam_cache,"Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+20,64254,4,1759,2.74,1.0,1.0,1.0,0.0,True,True,dev_val (MM6/ALL11),"Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+21,20000,1,780,3.9,1.0,1.0,1.0,0.0,True,True,burned_test_legacy (MM6/ALL11),"Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+24,40000,2,721,1.8,1.0,1.0,1.0,1.0,True,True,burned_test_legacy (MM6/ALL11),"Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+25,78549,5,2162,2.75,1.0,1.0,1.0,1.0,True,True,dev_train (MM6/ALL11),"Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+26,80000,1,2376,2.97,1.0,1.0,1.0,1.0,True,False,sensor_train_no_cam_cache,"Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+27,100000,1,2619,2.62,1.0,1.0,1.0,1.0,True,False,burned_test_legacy (MM6/ALL11),"Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+28,63824,1,1668,2.61,1.0,1.0,1.0,1.0,True,True,dev_val (MM6/ALL11),"Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+29,100000,1,2194,2.19,1.0,1.0,1.0,1.0,True,False,fresh_locked_holdout (Phase26),"Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."

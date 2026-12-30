@@ -1,0 +1,36 @@
+{
+  "binary_metrics_y1": {
+    "threshold": 0.5,
+    "accuracy": 0.7680188065823038,
+    "precision": 0.11691648822269807,
+    "recall": 0.5150943396226415,
+    "f1": 0.1905759162303665,
+    "confusion_matrix": [
+      [
+        14809,
+        4124
+      ],
+      [
+        514,
+        546
+      ]
+    ],
+    "brier": 0.2236242682001378,
+    "pr_auc": 0.40641750939407517,
+    "roc_auc": 0.6744216696613381
+  },
+  "handoff_sim": {
+    "n_events": 89,
+    "n_success": 73,
+    "n_late": 16,
+    "n_missed": 0,
+    "n_censored": 0,
+    "n_triggers": 465,
+    "false_alarms": 376,
+    "reactive_outage_s": 13.311000000000806,
+    "proactive_outage_s": 4.5600000000000005,
+    "outage_reduction_s": 8.751000000000806,
+    "outage_reduction_pct": 65.74261888663719,
+    "mean_lead_time_s": 0.29858426966309076
+  }
+}

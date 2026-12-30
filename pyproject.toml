@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geosense-fusion"
+version = "0.4.1"
+description = "Geometry-aware multimodal mmWave blockage prediction research scaffold"
+requires-python = ">=3.11,<3.13"
+
+[project.optional-dependencies]
+vision = ["ultralytics>=8.3", "torchvision>=0.17"]
+geometry = ["opencv-contrib-python>=4.9"]
+optuna = ["optuna>=3.6"]
+notebooks = ["jupyter>=1.0", "ipykernel>=6.29", "ipywidgets>=8.1", "nbformat>=5.10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

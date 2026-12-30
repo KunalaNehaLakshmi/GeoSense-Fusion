@@ -1,0 +1,238 @@
+{
+  "s31": {
+    "zip": "scenario31_new.zip",
+    "csv": "scenario31/scenario31_dev.csv",
+    "rows": 7012,
+    "n_sequences": 52,
+    "seq_len_min_med_max": [
+      66,
+      124,
+      281
+    ],
+    "dt_median_s": 0.0921,
+    "dt_p95_s": 0.1835,
+    "dist_m_min_med_max": [
+      10.81,
+      30.83,
+      84.84
+    ],
+    "speed_kmph_med_max": [
+      18.8,
+      30.82
+    ],
+    "interp_gps_pct": 6.27,
+    "max_pwr_min_p10_p50_p90_max": [
+      0.1411,
+      0.1476,
+      0.1802,
+      0.4004,
+      0.7542
+    ],
+    "corr_log10pwr_log10dist": -0.4643,
+    "n_dips_lt35pct_local_med": 0,
+    "n_dips_midseq": 0,
+    "n_dips_edge": 0,
+    "unique_beams_used": 64,
+    "has_blockage_col": false,
+    "has_direction_col": false,
+    "columns": [
+      "index",
+      "unit1_rgb",
+      "unit1_pwr_60ghz",
+      "unit1_lidar",
+      "unit1_radar",
+      "unit1_loc",
+      "unit2_loc",
+      "unit1_beam",
+      "unit1_max_pwr",
+      "time_stamp",
+      "seq_index",
+      "unit2_spd_over_grnd_kmph",
+      "unit2_num_sats",
+      "unit2_altitude",
+      "unit2_geo_sep",
+      "unit2_mode_fix_type",
+      "unit2_pdop",
+      "unit2_hdop",
+      "unit2_vdop",
+      "unit2_interpolated_position"
+    ]
+  },
+  "s32": {
+    "zip": "scenario32.zip",
+    "csv": "scenario32_dev.csv",
+    "rows": 3235,
+    "n_sequences": 15,
+    "seq_len_min_med_max": [
+      104,
+      184,
+      405
+    ],
+    "dt_median_s": 0.0917,
+    "dt_p95_s": 0.1826,
+    "dist_m_min_med_max": [
+      13.84,
+      38.55,
+      53.35
+    ],
+    "speed_kmph_med_max": [
+      10.08,
+      30.12
+    ],
+    "interp_gps_pct": 9.27,
+    "max_pwr_min_p10_p50_p90_max": [
+      0.1394,
+      0.1526,
+      0.2266,
+      0.5708,
+      0.7614
+    ],
+    "corr_log10pwr_log10dist": -0.2057,
+    "n_dips_lt35pct_local_med": 0,
+    "n_dips_midseq": 0,
+    "n_dips_edge": 0,
+    "unique_beams_used": 61,
+    "has_blockage_col": false,
+    "has_direction_col": false,
+    "columns": [
+      "index",
+      "unit1_rgb",
+      "unit1_pwr_60ghz",
+      "unit1_lidar",
+      "unit1_radar",
+      "unit1_loc",
+      "unit2_loc",
+      "unit1_beam",
+      "unit1_max_pwr",
+      "time_stamp",
+      "seq_index",
+      "unit2_spd_over_grnd_kmph",
+      "unit2_num_sats",
+      "unit2_altitude",
+      "unit2_geo_sep",
+      "unit2_mode_fix_type",
+      "unit2_pdop",
+      "unit2_hdop",
+      "unit2_vdop",
+      "unit2_interpolated_position"
+    ]
+  },
+  "s33": {
+    "zip": "scenario33.zip",
+    "csv": "scenario33_dev.csv",
+    "rows": 3981,
+    "n_sequences": 18,
+    "seq_len_min_med_max": [
+      119,
+      189,
+      399
+    ],
+    "dt_median_s": 0.0918,
+    "dt_p95_s": 0.1829,
+    "dist_m_min_med_max": [
+      9.74,
+      38.49,
+      52.25
+    ],
+    "speed_kmph_med_max": [
+      9.63,
+      21.97
+    ],
+    "interp_gps_pct": 7.59,
+    "max_pwr_min_p10_p50_p90_max": [
+      0.1519,
+      0.2221,
+      0.5724,
+      0.7433,
+      0.7944
+    ],
+    "corr_log10pwr_log10dist": -0.4725,
+    "n_dips_lt35pct_local_med": 1,
+    "n_dips_midseq": 1,
+    "n_dips_edge": 0,
+    "unique_beams_used": 63,
+    "has_blockage_col": false,
+    "has_direction_col": false,
+    "columns": [
+      "index",
+      "unit1_rgb",
+      "unit1_pwr_60ghz",
+      "unit1_lidar",
+      "unit1_radar",
+      "unit1_loc",
+      "unit2_loc",
+      "unit1_beam",
+      "unit1_max_pwr",
+      "time_stamp",
+      "seq_index",
+      "unit2_spd_over_grnd_kmph",
+      "unit2_num_sats",
+      "unit2_altitude",
+      "unit2_geo_sep",
+      "unit2_mode_fix_type",
+      "unit2_pdop",
+      "unit2_hdop",
+      "unit2_vdop",
+      "unit2_interpolated_position"
+    ]
+  },
+  "s34": {
+    "zip": "scenario34_new.zip",
+    "csv": "scenario34/scenario34.csv",
+    "rows": 4439,
+    "n_sequences": 31,
+    "seq_len_min_med_max": [
+      77,
+      130,
+      374
+    ],
+    "dt_median_s": 0.0938,
+    "dt_p95_s": 0.1834,
+    "dist_m_min_med_max": [
+      11.02,
+      30.08,
+      98.78
+    ],
+    "speed_kmph_med_max": [
+      13.96,
+      38.34
+    ],
+    "interp_gps_pct": 8.88,
+    "max_pwr_min_p10_p50_p90_max": [
+      0.1538,
+      0.3596,
+      0.6658,
+      0.7579,
+      0.8005
+    ],
+    "corr_log10pwr_log10dist": -0.5422,
+    "n_dips_lt35pct_local_med": 0,
+    "n_dips_midseq": 0,
+    "n_dips_edge": 0,
+    "unique_beams_used": 64,
+    "has_blockage_col": false,
+    "has_direction_col": false,
+    "columns": [
+      "index",
+      "unit1_rgb",
+      "unit1_pwr_60ghz",
+      "unit1_lidar",
+      "unit1_radar",
+      "unit1_loc",
+      "unit2_loc",
+      "unit1_beam",
+      "unit1_max_pwr",
+      "time_stamp",
+      "seq_index",
+      "unit2_spd_over_grnd_kmph",
+      "unit2_num_sats",
+      "unit2_altitude",
+      "unit2_geo_sep",
+      "unit2_mode_fix_type",
+      "unit2_pdop",
+      "unit2_hdop",
+      "unit2_vdop",
+      "unit2_interpolated_position"
+    ]
+  }
+}

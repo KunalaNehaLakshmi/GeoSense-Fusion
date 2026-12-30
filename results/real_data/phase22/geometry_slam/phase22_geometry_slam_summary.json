@@ -1,0 +1,269 @@
+{
+  "raw_33zip_calibration_and_motion_audit": {
+    "n_archives_checked": 33,
+    "camera_intrinsics_files_found": 0,
+    "checkerboard_images_found": 0,
+    "lidar_camera_extrinsics_files_found": 0,
+    "raw_zip_calib_keyword_hits_non_camera": [
+      {
+        "scenario_id": 6,
+        "files": "DEV[95%]/resources/annotations/labelImg/.travis.yml"
+      },
+      {
+        "scenario_id": 8,
+        "files": "DEV[95%]/unit2/GPS_data_calibrated/;DEV[95%]/unit2/GPS_data_calibrated/gps_location_0.txt;DEV[95%]/unit2/GPS_data_calibrated/gps_location_1.txt;DEV[95%]/unit2/GPS_data_calibrated/gps_location_10.txt;DEV[95%]/unit2/GPS_data_calibrated/gps_location_100.txt"
+      },
+      {
+        "scenario_id": 9,
+        "files": "scenario9_dev/unit2/GPS_data_calibrated/;scenario9_dev/unit2/GPS_data_calibrated/gps_location_0.txt;scenario9_dev/unit2/GPS_data_calibrated/gps_location_1.txt;scenario9_dev/unit2/GPS_data_calibrated/gps_location_10.txt;scenario9_dev/unit2/GPS_data_calibrated/gps_location_100.txt"
+      },
+      {
+        "scenario_id": 29,
+        "files": "unit1/create_LIDAR_mat_data.py"
+      }
+    ],
+    "unit1_gps_spans_m": [
+      {
+        "scenario_id": 1,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 2,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 3,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 4,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 5,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 6,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 7,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 8,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 9,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 10,
+        "unit1_gps_span_m": null
+      },
+      {
+        "scenario_id": 11,
+        "unit1_gps_span_m": null
+      },
+      {
+        "scenario_id": 12,
+        "unit1_gps_span_m": null
+      },
+      {
+        "scenario_id": 13,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 14,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 15,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 16,
+        "unit1_gps_span_m": null
+      },
+      {
+        "scenario_id": 17,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 18,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 19,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 20,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 21,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 22,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 23,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 24,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 25,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 26,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 27,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 28,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 29,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 31,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 32,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 33,
+        "unit1_gps_span_m": 0.0
+      },
+      {
+        "scenario_id": 34,
+        "unit1_gps_span_m": 0.0
+      }
+    ],
+    "orbslam3_availability": {
+      "installed": false,
+      "executables_checked": {
+        "ORB_SLAM3": null,
+        "mono_kitti": null,
+        "rgbd_tum": null
+      },
+      "required_external_deps": [
+        "ORB-SLAM3 C++ binary",
+        "ORBvoc.txt",
+        "Pangolin",
+        "OpenCV",
+        "Eigen3",
+        "DBoW2",
+        "g2o",
+        "calibrated settings.yaml"
+      ]
+    }
+  },
+  "synthetic_calibration_and_sfm": {
+    "provenance": "SYNTHETIC_UNIT_FIXTURE",
+    "intrinsic_calib_rms_px": 0.1826,
+    "intrinsic_fx_rel_err_pct": 0.2613,
+    "extrinsic_inliers": 37,
+    "extrinsic_reproj_rmse_px": 0.4681,
+    "extrinsic_rot_err_deg": 0.0483,
+    "extrinsic_trans_err_m": 0.0047,
+    "heldout_3d_to_2d_reproj_rmse_px": 0.0982,
+    "two_view_reproj_rmse_px": 0.2587,
+    "two_view_n_3d_points": 183,
+    "two_view_mean_depth_unc_m": 1.2731
+  },
+  "real_deepsense_epipolar_verification": {
+    "s21": {
+      "provenance": "REAL_DEEPSENSE_UNFILTERED_CAMERA",
+      "img_resolution": [
+        960,
+        540
+      ],
+      "n_matches": 452,
+      "n_epipolar_inliers": 400,
+      "median_sampson_err_px": 0.0,
+      "median_pixel_disp_px": 1.44,
+      "static_background_fraction_lt_1.5px": 0.5088
+    },
+    "s24": {
+      "provenance": "REAL_DEEPSENSE_UNFILTERED_CAMERA",
+      "img_resolution": [
+        960,
+        540
+      ],
+      "n_matches": 2194,
+      "n_epipolar_inliers": 2162,
+      "median_sampson_err_px": 0.0,
+      "median_pixel_disp_px": 0.0,
+      "static_background_fraction_lt_1.5px": 0.9758
+    },
+    "s32": {
+      "provenance": "REAL_DEEPSENSE_UNFILTERED_CAMERA",
+      "img_resolution": [
+        960,
+        540
+      ],
+      "n_matches": 746,
+      "n_epipolar_inliers": 641,
+      "median_sampson_err_px": 0.2746,
+      "median_pixel_disp_px": 1.2,
+      "static_background_fraction_lt_1.5px": 0.6542
+    }
+  },
+  "moving_camera_vo_vs_pose_graph_slam": {
+    "provenance": "SYNTHETIC_CLOSED_LOOP_BENCHMARK",
+    "n_frames": 27,
+    "vo_only": {
+      "ate_rmse_m": 0.7118,
+      "ate_mean_m": 0.629,
+      "rpe_rmse_m": 0.3596,
+      "final_drift_m": 1.4499,
+      "drift_pct_of_path": 21.9779,
+      "scale_est": 1.3894,
+      "path_length_m": 6.5972
+    },
+    "slam_before_loop_ba": {
+      "ate_rmse_m": 0.7118,
+      "ate_mean_m": 0.629,
+      "rpe_rmse_m": 0.3596,
+      "final_drift_m": 1.4499,
+      "drift_pct_of_path": 21.9779,
+      "scale_est": 1.3894,
+      "path_length_m": 6.5972
+    },
+    "slam_after_loop_ba": {
+      "ate_rmse_m": 0.4294,
+      "ate_mean_m": 0.415,
+      "rpe_rmse_m": 0.4878,
+      "final_drift_m": 0.3994,
+      "drift_pct_of_path": 6.0541,
+      "scale_est": 2.3764,
+      "path_length_m": 6.5972
+    },
+    "optimization_info": {
+      "optimized": true,
+      "n_poses": 27,
+      "n_loop_edges": 11,
+      "cost_initial": 73.47742677365329,
+      "cost_final": 0.3312601438023276
+    },
+    "n_map_points": 7410,
+    "tracking_losses": 0
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "comparison_val_only": {
+    "v1_53_feats": {
+      "n_feats": 53,
+      "val_pr_auc": 0.3458,
+      "val_roc_auc": 0.7806
+    },
+    "v2_65_feats": {
+      "n_feats": 65,
+      "val_pr_auc": 0.3996,
+      "val_roc_auc": 0.7674
+    },
+    "top30_selected": {
+      "n_feats": 30,
+      "val_pr_auc": 0.5192,
+      "val_roc_auc": 0.7828
+    }
+  },
+  "top15_features": [
+    {
+      "feature": "yolo_veh_cnt",
+      "mutual_info": 0.070227,
+      "logistic_abs_coef": 0.6143739819526672,
+      "val_perm_ap_drop": 0.235626,
+      "val_perm_ap_std": 0.003634
+    },
+    {
+      "feature": "vis_flow_edge",
+      "mutual_info": 0.065648,
+      "logistic_abs_coef": 0.44076400995254517,
+      "val_perm_ap_drop": 0.212235,
+      "val_perm_ap_std": 0.008057
+    },
+    {
+      "feature": "yolo_min_cdist",
+      "mutual_info": 0.071051,
+      "logistic_abs_coef": 0.12677699327468872,
+      "val_perm_ap_drop": 0.064555,
+      "val_perm_ap_std": 0.001993
+    },
+    {
+      "feature": "pow_std20",
+      "mutual_info": 0.005725,
+      "logistic_abs_coef": 0.2933500111103058,
+      "val_perm_ap_drop": 0.041158,
+      "val_perm_ap_std": 0.005869
+    },
+    {
+      "feature": "yolo_max_conf",
+      "mutual_info": 0.069978,
+      "logistic_abs_coef": 0.31647399067878723,
+      "val_perm_ap_drop": 0.038322,
+      "val_perm_ap_std": 0.000858
+    },
+    {
+      "feature": "pow_mean5",
+      "mutual_info": 0.00201,
+      "logistic_abs_coef": 0.957472026348114,
+      "val_perm_ap_drop": 0.030575,
+      "val_perm_ap_std": 0.001844
+    },
+    {
+      "feature": "lid_scr_angle_mean",
+      "mutual_info": 0.004633,
+      "logistic_abs_coef": 0.5002520084381104,
+      "val_perm_ap_drop": 0.024265,
+      "val_perm_ap_std": 0.001283
+    },
+    {
+      "feature": "lid_scr_n_valid",
+      "mutual_info": 0.012541,
+      "logistic_abs_coef": 0.3059689998626709,
+      "val_perm_ap_drop": 0.020897,
+      "val_perm_ap_std": 0.001739
+    },
+    {
+      "feature": "pow_d3",
+      "mutual_info": 0.011655,
+      "logistic_abs_coef": 0.08915600180625916,
+      "val_perm_ap_drop": 0.020243,
+      "val_perm_ap_std": 0.002166
+    },
+    {
+      "feature": "vis_flow_center",
+      "mutual_info": 0.025399,
+      "logistic_abs_coef": 0.332410991191864,
+      "val_perm_ap_drop": 0.017475,
+      "val_perm_ap_std": 0.001037
+    },
+    {
+      "feature": "yolo_center_area_rate",
+      "mutual_info": 0.034532,
+      "logistic_abs_coef": 0.10331500321626663,
+      "val_perm_ap_drop": 0.014893,
+      "val_perm_ap_std": 0.001363
+    },
+    {
+      "feature": "yolo_center_occ",
+      "mutual_info": 0.031652,
+      "logistic_abs_coef": 0.17766599357128143,
+      "val_perm_ap_drop": 0.013164,
+      "val_perm_ap_std": 0.000432
+    },
+    {
+      "feature": "trk_tti_norm",
+      "mutual_info": 0.024401,
+      "logistic_abs_coef": 0.02542800083756447,
+      "val_perm_ap_drop": 0.011714,
+      "val_perm_ap_std": 0.000642
+    },
+    {
+      "feature": "yolo_max_area",
+      "mutual_info": 0.063168,
+      "logistic_abs_coef": 0.38899001479148865,
+      "val_perm_ap_drop": 0.011641,
+      "val_perm_ap_std": 0.000516
+    },
+    {
+      "feature": "pwr_entropy",
+      "mutual_info": 0.016863,
+      "logistic_abs_coef": 0.42016398906707764,
+      "val_perm_ap_drop": 0.010734,
+      "val_perm_ap_std": 0.001789
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "scenario": 32,
+  "note": "Non-blockage multimodal scenario used only to validate real 3D .ply LiDAR and 4-antenna .npy Radar processing and neural encoders.",
+  "n_samples_tested": 20,
+  "device": "cuda",
+  "lidar_summary": {
+    "mean_raw_points": 18189.2,
+    "mean_filtered_points": 18122.25,
+    "mean_clusters_on_1024_subsample": 14.6,
+    "encoder_out_shape": [
+      20,
+      128
+    ],
+    "encoder_finite": true
+  },
+  "radar_summary": {
+    "iq_shape": [
+      4,
+      256,
+      250
+    ],
+    "mean_rd_peak": 3.2598817229270933,
+    "encoder_out_shape": [
+      20,
+      128
+    ],
+    "encoder_finite": true
+  }
+}

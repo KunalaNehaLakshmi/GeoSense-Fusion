@@ -1,0 +1,6011 @@
+{
+  "best_tracker_tag": "ds20",
+  "tracker_diags": {
+    "ds20": {
+      "s17": {
+        "n_frames": 70000,
+        "n_unique_tracks": 2543,
+        "mean_track_len_frames": 21.72,
+        "short_frag_le3_frac": 0.8068,
+        "zero_track_frame_frac": 0.3385
+      },
+      "s20": {
+        "n_frames": 64254,
+        "n_unique_tracks": 1777,
+        "mean_track_len_frames": 13.61,
+        "short_frag_le3_frac": 0.7458,
+        "zero_track_frame_frac": 0.6779
+      },
+      "s21": {
+        "n_frames": 20000,
+        "n_unique_tracks": 484,
+        "mean_track_len_frames": 10.5,
+        "short_frag_le3_frac": 0.843,
+        "zero_track_frame_frac": 0.7636
+      },
+      "s24": {
+        "n_frames": 40000,
+        "n_unique_tracks": 652,
+        "mean_track_len_frames": 2.49,
+        "short_frag_le3_frac": 0.8759,
+        "zero_track_frame_frac": 0.9646
+      },
+      "s25": {
+        "n_frames": 78549,
+        "n_unique_tracks": 1907,
+        "mean_track_len_frames": 2.14,
+        "short_frag_le3_frac": 0.8854,
+        "zero_track_frame_frac": 0.95
+      },
+      "s28": {
+        "n_frames": 63824,
+        "n_unique_tracks": 2200,
+        "mean_track_len_frames": 6.45,
+        "short_frag_le3_frac": 0.7223,
+        "zero_track_frame_frac": 0.8089
+      }
+    },
+    "ds25": {
+      "s17": {
+        "n_frames": 70000,
+        "n_unique_tracks": 2462,
+        "mean_track_len_frames": 18.77,
+        "short_frag_le3_frac": 0.813,
+        "zero_track_frame_frac": 0.4122
+      },
+      "s20": {
+        "n_frames": 64254,
+        "n_unique_tracks": 1653,
+        "mean_track_len_frames": 8.09,
+        "short_frag_le3_frac": 0.7647,
+        "zero_track_frame_frac": 0.8123
+      },
+      "s21": {
+        "n_frames": 20000,
+        "n_unique_tracks": 451,
+        "mean_track_len_frames": 11.08,
+        "short_frag_le3_frac": 0.8426,
+        "zero_track_frame_frac": 0.7668
+      },
+      "s24": {
+        "n_frames": 40000,
+        "n_unique_tracks": 631,
+        "mean_track_len_frames": 2.41,
+        "short_frag_le3_frac": 0.8805,
+        "zero_track_frame_frac": 0.9657
+      },
+      "s25": {
+        "n_frames": 78549,
+        "n_unique_tracks": 1865,
+        "mean_track_len_frames": 2.12,
+        "short_frag_le3_frac": 0.8926,
+        "zero_track_frame_frac": 0.9513
+      },
+      "s28": {
+        "n_frames": 63824,
+        "n_unique_tracks": 2095,
+        "mean_track_len_frames": 5.5,
+        "short_frag_le3_frac": 0.7394,
+        "zero_track_frame_frac": 0.8418
+      }
+    },
+    "bt20": {
+      "s17": {
+        "n_frames": 70000,
+        "n_unique_tracks": 1388,
+        "mean_track_len_frames": 42.73,
+        "short_frag_le3_frac": 0.5247,
+        "zero_track_frame_frac": 0.3198
+      },
+      "s20": {
+        "n_frames": 64254,
+        "n_unique_tracks": 3410,
+        "mean_track_len_frames": 10.5,
+        "short_frag_le3_frac": 0.6156,
+        "zero_track_frame_frac": 0.5902
+      },
+      "s21": {
+        "n_frames": 20000,
+        "n_unique_tracks": 1279,
+        "mean_track_len_frames": 7.28,
+        "short_frag_le3_frac": 0.717,
+        "zero_track_frame_frac": 0.6369
+      },
+      "s24": {
+        "n_frames": 40000,
+        "n_unique_tracks": 728,
+        "mean_track_len_frames": 5.01,
+        "short_frag_le3_frac": 0.685,
+        "zero_track_frame_frac": 0.923
+      },
+      "s25": {
+        "n_frames": 78549,
+        "n_unique_tracks": 1985,
+        "mean_track_len_frames": 4.82,
+        "short_frag_le3_frac": 0.6774,
+        "zero_track_frame_frac": 0.8921
+      },
+      "s28": {
+        "n_frames": 63824,
+        "n_unique_tracks": 1815,
+        "mean_track_len_frames": 10.03,
+        "short_frag_le3_frac": 0.5559,
+        "zero_track_frame_frac": 0.7694
+      }
+    }
+  },
+  "tracker_downstream_bench": {
+    "ds20": {
+      "name": "trk_cmp_ds20",
+      "T": 10,
+      "seed": 0,
+      "val_mean_pr": 0.5871,
+      "val_y1_pr": 0.625,
+      "val_metrics": {
+        "y_0.5": {
+          "n": 118009,
+          "pos": 3196,
+          "base_rate": 0.027083,
+          "threshold": 0.25,
+          "pr_auc": 0.6618,
+          "roc_auc": 0.9102,
+          "precision": 0.6602,
+          "recall": 0.6552,
+          "f1": 0.6577,
+          "accuracy": 0.9815,
+          "always_no_accuracy": 0.9729,
+          "ece": 0.0043,
+          "brier": 0.014,
+          "confusion_matrix": {
+            "tn": 113735,
+            "fp": 1078,
+            "fn": 1102,
+            "tp": 2094
+          }
+        },
+        "y_1": {
+          "n": 117994,
+          "pos": 7156,
+          "base_rate": 0.060647,
+          "threshold": 0.25,
+          "pr_auc": 0.625,
+          "roc_auc": 0.8195,
+          "precision": 0.7297,
+          "recall": 0.6026,
+          "f1": 0.6601,
+          "accuracy": 0.9624,
+          "always_no_accuracy": 0.9394,
+          "ece": 0.0073,
+          "brier": 0.0315,
+          "confusion_matrix": {
+            "tn": 109241,
+            "fp": 1597,
+            "fn": 2844,
+            "tp": 4312
+          }
+        },
+        "y_2": {
+          "n": 117961,
+          "pos": 14023,
+          "base_rate": 0.118878,
+          "threshold": 0.25,
+          "pr_auc": 0.4746,
+          "roc_auc": 0.6777,
+          "precision": 0.7042,
+          "recall": 0.377,
+          "f1": 0.4911,
+          "accuracy": 0.9071,
+          "always_no_accuracy": 0.8811,
+          "ece": 0.0063,
+          "brier": 0.0783,
+          "confusion_matrix": {
+            "tn": 101717,
+            "fp": 2221,
+            "fn": 8736,
+            "tp": 5287
+          }
+        }
+      },
+      "test_metrics": {
+        "y_0.5": {
+          "n": 58464,
+          "pos": 1429,
+          "base_rate": 0.024442,
+          "threshold": 0.25,
+          "pr_auc": 0.7326,
+          "roc_auc": 0.933,
+          "precision": 0.7068,
+          "recall": 0.6732,
+          "f1": 0.6896,
+          "accuracy": 0.9852,
+          "always_no_accuracy": 0.9756,
+          "ece": 0.0051,
+          "brier": 0.011,
+          "confusion_matrix": {
+            "tn": 56636,
+            "fp": 399,
+            "fn": 467,
+            "tp": 962
+          }
+        },
+        "y_1": {
+          "n": 58454,
+          "pos": 3155,
+          "base_rate": 0.053974,
+          "threshold": 0.25,
+          "pr_auc": 0.6805,
+          "roc_auc": 0.8424,
+          "precision": 0.7888,
+          "recall": 0.632,
+          "f1": 0.7017,
+          "accuracy": 0.971,
+          "always_no_accuracy": 0.946,
+          "ece": 0.0139,
+          "brier": 0.0252,
+          "confusion_matrix": {
+            "tn": 54765,
+            "fp": 534,
+            "fn": 1161,
+            "tp": 1994
+          }
+        },
+        "y_2": {
+          "n": 58431,
+          "pos": 6245,
+          "base_rate": 0.106878,
+          "threshold": 0.25,
+          "pr_auc": 0.5216,
+          "roc_auc": 0.7065,
+          "precision": 0.8224,
+          "recall": 0.4013,
+          "f1": 0.5394,
+          "accuracy": 0.9268,
+          "always_no_accuracy": 0.8931,
+          "ece": 0.0232,
+          "brier": 0.0664,
+          "confusion_matrix": {
+            "tn": 51645,
+            "fp": 541,
+            "fn": 3739,
+            "tp": 2506
+          }
+        }
+      },
+      "test_y1_ci95": {
+        "point": 0.6805,
+        "mean": 0.6805,
+        "std": 0.011,
+        "ci95": [
+          0.6545,
+          0.6987
+        ],
+        "n_blocks": 21,
+        "n_boot": 300
+      },
+      "recall_at_fa": {
+        "fa_le_2_per_min": {
+          "target_fa_per_min": 2.0,
+          "attainable": true,
+          "threshold": 0.758,
+          "fa_per_min": 1.859,
+          "frame_recall": 0.4114,
+          "event_recall": 0.735,
+          "handoff_success_rate": 0.735,
+          "outage_reduction_pct": 70.14
+        },
+        "fa_le_6_per_min": {
+          "target_fa_per_min": 6.0,
+          "attainable": true,
+          "threshold": 0.201,
+          "fa_per_min": 5.304,
+          "frame_recall": 0.6577,
+          "event_recall": 0.882,
+          "handoff_success_rate": 0.882,
+          "outage_reduction_pct": 78.69
+        }
+      },
+      "lead_time_4b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.8118,
+          "n_events_covered": 516,
+          "event_recall": 0.8411
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.4913,
+          "n_events_covered": 498,
+          "event_recall": 0.6245
+        },
+        "1-1.5s": {
+          "n_frames": 1448,
+          "frame_recall": 0.1388,
+          "n_events_covered": 482,
+          "event_recall": 0.251
+        },
+        "1.5-2s": {
+          "n_frames": 1643,
+          "frame_recall": 0.0396,
+          "n_events_covered": 463,
+          "event_recall": 0.0713
+        }
+      },
+      "lead_time_3b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.8118,
+          "n_events_covered": 516,
+          "event_recall": 0.8411
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.4913,
+          "n_events_covered": 498,
+          "event_recall": 0.6245
+        },
+        "1-2s": {
+          "n_frames": 3091,
+          "frame_recall": 0.0861,
+          "n_events_covered": 483,
+          "event_recall": 0.2567
+        }
+      },
+      "handoff_test": {
+        "n_events": 517,
+        "n_success": 444,
+        "n_late": 0,
+        "n_missed": 73,
+        "n_censored": 0,
+        "false_alarms": 486,
+        "duration_min": 138.772,
+        "fa_per_min": 3.502,
+        "success_rate": 0.8588,
+        "detection_rate": 0.8588,
+        "outage_reduction_pct": 79.59
+      },
+      "val_handoff_thr": 0.4,
+      "ckpt": "results/real_data/phase26/phase2_3_4/trk_cmp_ds20_T10_s0.pt",
+      "elapsed_s": 163.2
+    },
+    "ds25": {
+      "name": "trk_cmp_ds25",
+      "T": 10,
+      "seed": 0,
+      "val_mean_pr": 0.5808,
+      "val_y1_pr": 0.6157,
+      "val_metrics": {
+        "y_0.5": {
+          "n": 118009,
+          "pos": 3196,
+          "base_rate": 0.027083,
+          "threshold": 0.2,
+          "pr_auc": 0.6566,
+          "roc_auc": 0.9136,
+          "precision": 0.6622,
+          "recall": 0.6558,
+          "f1": 0.659,
+          "accuracy": 0.9816,
+          "always_no_accuracy": 0.9729,
+          "ece": 0.0087,
+          "brier": 0.0148,
+          "confusion_matrix": {
+            "tn": 113744,
+            "fp": 1069,
+            "fn": 1100,
+            "tp": 2096
+          }
+        },
+        "y_1": {
+          "n": 117994,
+          "pos": 7156,
+          "base_rate": 0.060647,
+          "threshold": 0.2,
+          "pr_auc": 0.6157,
+          "roc_auc": 0.8261,
+          "precision": 0.7247,
+          "recall": 0.6228,
+          "f1": 0.6699,
+          "accuracy": 0.9628,
+          "always_no_accuracy": 0.9394,
+          "ece": 0.011,
+          "brier": 0.0322,
+          "confusion_matrix": {
+            "tn": 109145,
+            "fp": 1693,
+            "fn": 2699,
+            "tp": 4457
+          }
+        },
+        "y_2": {
+          "n": 117961,
+          "pos": 14023,
+          "base_rate": 0.118878,
+          "threshold": 0.2,
+          "pr_auc": 0.4701,
+          "roc_auc": 0.6822,
+          "precision": 0.7397,
+          "recall": 0.3857,
+          "f1": 0.507,
+          "accuracy": 0.9108,
+          "always_no_accuracy": 0.8811,
+          "ece": 0.0113,
+          "brier": 0.078,
+          "confusion_matrix": {
+            "tn": 102035,
+            "fp": 1903,
+            "fn": 8615,
+            "tp": 5408
+          }
+        }
+      },
+      "test_metrics": {
+        "y_0.5": {
+          "n": 58464,
+          "pos": 1429,
+          "base_rate": 0.024442,
+          "threshold": 0.2,
+          "pr_auc": 0.7574,
+          "roc_auc": 0.9335,
+          "precision": 0.7598,
+          "recall": 0.6816,
+          "f1": 0.7186,
+          "accuracy": 0.9869,
+          "always_no_accuracy": 0.9756,
+          "ece": 0.0084,
+          "brier": 0.0111,
+          "confusion_matrix": {
+            "tn": 56727,
+            "fp": 308,
+            "fn": 455,
+            "tp": 974
+          }
+        },
+        "y_1": {
+          "n": 58454,
+          "pos": 3155,
+          "base_rate": 0.053974,
+          "threshold": 0.2,
+          "pr_auc": 0.6955,
+          "roc_auc": 0.8471,
+          "precision": 0.8236,
+          "recall": 0.6539,
+          "f1": 0.729,
+          "accuracy": 0.9738,
+          "always_no_accuracy": 0.946,
+          "ece": 0.0153,
+          "brier": 0.0249,
+          "confusion_matrix": {
+            "tn": 54857,
+            "fp": 442,
+            "fn": 1092,
+            "tp": 2063
+          }
+        },
+        "y_2": {
+          "n": 58431,
+          "pos": 6245,
+          "base_rate": 0.106878,
+          "threshold": 0.2,
+          "pr_auc": 0.5222,
+          "roc_auc": 0.7032,
+          "precision": 0.8732,
+          "recall": 0.4002,
+          "f1": 0.5488,
+          "accuracy": 0.9297,
+          "always_no_accuracy": 0.8931,
+          "ece": 0.0244,
+          "brier": 0.0659,
+          "confusion_matrix": {
+            "tn": 51823,
+            "fp": 363,
+            "fn": 3746,
+            "tp": 2499
+          }
+        }
+      },
+      "test_y1_ci95": {
+        "point": 0.6955,
+        "mean": 0.6953,
+        "std": 0.0111,
+        "ci95": [
+          0.6729,
+          0.7149
+        ],
+        "n_blocks": 21,
+        "n_boot": 300
+      },
+      "recall_at_fa": {
+        "fa_le_2_per_min": {
+          "target_fa_per_min": 2.0,
+          "attainable": true,
+          "threshold": 0.656,
+          "fa_per_min": 1.996,
+          "frame_recall": 0.4257,
+          "event_recall": 0.7776,
+          "handoff_success_rate": 0.7776,
+          "outage_reduction_pct": 74.16
+        },
+        "fa_le_6_per_min": {
+          "target_fa_per_min": 6.0,
+          "attainable": true,
+          "threshold": 0.151,
+          "fa_per_min": 4.641,
+          "frame_recall": 0.6662,
+          "event_recall": 0.882,
+          "handoff_success_rate": 0.882,
+          "outage_reduction_pct": 79.88
+        }
+      },
+      "lead_time_4b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.8041,
+          "n_events_covered": 516,
+          "event_recall": 0.8256
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.4681,
+          "n_events_covered": 498,
+          "event_recall": 0.6165
+        },
+        "1-1.5s": {
+          "n_frames": 1448,
+          "frame_recall": 0.1202,
+          "n_events_covered": 482,
+          "event_recall": 0.222
+        },
+        "1.5-2s": {
+          "n_frames": 1643,
+          "frame_recall": 0.0298,
+          "n_events_covered": 463,
+          "event_recall": 0.0518
+        }
+      },
+      "lead_time_3b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.8041,
+          "n_events_covered": 516,
+          "event_recall": 0.8256
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.4681,
+          "n_events_covered": 498,
+          "event_recall": 0.6165
+        },
+        "1-2s": {
+          "n_frames": 3091,
+          "frame_recall": 0.0721,
+          "n_events_covered": 483,
+          "event_recall": 0.2236
+        }
+      },
+      "handoff_test": {
+        "n_events": 517,
+        "n_success": 437,
+        "n_late": 0,
+        "n_missed": 80,
+        "n_censored": 0,
+        "false_alarms": 385,
+        "duration_min": 138.772,
+        "fa_per_min": 2.774,
+        "success_rate": 0.8453,
+        "detection_rate": 0.8453,
+        "outage_reduction_pct": 79.54
+      },
+      "val_handoff_thr": 0.45,
+      "ckpt": "results/real_data/phase26/phase2_3_4/trk_cmp_ds25_T10_s0.pt",
+      "elapsed_s": 160.08
+    },
+    "bt20": {
+      "name": "trk_cmp_bt20",
+      "T": 10,
+      "seed": 0,
+      "val_mean_pr": 0.5836,
+      "val_y1_pr": 0.6215,
+      "val_metrics": {
+        "y_0.5": {
+          "n": 118009,
+          "pos": 3196,
+          "base_rate": 0.027083,
+          "threshold": 0.2,
+          "pr_auc": 0.6459,
+          "roc_auc": 0.9129,
+          "precision": 0.5802,
+          "recall": 0.7268,
+          "f1": 0.6453,
+          "accuracy": 0.9784,
+          "always_no_accuracy": 0.9729,
+          "ece": 0.0031,
+          "brier": 0.014,
+          "confusion_matrix": {
+            "tn": 113132,
+            "fp": 1681,
+            "fn": 873,
+            "tp": 2323
+          }
+        },
+        "y_1": {
+          "n": 117994,
+          "pos": 7156,
+          "base_rate": 0.060647,
+          "threshold": 0.25,
+          "pr_auc": 0.6215,
+          "roc_auc": 0.827,
+          "precision": 0.7322,
+          "recall": 0.6585,
+          "f1": 0.6934,
+          "accuracy": 0.9647,
+          "always_no_accuracy": 0.9394,
+          "ece": 0.006,
+          "brier": 0.03,
+          "confusion_matrix": {
+            "tn": 109115,
+            "fp": 1723,
+            "fn": 2444,
+            "tp": 4712
+          }
+        },
+        "y_2": {
+          "n": 117961,
+          "pos": 14023,
+          "base_rate": 0.118878,
+          "threshold": 0.30000000000000004,
+          "pr_auc": 0.4835,
+          "roc_auc": 0.6889,
+          "precision": 0.7548,
+          "recall": 0.4098,
+          "f1": 0.5312,
+          "accuracy": 0.914,
+          "always_no_accuracy": 0.8811,
+          "ece": 0.0045,
+          "brier": 0.0752,
+          "confusion_matrix": {
+            "tn": 102071,
+            "fp": 1867,
+            "fn": 8276,
+            "tp": 5747
+          }
+        }
+      },
+      "test_metrics": {
+        "y_0.5": {
+          "n": 58464,
+          "pos": 1429,
+          "base_rate": 0.024442,
+          "threshold": 0.2,
+          "pr_auc": 0.7791,
+          "roc_auc": 0.9294,
+          "precision": 0.7258,
+          "recall": 0.7334,
+          "f1": 0.7296,
+          "accuracy": 0.9867,
+          "always_no_accuracy": 0.9756,
+          "ece": 0.0052,
+          "brier": 0.01,
+          "confusion_matrix": {
+            "tn": 56639,
+            "fp": 396,
+            "fn": 381,
+            "tp": 1048
+          }
+        },
+        "y_1": {
+          "n": 58454,
+          "pos": 3155,
+          "base_rate": 0.053974,
+          "threshold": 0.25,
+          "pr_auc": 0.7191,
+          "roc_auc": 0.852,
+          "precision": 0.8519,
+          "recall": 0.6802,
+          "f1": 0.7564,
+          "accuracy": 0.9764,
+          "always_no_accuracy": 0.946,
+          "ece": 0.0133,
+          "brier": 0.0224,
+          "confusion_matrix": {
+            "tn": 54926,
+            "fp": 373,
+            "fn": 1009,
+            "tp": 2146
+          }
+        },
+        "y_2": {
+          "n": 58431,
+          "pos": 6245,
+          "base_rate": 0.106878,
+          "threshold": 0.30000000000000004,
+          "pr_auc": 0.5355,
+          "roc_auc": 0.7073,
+          "precision": 0.9009,
+          "recall": 0.4165,
+          "f1": 0.5696,
+          "accuracy": 0.9327,
+          "always_no_accuracy": 0.8931,
+          "ece": 0.02,
+          "brier": 0.0628,
+          "confusion_matrix": {
+            "tn": 51900,
+            "fp": 286,
+            "fn": 3644,
+            "tp": 2601
+          }
+        }
+      },
+      "test_y1_ci95": {
+        "point": 0.7191,
+        "mean": 0.719,
+        "std": 0.0113,
+        "ci95": [
+          0.6965,
+          0.7406
+        ],
+        "n_blocks": 21,
+        "n_boot": 300
+      },
+      "recall_at_fa": {
+        "fa_le_2_per_min": {
+          "target_fa_per_min": 2.0,
+          "attainable": true,
+          "threshold": 0.758,
+          "fa_per_min": 1.816,
+          "frame_recall": 0.4181,
+          "event_recall": 0.8317,
+          "handoff_success_rate": 0.8317,
+          "outage_reduction_pct": 79.9
+        },
+        "fa_le_6_per_min": {
+          "target_fa_per_min": 6.0,
+          "attainable": true,
+          "threshold": 0.201,
+          "fa_per_min": 5.376,
+          "frame_recall": 0.6919,
+          "event_recall": 0.8859,
+          "handoff_success_rate": 0.8859,
+          "outage_reduction_pct": 78.95
+        }
+      },
+      "lead_time_4b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.7922,
+          "n_events_covered": 516,
+          "event_recall": 0.8101
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.3581,
+          "n_events_covered": 498,
+          "event_recall": 0.5803
+        },
+        "1-1.5s": {
+          "n_frames": 1448,
+          "frame_recall": 0.0663,
+          "n_events_covered": 482,
+          "event_recall": 0.1349
+        },
+        "1.5-2s": {
+          "n_frames": 1643,
+          "frame_recall": 0.0116,
+          "n_events_covered": 463,
+          "event_recall": 0.0238
+        }
+      },
+      "lead_time_3b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.7922,
+          "n_events_covered": 516,
+          "event_recall": 0.8101
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.3581,
+          "n_events_covered": 498,
+          "event_recall": 0.5803
+        },
+        "1-2s": {
+          "n_frames": 3091,
+          "frame_recall": 0.0372,
+          "n_events_covered": 483,
+          "event_recall": 0.1366
+        }
+      },
+      "handoff_test": {
+        "n_events": 517,
+        "n_success": 430,
+        "n_late": 0,
+        "n_missed": 87,
+        "n_censored": 0,
+        "false_alarms": 257,
+        "duration_min": 138.772,
+        "fa_per_min": 1.852,
+        "success_rate": 0.8317,
+        "detection_rate": 0.8317,
+        "outage_reduction_pct": 79.84
+      },
+      "val_handoff_thr": 0.75,
+      "ckpt": "results/real_data/phase26/phase2_3_4/trk_cmp_bt20_T10_s0.pt",
+      "elapsed_s": 156.8
+    }
+  },
+  "arch_7_seed0": {
+    "1_frame_summary_gru": {
+      "name": "1_frame_summary_gru",
+      "T": 10,
+      "seed": 0,
+      "val_mean_pr": 0.596,
+      "val_y1_pr": 0.6354,
+      "val_metrics": {
+        "y_0.5": {
+          "n": 118009,
+          "pos": 3196,
+          "base_rate": 0.027083,
+          "threshold": 0.35,
+          "pr_auc": 0.6765,
+          "roc_auc": 0.8899,
+          "precision": 0.6598,
+          "recall": 0.6674,
+          "f1": 0.6636,
+          "accuracy": 0.9817,
+          "always_no_accuracy": 0.9729,
+          "ece": 0.0024,
+          "brier": 0.0135,
+          "confusion_matrix": {
+            "tn": 113713,
+            "fp": 1100,
+            "fn": 1063,
+            "tp": 2133
+          }
+        },
+        "y_1": {
+          "n": 117994,
+          "pos": 7156,
+          "base_rate": 0.060647,
+          "threshold": 0.4,
+          "pr_auc": 0.6354,
+          "roc_auc": 0.8135,
+          "precision": 0.7566,
+          "recall": 0.5917,
+          "f1": 0.6641,
+          "accuracy": 0.9637,
+          "always_no_accuracy": 0.9394,
+          "ece": 0.0039,
+          "brier": 0.0308,
+          "confusion_matrix": {
+            "tn": 109476,
+            "fp": 1362,
+            "fn": 2922,
+            "tp": 4234
+          }
+        },
+        "y_2": {
+          "n": 117961,
+          "pos": 14023,
+          "base_rate": 0.118878,
+          "threshold": 0.25,
+          "pr_auc": 0.476,
+          "roc_auc": 0.6851,
+          "precision": 0.7179,
+          "recall": 0.3805,
+          "f1": 0.4974,
+          "accuracy": 0.9086,
+          "always_no_accuracy": 0.8811,
+          "ece": 0.0034,
+          "brier": 0.0776,
+          "confusion_matrix": {
+            "tn": 101841,
+            "fp": 2097,
+            "fn": 8687,
+            "tp": 5336
+          }
+        }
+      },
+      "test_metrics": {
+        "y_0.5": {
+          "n": 58464,
+          "pos": 1429,
+          "base_rate": 0.024442,
+          "threshold": 0.35,
+          "pr_auc": 0.7583,
+          "roc_auc": 0.9274,
+          "precision": 0.7171,
+          "recall": 0.7061,
+          "f1": 0.7116,
+          "accuracy": 0.986,
+          "always_no_accuracy": 0.9756,
+          "ece": 0.0064,
+          "brier": 0.0107,
+          "confusion_matrix": {
+            "tn": 56637,
+            "fp": 398,
+            "fn": 420,
+            "tp": 1009
+          }
+        },
+        "y_1": {
+          "n": 58454,
+          "pos": 3155,
+          "base_rate": 0.053974,
+          "threshold": 0.4,
+          "pr_auc": 0.6979,
+          "roc_auc": 0.8416,
+          "precision": 0.8261,
+          "recall": 0.6384,
+          "f1": 0.7202,
+          "accuracy": 0.9732,
+          "always_no_accuracy": 0.946,
+          "ece": 0.0107,
+          "brier": 0.0239,
+          "confusion_matrix": {
+            "tn": 54875,
+            "fp": 424,
+            "fn": 1141,
+            "tp": 2014
+          }
+        },
+        "y_2": {
+          "n": 58431,
+          "pos": 6245,
+          "base_rate": 0.106878,
+          "threshold": 0.25,
+          "pr_auc": 0.531,
+          "roc_auc": 0.7191,
+          "precision": 0.8121,
+          "recall": 0.3979,
+          "f1": 0.5341,
+          "accuracy": 0.9258,
+          "always_no_accuracy": 0.8931,
+          "ece": 0.0186,
+          "brier": 0.065,
+          "confusion_matrix": {
+            "tn": 51611,
+            "fp": 575,
+            "fn": 3760,
+            "tp": 2485
+          }
+        }
+      },
+      "test_y1_ci95": {
+        "point": 0.6979,
+        "mean": 0.6978,
+        "std": 0.0129,
+        "ci95": [
+          0.6731,
+          0.72
+        ],
+        "n_blocks": 21,
+        "n_boot": 300
+      },
+      "recall_at_fa": {
+        "fa_le_2_per_min": {
+          "target_fa_per_min": 2.0,
+          "attainable": true,
+          "threshold": 0.808,
+          "fa_per_min": 1.578,
+          "frame_recall": 0.3861,
+          "event_recall": 0.7331,
+          "handoff_success_rate": 0.7331,
+          "outage_reduction_pct": 70.45
+        },
+        "fa_le_6_per_min": {
+          "target_fa_per_min": 6.0,
+          "attainable": true,
+          "threshold": 0.201,
+          "fa_per_min": 5.354,
+          "frame_recall": 0.6628,
+          "event_recall": 0.8743,
+          "handoff_success_rate": 0.8743,
+          "outage_reduction_pct": 77.82
+        }
+      },
+      "lead_time_4b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.8328,
+          "n_events_covered": 516,
+          "event_recall": 0.843
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.5278,
+          "n_events_covered": 498,
+          "event_recall": 0.6627
+        },
+        "1-1.5s": {
+          "n_frames": 1448,
+          "frame_recall": 0.1644,
+          "n_events_covered": 482,
+          "event_recall": 0.278
+        },
+        "1.5-2s": {
+          "n_frames": 1643,
+          "frame_recall": 0.059,
+          "n_events_covered": 463,
+          "event_recall": 0.0821
+        }
+      },
+      "lead_time_3b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.8328,
+          "n_events_covered": 516,
+          "event_recall": 0.843
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.5278,
+          "n_events_covered": 498,
+          "event_recall": 0.6627
+        },
+        "1-2s": {
+          "n_frames": 3091,
+          "frame_recall": 0.1084,
+          "n_events_covered": 483,
+          "event_recall": 0.2816
+        }
+      },
+      "handoff_test": {
+        "n_events": 517,
+        "n_success": 443,
+        "n_late": 0,
+        "n_missed": 74,
+        "n_censored": 0,
+        "false_alarms": 560,
+        "duration_min": 138.772,
+        "fa_per_min": 4.035,
+        "success_rate": 0.8569,
+        "detection_rate": 0.8569,
+        "outage_reduction_pct": 78.44
+      },
+      "val_handoff_thr": 0.35,
+      "ckpt": "results/real_data/phase26/phase2_3_4/1_frame_summary_gru_T10_s0.pt",
+      "elapsed_s": 141.46
+    },
+    "2_per_obj_gru": {
+      "name": "2_per_obj_gru",
+      "T": 10,
+      "seed": 0,
+      "val_mean_pr": 0.4901,
+      "val_y1_pr": 0.5041,
+      "val_metrics": {
+        "y_0.5": {
+          "n": 118009,
+          "pos": 3196,
+          "base_rate": 0.027083,
+          "threshold": 0.15000000000000002,
+          "pr_auc": 0.5423,
+          "roc_auc": 0.8993,
+          "precision": 0.4792,
+          "recall": 0.6568,
+          "f1": 0.5541,
+          "accuracy": 0.9714,
+          "always_no_accuracy": 0.9729,
+          "ece": 0.0056,
+          "brier": 0.0172,
+          "confusion_matrix": {
+            "tn": 112532,
+            "fp": 2281,
+            "fn": 1097,
+            "tp": 2099
+          }
+        },
+        "y_1": {
+          "n": 117994,
+          "pos": 7156,
+          "base_rate": 0.060647,
+          "threshold": 0.2,
+          "pr_auc": 0.5041,
+          "roc_auc": 0.8091,
+          "precision": 0.5394,
+          "recall": 0.6013,
+          "f1": 0.5687,
+          "accuracy": 0.9447,
+          "always_no_accuracy": 0.9394,
+          "ece": 0.0129,
+          "brier": 0.0393,
+          "confusion_matrix": {
+            "tn": 107163,
+            "fp": 3675,
+            "fn": 2853,
+            "tp": 4303
+          }
+        },
+        "y_2": {
+          "n": 117961,
+          "pos": 14023,
+          "base_rate": 0.118878,
+          "threshold": 0.2,
+          "pr_auc": 0.4239,
+          "roc_auc": 0.6888,
+          "precision": 0.5558,
+          "recall": 0.4025,
+          "f1": 0.4669,
+          "accuracy": 0.8907,
+          "always_no_accuracy": 0.8811,
+          "ece": 0.0136,
+          "brier": 0.085,
+          "confusion_matrix": {
+            "tn": 99428,
+            "fp": 4510,
+            "fn": 8379,
+            "tp": 5644
+          }
+        }
+      },
+      "test_metrics": {
+        "y_0.5": {
+          "n": 58464,
+          "pos": 1429,
+          "base_rate": 0.024442,
+          "threshold": 0.15000000000000002,
+          "pr_auc": 0.6172,
+          "roc_auc": 0.9302,
+          "precision": 0.4857,
+          "recall": 0.69,
+          "f1": 0.5701,
+          "accuracy": 0.9746,
+          "always_no_accuracy": 0.9756,
+          "ece": 0.0056,
+          "brier": 0.014,
+          "confusion_matrix": {
+            "tn": 55991,
+            "fp": 1044,
+            "fn": 443,
+            "tp": 986
+          }
+        },
+        "y_1": {
+          "n": 58454,
+          "pos": 3155,
+          "base_rate": 0.053974,
+          "threshold": 0.2,
+          "pr_auc": 0.5779,
+          "roc_auc": 0.8594,
+          "precision": 0.5688,
+          "recall": 0.6276,
+          "f1": 0.5967,
+          "accuracy": 0.9542,
+          "always_no_accuracy": 0.946,
+          "ece": 0.0182,
+          "brier": 0.0321,
+          "confusion_matrix": {
+            "tn": 53798,
+            "fp": 1501,
+            "fn": 1175,
+            "tp": 1980
+          }
+        },
+        "y_2": {
+          "n": 58431,
+          "pos": 6245,
+          "base_rate": 0.106878,
+          "threshold": 0.2,
+          "pr_auc": 0.4709,
+          "roc_auc": 0.7326,
+          "precision": 0.5885,
+          "recall": 0.4295,
+          "f1": 0.4966,
+          "accuracy": 0.9069,
+          "always_no_accuracy": 0.8931,
+          "ece": 0.0294,
+          "brier": 0.0737,
+          "confusion_matrix": {
+            "tn": 50311,
+            "fp": 1875,
+            "fn": 3563,
+            "tp": 2682
+          }
+        }
+      },
+      "test_y1_ci95": {
+        "point": 0.5779,
+        "mean": 0.5798,
+        "std": 0.0162,
+        "ci95": [
+          0.5471,
+          0.611
+        ],
+        "n_blocks": 21,
+        "n_boot": 300
+      },
+      "recall_at_fa": {
+        "fa_le_2_per_min": {
+          "target_fa_per_min": 2.0,
+          "attainable": true,
+          "threshold": 0.606,
+          "fa_per_min": 1.758,
+          "frame_recall": 0.2288,
+          "event_recall": 0.7427,
+          "handoff_success_rate": 0.7427,
+          "outage_reduction_pct": 71.1
+        },
+        "fa_le_6_per_min": {
+          "target_fa_per_min": 6.0,
+          "attainable": true,
+          "threshold": 0.353,
+          "fa_per_min": 5.995,
+          "frame_recall": 0.5084,
+          "event_recall": 0.8104,
+          "handoff_success_rate": 0.8104,
+          "outage_reduction_pct": 70.29
+        }
+      },
+      "lead_time_4b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.6235,
+          "n_events_covered": 516,
+          "event_recall": 0.7461
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.4079,
+          "n_events_covered": 498,
+          "event_recall": 0.6004
+        },
+        "1-1.5s": {
+          "n_frames": 1448,
+          "frame_recall": 0.1091,
+          "n_events_covered": 482,
+          "event_recall": 0.2075
+        },
+        "1.5-2s": {
+          "n_frames": 1643,
+          "frame_recall": 0.0438,
+          "n_events_covered": 463,
+          "event_recall": 0.0929
+        }
+      },
+      "lead_time_3b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.6235,
+          "n_events_covered": 516,
+          "event_recall": 0.7461
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.4079,
+          "n_events_covered": 498,
+          "event_recall": 0.6004
+        },
+        "1-2s": {
+          "n_frames": 3091,
+          "frame_recall": 0.0744,
+          "n_events_covered": 483,
+          "event_recall": 0.2402
+        }
+      },
+      "handoff_test": {
+        "n_events": 517,
+        "n_success": 410,
+        "n_late": 0,
+        "n_missed": 107,
+        "n_censored": 0,
+        "false_alarms": 629,
+        "duration_min": 138.772,
+        "fa_per_min": 4.533,
+        "success_rate": 0.793,
+        "detection_rate": 0.793,
+        "outage_reduction_pct": 71.16
+      },
+      "val_handoff_thr": 0.45,
+      "ckpt": "results/real_data/phase26/phase2_3_4/2_per_obj_gru_T10_s0.pt",
+      "elapsed_s": 176.66
+    },
+    "3_per_obj_causal_tcn": {
+      "name": "3_per_obj_causal_tcn",
+      "T": 10,
+      "seed": 0,
+      "val_mean_pr": 0.4901,
+      "val_y1_pr": 0.5031,
+      "val_metrics": {
+        "y_0.5": {
+          "n": 118009,
+          "pos": 3196,
+          "base_rate": 0.027083,
+          "threshold": 0.15000000000000002,
+          "pr_auc": 0.5444,
+          "roc_auc": 0.9169,
+          "precision": 0.486,
+          "recall": 0.6539,
+          "f1": 0.5576,
+          "accuracy": 0.9719,
+          "always_no_accuracy": 0.9729,
+          "ece": 0.0061,
+          "brier": 0.0173,
+          "confusion_matrix": {
+            "tn": 112603,
+            "fp": 2210,
+            "fn": 1106,
+            "tp": 2090
+          }
+        },
+        "y_1": {
+          "n": 117994,
+          "pos": 7156,
+          "base_rate": 0.060647,
+          "threshold": 0.2,
+          "pr_auc": 0.5031,
+          "roc_auc": 0.8107,
+          "precision": 0.5524,
+          "recall": 0.5875,
+          "f1": 0.5694,
+          "accuracy": 0.9461,
+          "always_no_accuracy": 0.9394,
+          "ece": 0.0153,
+          "brier": 0.0398,
+          "confusion_matrix": {
+            "tn": 107431,
+            "fp": 3407,
+            "fn": 2952,
+            "tp": 4204
+          }
+        },
+        "y_2": {
+          "n": 117961,
+          "pos": 14023,
+          "base_rate": 0.118878,
+          "threshold": 0.2,
+          "pr_auc": 0.4228,
+          "roc_auc": 0.6893,
+          "precision": 0.5585,
+          "recall": 0.3991,
+          "f1": 0.4655,
+          "accuracy": 0.8911,
+          "always_no_accuracy": 0.8811,
+          "ece": 0.0145,
+          "brier": 0.0851,
+          "confusion_matrix": {
+            "tn": 99515,
+            "fp": 4423,
+            "fn": 8427,
+            "tp": 5596
+          }
+        }
+      },
+      "test_metrics": {
+        "y_0.5": {
+          "n": 58464,
+          "pos": 1429,
+          "base_rate": 0.024442,
+          "threshold": 0.15000000000000002,
+          "pr_auc": 0.6084,
+          "roc_auc": 0.9353,
+          "precision": 0.5105,
+          "recall": 0.6816,
+          "f1": 0.5838,
+          "accuracy": 0.9762,
+          "always_no_accuracy": 0.9756,
+          "ece": 0.0056,
+          "brier": 0.0142,
+          "confusion_matrix": {
+            "tn": 56101,
+            "fp": 934,
+            "fn": 455,
+            "tp": 974
+          }
+        },
+        "y_1": {
+          "n": 58454,
+          "pos": 3155,
+          "base_rate": 0.053974,
+          "threshold": 0.2,
+          "pr_auc": 0.5719,
+          "roc_auc": 0.8606,
+          "precision": 0.5817,
+          "recall": 0.6254,
+          "f1": 0.6027,
+          "accuracy": 0.9555,
+          "always_no_accuracy": 0.946,
+          "ece": 0.019,
+          "brier": 0.0326,
+          "confusion_matrix": {
+            "tn": 53880,
+            "fp": 1419,
+            "fn": 1182,
+            "tp": 1973
+          }
+        },
+        "y_2": {
+          "n": 58431,
+          "pos": 6245,
+          "base_rate": 0.106878,
+          "threshold": 0.2,
+          "pr_auc": 0.4686,
+          "roc_auc": 0.7279,
+          "precision": 0.5906,
+          "recall": 0.4123,
+          "f1": 0.4856,
+          "accuracy": 0.9066,
+          "always_no_accuracy": 0.8931,
+          "ece": 0.0256,
+          "brier": 0.0738,
+          "confusion_matrix": {
+            "tn": 50401,
+            "fp": 1785,
+            "fn": 3670,
+            "tp": 2575
+          }
+        }
+      },
+      "test_y1_ci95": {
+        "point": 0.5719,
+        "mean": 0.5739,
+        "std": 0.0176,
+        "ci95": [
+          0.539,
+          0.606
+        ],
+        "n_blocks": 21,
+        "n_boot": 300
+      },
+      "recall_at_fa": {
+        "fa_le_2_per_min": {
+          "target_fa_per_min": 2.0,
+          "attainable": true,
+          "threshold": 0.606,
+          "fa_per_min": 1.679,
+          "frame_recall": 0.2311,
+          "event_recall": 0.7466,
+          "handoff_success_rate": 0.7466,
+          "outage_reduction_pct": 71.63
+        },
+        "fa_le_6_per_min": {
+          "target_fa_per_min": 6.0,
+          "attainable": true,
+          "threshold": 0.353,
+          "fa_per_min": 5.815,
+          "frame_recall": 0.4792,
+          "event_recall": 0.8066,
+          "handoff_success_rate": 0.8066,
+          "outage_reduction_pct": 70.22
+        }
+      },
+      "lead_time_4b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.6249,
+          "n_events_covered": 516,
+          "event_recall": 0.7384
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.3841,
+          "n_events_covered": 498,
+          "event_recall": 0.6004
+        },
+        "1-1.5s": {
+          "n_frames": 1448,
+          "frame_recall": 0.0974,
+          "n_events_covered": 482,
+          "event_recall": 0.195
+        },
+        "1.5-2s": {
+          "n_frames": 1643,
+          "frame_recall": 0.0414,
+          "n_events_covered": 463,
+          "event_recall": 0.0864
+        }
+      },
+      "lead_time_3b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.6249,
+          "n_events_covered": 516,
+          "event_recall": 0.7384
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.3841,
+          "n_events_covered": 498,
+          "event_recall": 0.6004
+        },
+        "1-2s": {
+          "n_frames": 3091,
+          "frame_recall": 0.0676,
+          "n_events_covered": 483,
+          "event_recall": 0.2215
+        }
+      },
+      "handoff_test": {
+        "n_events": 517,
+        "n_success": 411,
+        "n_late": 0,
+        "n_missed": 106,
+        "n_censored": 0,
+        "false_alarms": 599,
+        "duration_min": 138.772,
+        "fa_per_min": 4.316,
+        "success_rate": 0.795,
+        "detection_rate": 0.795,
+        "outage_reduction_pct": 71.74
+      },
+      "val_handoff_thr": 0.45,
+      "ckpt": "results/real_data/phase26/phase2_3_4/3_per_obj_causal_tcn_T10_s0.pt",
+      "elapsed_s": 193.2
+    },
+    "4_traj_transformer": {
+      "name": "4_traj_transformer",
+      "T": 10,
+      "seed": 0,
+      "val_mean_pr": 0.5072,
+      "val_y1_pr": 0.5248,
+      "val_metrics": {
+        "y_0.5": {
+          "n": 118009,
+          "pos": 3196,
+          "base_rate": 0.027083,
+          "threshold": 0.25,
+          "pr_auc": 0.5639,
+          "roc_auc": 0.9103,
+          "precision": 0.5482,
+          "recall": 0.5929,
+          "f1": 0.5697,
+          "accuracy": 0.9757,
+          "always_no_accuracy": 0.9729,
+          "ece": 0.0043,
+          "brier": 0.0163,
+          "confusion_matrix": {
+            "tn": 113251,
+            "fp": 1562,
+            "fn": 1301,
+            "tp": 1895
+          }
+        },
+        "y_1": {
+          "n": 117994,
+          "pos": 7156,
+          "base_rate": 0.060647,
+          "threshold": 0.25,
+          "pr_auc": 0.5248,
+          "roc_auc": 0.8173,
+          "precision": 0.5418,
+          "recall": 0.6135,
+          "f1": 0.5754,
+          "accuracy": 0.9451,
+          "always_no_accuracy": 0.9394,
+          "ece": 0.0068,
+          "brier": 0.0377,
+          "confusion_matrix": {
+            "tn": 107125,
+            "fp": 3713,
+            "fn": 2766,
+            "tp": 4390
+          }
+        },
+        "y_2": {
+          "n": 117961,
+          "pos": 14023,
+          "base_rate": 0.118878,
+          "threshold": 0.2,
+          "pr_auc": 0.4328,
+          "roc_auc": 0.6884,
+          "precision": 0.5317,
+          "recall": 0.4251,
+          "f1": 0.4725,
+          "accuracy": 0.8871,
+          "always_no_accuracy": 0.8811,
+          "ece": 0.0055,
+          "brier": 0.0834,
+          "confusion_matrix": {
+            "tn": 98688,
+            "fp": 5250,
+            "fn": 8062,
+            "tp": 5961
+          }
+        }
+      },
+      "test_metrics": {
+        "y_0.5": {
+          "n": 58464,
+          "pos": 1429,
+          "base_rate": 0.024442,
+          "threshold": 0.25,
+          "pr_auc": 0.6469,
+          "roc_auc": 0.9339,
+          "precision": 0.5955,
+          "recall": 0.6417,
+          "f1": 0.6177,
+          "accuracy": 0.9806,
+          "always_no_accuracy": 0.9756,
+          "ece": 0.0056,
+          "brier": 0.0134,
+          "confusion_matrix": {
+            "tn": 56412,
+            "fp": 623,
+            "fn": 512,
+            "tp": 917
+          }
+        },
+        "y_1": {
+          "n": 58454,
+          "pos": 3155,
+          "base_rate": 0.053974,
+          "threshold": 0.25,
+          "pr_auc": 0.5905,
+          "roc_auc": 0.8606,
+          "precision": 0.5756,
+          "recall": 0.683,
+          "f1": 0.6247,
+          "accuracy": 0.9557,
+          "always_no_accuracy": 0.946,
+          "ece": 0.0122,
+          "brier": 0.0306,
+          "confusion_matrix": {
+            "tn": 53710,
+            "fp": 1589,
+            "fn": 1000,
+            "tp": 2155
+          }
+        },
+        "y_2": {
+          "n": 58431,
+          "pos": 6245,
+          "base_rate": 0.106878,
+          "threshold": 0.2,
+          "pr_auc": 0.4803,
+          "roc_auc": 0.7446,
+          "precision": 0.5229,
+          "recall": 0.4484,
+          "f1": 0.4828,
+          "accuracy": 0.8973,
+          "always_no_accuracy": 0.8931,
+          "ece": 0.0215,
+          "brier": 0.0721,
+          "confusion_matrix": {
+            "tn": 49631,
+            "fp": 2555,
+            "fn": 3445,
+            "tp": 2800
+          }
+        }
+      },
+      "test_y1_ci95": {
+        "point": 0.5905,
+        "mean": 0.5922,
+        "std": 0.0141,
+        "ci95": [
+          0.5631,
+          0.6144
+        ],
+        "n_blocks": 21,
+        "n_boot": 300
+      },
+      "recall_at_fa": {
+        "fa_le_2_per_min": {
+          "target_fa_per_min": 2.0,
+          "attainable": true,
+          "threshold": 0.707,
+          "fa_per_min": 1.376,
+          "frame_recall": 0.2304,
+          "event_recall": 0.7369,
+          "handoff_success_rate": 0.7369,
+          "outage_reduction_pct": 71.2
+        },
+        "fa_le_6_per_min": {
+          "target_fa_per_min": 6.0,
+          "attainable": true,
+          "threshold": 0.454,
+          "fa_per_min": 5.527,
+          "frame_recall": 0.4815,
+          "event_recall": 0.8743,
+          "handoff_success_rate": 0.8743,
+          "outage_reduction_pct": 77.51
+        }
+      },
+      "lead_time_4b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.6613,
+          "n_events_covered": 516,
+          "event_recall": 0.7926
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.4102,
+          "n_events_covered": 498,
+          "event_recall": 0.6426
+        },
+        "1-1.5s": {
+          "n_frames": 1448,
+          "frame_recall": 0.1036,
+          "n_events_covered": 482,
+          "event_recall": 0.1888
+        },
+        "1.5-2s": {
+          "n_frames": 1643,
+          "frame_recall": 0.0463,
+          "n_events_covered": 463,
+          "event_recall": 0.0907
+        }
+      },
+      "lead_time_3b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.6613,
+          "n_events_covered": 516,
+          "event_recall": 0.7926
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.4102,
+          "n_events_covered": 498,
+          "event_recall": 0.6426
+        },
+        "1-2s": {
+          "n_frames": 3091,
+          "frame_recall": 0.0731,
+          "n_events_covered": 483,
+          "event_recall": 0.2133
+        }
+      },
+      "handoff_test": {
+        "n_events": 517,
+        "n_success": 446,
+        "n_late": 0,
+        "n_missed": 71,
+        "n_censored": 0,
+        "false_alarms": 641,
+        "duration_min": 138.772,
+        "fa_per_min": 4.619,
+        "success_rate": 0.8627,
+        "detection_rate": 0.8627,
+        "outage_reduction_pct": 77.98
+      },
+      "val_handoff_thr": 0.5,
+      "ckpt": "results/real_data/phase26/phase2_3_4/4_traj_transformer_T10_s0.pt",
+      "elapsed_s": 170.32
+    },
+    "5_object_set_temporal": {
+      "name": "5_object_set_temporal",
+      "T": 10,
+      "seed": 0,
+      "val_mean_pr": 0.592,
+      "val_y1_pr": 0.6352,
+      "val_metrics": {
+        "y_0.5": {
+          "n": 118009,
+          "pos": 3196,
+          "base_rate": 0.027083,
+          "threshold": 0.35,
+          "pr_auc": 0.6651,
+          "roc_auc": 0.8985,
+          "precision": 0.6241,
+          "recall": 0.6586,
+          "f1": 0.6409,
+          "accuracy": 0.98,
+          "always_no_accuracy": 0.9729,
+          "ece": 0.0036,
+          "brier": 0.0142,
+          "confusion_matrix": {
+            "tn": 113545,
+            "fp": 1268,
+            "fn": 1091,
+            "tp": 2105
+          }
+        },
+        "y_1": {
+          "n": 117994,
+          "pos": 7156,
+          "base_rate": 0.060647,
+          "threshold": 0.4,
+          "pr_auc": 0.6352,
+          "roc_auc": 0.8235,
+          "precision": 0.7477,
+          "recall": 0.5913,
+          "f1": 0.6603,
+          "accuracy": 0.9631,
+          "always_no_accuracy": 0.9394,
+          "ece": 0.003,
+          "brier": 0.0311,
+          "confusion_matrix": {
+            "tn": 109410,
+            "fp": 1428,
+            "fn": 2925,
+            "tp": 4231
+          }
+        },
+        "y_2": {
+          "n": 117961,
+          "pos": 14023,
+          "base_rate": 0.118878,
+          "threshold": 0.25,
+          "pr_auc": 0.4758,
+          "roc_auc": 0.6744,
+          "precision": 0.7029,
+          "recall": 0.3832,
+          "f1": 0.496,
+          "accuracy": 0.9074,
+          "always_no_accuracy": 0.8811,
+          "ece": 0.0043,
+          "brier": 0.0776,
+          "confusion_matrix": {
+            "tn": 101667,
+            "fp": 2271,
+            "fn": 8649,
+            "tp": 5374
+          }
+        }
+      },
+      "test_metrics": {
+        "y_0.5": {
+          "n": 58464,
+          "pos": 1429,
+          "base_rate": 0.024442,
+          "threshold": 0.35,
+          "pr_auc": 0.7441,
+          "roc_auc": 0.9348,
+          "precision": 0.7012,
+          "recall": 0.6865,
+          "f1": 0.6938,
+          "accuracy": 0.9852,
+          "always_no_accuracy": 0.9756,
+          "ece": 0.0043,
+          "brier": 0.0112,
+          "confusion_matrix": {
+            "tn": 56617,
+            "fp": 418,
+            "fn": 448,
+            "tp": 981
+          }
+        },
+        "y_1": {
+          "n": 58454,
+          "pos": 3155,
+          "base_rate": 0.053974,
+          "threshold": 0.4,
+          "pr_auc": 0.6998,
+          "roc_auc": 0.8536,
+          "precision": 0.8305,
+          "recall": 0.6292,
+          "f1": 0.716,
+          "accuracy": 0.9731,
+          "always_no_accuracy": 0.946,
+          "ece": 0.0105,
+          "brier": 0.0239,
+          "confusion_matrix": {
+            "tn": 54894,
+            "fp": 405,
+            "fn": 1170,
+            "tp": 1985
+          }
+        },
+        "y_2": {
+          "n": 58431,
+          "pos": 6245,
+          "base_rate": 0.106878,
+          "threshold": 0.25,
+          "pr_auc": 0.5274,
+          "roc_auc": 0.7096,
+          "precision": 0.8492,
+          "recall": 0.3968,
+          "f1": 0.5409,
+          "accuracy": 0.928,
+          "always_no_accuracy": 0.8931,
+          "ece": 0.0247,
+          "brier": 0.0654,
+          "confusion_matrix": {
+            "tn": 51746,
+            "fp": 440,
+            "fn": 3767,
+            "tp": 2478
+          }
+        }
+      },
+      "test_y1_ci95": {
+        "point": 0.6998,
+        "mean": 0.6998,
+        "std": 0.0115,
+        "ci95": [
+          0.6778,
+          0.7201
+        ],
+        "n_blocks": 21,
+        "n_boot": 300
+      },
+      "recall_at_fa": {
+        "fa_le_2_per_min": {
+          "target_fa_per_min": 2.0,
+          "attainable": true,
+          "threshold": 0.758,
+          "fa_per_min": 1.78,
+          "frame_recall": 0.4735,
+          "event_recall": 0.7737,
+          "handoff_success_rate": 0.7737,
+          "outage_reduction_pct": 74.16
+        },
+        "fa_le_6_per_min": {
+          "target_fa_per_min": 6.0,
+          "attainable": true,
+          "threshold": 0.201,
+          "fa_per_min": 5.073,
+          "frame_recall": 0.6529,
+          "event_recall": 0.8723,
+          "handoff_success_rate": 0.8723,
+          "outage_reduction_pct": 78.13
+        }
+      },
+      "lead_time_4b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.8118,
+          "n_events_covered": 516,
+          "event_recall": 0.8101
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.5075,
+          "n_events_covered": 498,
+          "event_recall": 0.6446
+        },
+        "1-1.5s": {
+          "n_frames": 1448,
+          "frame_recall": 0.1547,
+          "n_events_covered": 482,
+          "event_recall": 0.2656
+        },
+        "1.5-2s": {
+          "n_frames": 1643,
+          "frame_recall": 0.0469,
+          "n_events_covered": 463,
+          "event_recall": 0.0756
+        }
+      },
+      "lead_time_3b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.8118,
+          "n_events_covered": 516,
+          "event_recall": 0.8101
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.5075,
+          "n_events_covered": 498,
+          "event_recall": 0.6446
+        },
+        "1-2s": {
+          "n_frames": 3091,
+          "frame_recall": 0.0974,
+          "n_events_covered": 483,
+          "event_recall": 0.2754
+        }
+      },
+      "handoff_test": {
+        "n_events": 517,
+        "n_success": 430,
+        "n_late": 0,
+        "n_missed": 87,
+        "n_censored": 0,
+        "false_alarms": 452,
+        "duration_min": 138.772,
+        "fa_per_min": 3.257,
+        "success_rate": 0.8317,
+        "detection_rate": 0.8317,
+        "outage_reduction_pct": 77.32
+      },
+      "val_handoff_thr": 0.4,
+      "ckpt": "results/real_data/phase26/phase2_3_4/5_object_set_temporal_T10_s0.pt",
+      "elapsed_s": 100.07
+    },
+    "6_geom_aware_traj_tcn": {
+      "name": "6_geom_aware_traj_tcn",
+      "T": 10,
+      "seed": 0,
+      "val_mean_pr": 0.5871,
+      "val_y1_pr": 0.625,
+      "val_metrics": {
+        "y_0.5": {
+          "n": 118009,
+          "pos": 3196,
+          "base_rate": 0.027083,
+          "threshold": 0.25,
+          "pr_auc": 0.6618,
+          "roc_auc": 0.9102,
+          "precision": 0.6602,
+          "recall": 0.6552,
+          "f1": 0.6577,
+          "accuracy": 0.9815,
+          "always_no_accuracy": 0.9729,
+          "ece": 0.0043,
+          "brier": 0.014,
+          "confusion_matrix": {
+            "tn": 113735,
+            "fp": 1078,
+            "fn": 1102,
+            "tp": 2094
+          }
+        },
+        "y_1": {
+          "n": 117994,
+          "pos": 7156,
+          "base_rate": 0.060647,
+          "threshold": 0.25,
+          "pr_auc": 0.625,
+          "roc_auc": 0.8195,
+          "precision": 0.7297,
+          "recall": 0.6026,
+          "f1": 0.6601,
+          "accuracy": 0.9624,
+          "always_no_accuracy": 0.9394,
+          "ece": 0.0073,
+          "brier": 0.0315,
+          "confusion_matrix": {
+            "tn": 109241,
+            "fp": 1597,
+            "fn": 2844,
+            "tp": 4312
+          }
+        },
+        "y_2": {
+          "n": 117961,
+          "pos": 14023,
+          "base_rate": 0.118878,
+          "threshold": 0.25,
+          "pr_auc": 0.4746,
+          "roc_auc": 0.6777,
+          "precision": 0.7042,
+          "recall": 0.377,
+          "f1": 0.4911,
+          "accuracy": 0.9071,
+          "always_no_accuracy": 0.8811,
+          "ece": 0.0063,
+          "brier": 0.0783,
+          "confusion_matrix": {
+            "tn": 101717,
+            "fp": 2221,
+            "fn": 8736,
+            "tp": 5287
+          }
+        }
+      },
+      "test_metrics": {
+        "y_0.5": {
+          "n": 58464,
+          "pos": 1429,
+          "base_rate": 0.024442,
+          "threshold": 0.25,
+          "pr_auc": 0.7326,
+          "roc_auc": 0.933,
+          "precision": 0.7068,
+          "recall": 0.6732,
+          "f1": 0.6896,
+          "accuracy": 0.9852,
+          "always_no_accuracy": 0.9756,
+          "ece": 0.0051,
+          "brier": 0.011,
+          "confusion_matrix": {
+            "tn": 56636,
+            "fp": 399,
+            "fn": 467,
+            "tp": 962
+          }
+        },
+        "y_1": {
+          "n": 58454,
+          "pos": 3155,
+          "base_rate": 0.053974,
+          "threshold": 0.25,
+          "pr_auc": 0.6805,
+          "roc_auc": 0.8424,
+          "precision": 0.7888,
+          "recall": 0.632,
+          "f1": 0.7017,
+          "accuracy": 0.971,
+          "always_no_accuracy": 0.946,
+          "ece": 0.0139,
+          "brier": 0.0252,
+          "confusion_matrix": {
+            "tn": 54765,
+            "fp": 534,
+            "fn": 1161,
+            "tp": 1994
+          }
+        },
+        "y_2": {
+          "n": 58431,
+          "pos": 6245,
+          "base_rate": 0.106878,
+          "threshold": 0.25,
+          "pr_auc": 0.5216,
+          "roc_auc": 0.7065,
+          "precision": 0.8224,
+          "recall": 0.4013,
+          "f1": 0.5394,
+          "accuracy": 0.9268,
+          "always_no_accuracy": 0.8931,
+          "ece": 0.0232,
+          "brier": 0.0664,
+          "confusion_matrix": {
+            "tn": 51645,
+            "fp": 541,
+            "fn": 3739,
+            "tp": 2506
+          }
+        }
+      },
+      "test_y1_ci95": {
+        "point": 0.6805,
+        "mean": 0.6805,
+        "std": 0.011,
+        "ci95": [
+          0.6545,
+          0.6987
+        ],
+        "n_blocks": 21,
+        "n_boot": 300
+      },
+      "recall_at_fa": {
+        "fa_le_2_per_min": {
+          "target_fa_per_min": 2.0,
+          "attainable": true,
+          "threshold": 0.758,
+          "fa_per_min": 1.859,
+          "frame_recall": 0.4114,
+          "event_recall": 0.735,
+          "handoff_success_rate": 0.735,
+          "outage_reduction_pct": 70.14
+        },
+        "fa_le_6_per_min": {
+          "target_fa_per_min": 6.0,
+          "attainable": true,
+          "threshold": 0.201,
+          "fa_per_min": 5.304,
+          "frame_recall": 0.6577,
+          "event_recall": 0.882,
+          "handoff_success_rate": 0.882,
+          "outage_reduction_pct": 78.69
+        }
+      },
+      "lead_time_4b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.8118,
+          "n_events_covered": 516,
+          "event_recall": 0.8411
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.4913,
+          "n_events_covered": 498,
+          "event_recall": 0.6245
+        },
+        "1-1.5s": {
+          "n_frames": 1448,
+          "frame_recall": 0.1388,
+          "n_events_covered": 482,
+          "event_recall": 0.251
+        },
+        "1.5-2s": {
+          "n_frames": 1643,
+          "frame_recall": 0.0396,
+          "n_events_covered": 463,
+          "event_recall": 0.0713
+        }
+      },
+      "lead_time_3b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.8118,
+          "n_events_covered": 516,
+          "event_recall": 0.8411
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.4913,
+          "n_events_covered": 498,
+          "event_recall": 0.6245
+        },
+        "1-2s": {
+          "n_frames": 3091,
+          "frame_recall": 0.0861,
+          "n_events_covered": 483,
+          "event_recall": 0.2567
+        }
+      },
+      "handoff_test": {
+        "n_events": 517,
+        "n_success": 444,
+        "n_late": 0,
+        "n_missed": 73,
+        "n_censored": 0,
+        "false_alarms": 486,
+        "duration_min": 138.772,
+        "fa_per_min": 3.502,
+        "success_rate": 0.8588,
+        "detection_rate": 0.8588,
+        "outage_reduction_pct": 79.59
+      },
+      "val_handoff_thr": 0.4,
+      "ckpt": "results/real_data/phase26/phase2_3_4/6_geom_aware_traj_tcn_T10_s0.pt",
+      "elapsed_s": 140.66
+    },
+    "7_geom_multi_obj_fusion": {
+      "name": "7_geom_multi_obj_fusion",
+      "T": 10,
+      "seed": 0,
+      "val_mean_pr": 0.5927,
+      "val_y1_pr": 0.6382,
+      "val_metrics": {
+        "y_0.5": {
+          "n": 118009,
+          "pos": 3196,
+          "base_rate": 0.027083,
+          "threshold": 0.25,
+          "pr_auc": 0.663,
+          "roc_auc": 0.9309,
+          "precision": 0.633,
+          "recall": 0.6799,
+          "f1": 0.6556,
+          "accuracy": 0.9807,
+          "always_no_accuracy": 0.9729,
+          "ece": 0.0028,
+          "brier": 0.0136,
+          "confusion_matrix": {
+            "tn": 113553,
+            "fp": 1260,
+            "fn": 1023,
+            "tp": 2173
+          }
+        },
+        "y_1": {
+          "n": 117994,
+          "pos": 7156,
+          "base_rate": 0.060647,
+          "threshold": 0.30000000000000004,
+          "pr_auc": 0.6382,
+          "roc_auc": 0.8308,
+          "precision": 0.7441,
+          "recall": 0.6068,
+          "f1": 0.6685,
+          "accuracy": 0.9635,
+          "always_no_accuracy": 0.9394,
+          "ece": 0.0025,
+          "brier": 0.0306,
+          "confusion_matrix": {
+            "tn": 109345,
+            "fp": 1493,
+            "fn": 2814,
+            "tp": 4342
+          }
+        },
+        "y_2": {
+          "n": 117961,
+          "pos": 14023,
+          "base_rate": 0.118878,
+          "threshold": 0.35,
+          "pr_auc": 0.4768,
+          "roc_auc": 0.6987,
+          "precision": 0.8062,
+          "recall": 0.3586,
+          "f1": 0.4964,
+          "accuracy": 0.9135,
+          "always_no_accuracy": 0.8811,
+          "ece": 0.0095,
+          "brier": 0.0777,
+          "confusion_matrix": {
+            "tn": 102729,
+            "fp": 1209,
+            "fn": 8994,
+            "tp": 5029
+          }
+        }
+      },
+      "test_metrics": {
+        "y_0.5": {
+          "n": 58464,
+          "pos": 1429,
+          "base_rate": 0.024442,
+          "threshold": 0.25,
+          "pr_auc": 0.7614,
+          "roc_auc": 0.9457,
+          "precision": 0.6757,
+          "recall": 0.7334,
+          "f1": 0.7034,
+          "accuracy": 0.9849,
+          "always_no_accuracy": 0.9756,
+          "ece": 0.0026,
+          "brier": 0.0103,
+          "confusion_matrix": {
+            "tn": 56532,
+            "fp": 503,
+            "fn": 381,
+            "tp": 1048
+          }
+        },
+        "y_1": {
+          "n": 58454,
+          "pos": 3155,
+          "base_rate": 0.053974,
+          "threshold": 0.30000000000000004,
+          "pr_auc": 0.7309,
+          "roc_auc": 0.9017,
+          "precision": 0.7906,
+          "recall": 0.6593,
+          "f1": 0.719,
+          "accuracy": 0.9722,
+          "always_no_accuracy": 0.946,
+          "ece": 0.0075,
+          "brier": 0.0234,
+          "confusion_matrix": {
+            "tn": 54748,
+            "fp": 551,
+            "fn": 1075,
+            "tp": 2080
+          }
+        },
+        "y_2": {
+          "n": 58431,
+          "pos": 6245,
+          "base_rate": 0.106878,
+          "threshold": 0.35,
+          "pr_auc": 0.5484,
+          "roc_auc": 0.7403,
+          "precision": 0.8847,
+          "recall": 0.3869,
+          "f1": 0.5383,
+          "accuracy": 0.9291,
+          "always_no_accuracy": 0.8931,
+          "ece": 0.0152,
+          "brier": 0.0641,
+          "confusion_matrix": {
+            "tn": 51871,
+            "fp": 315,
+            "fn": 3829,
+            "tp": 2416
+          }
+        }
+      },
+      "test_y1_ci95": {
+        "point": 0.7309,
+        "mean": 0.7327,
+        "std": 0.0165,
+        "ci95": [
+          0.6972,
+          0.7671
+        ],
+        "n_blocks": 21,
+        "n_boot": 300
+      },
+      "recall_at_fa": {
+        "fa_le_2_per_min": {
+          "target_fa_per_min": 2.0,
+          "attainable": true,
+          "threshold": 0.808,
+          "fa_per_min": 1.881,
+          "frame_recall": 0.3788,
+          "event_recall": 0.7408,
+          "handoff_success_rate": 0.7408,
+          "outage_reduction_pct": 70.69
+        },
+        "fa_le_6_per_min": {
+          "target_fa_per_min": 6.0,
+          "attainable": true,
+          "threshold": 0.201,
+          "fa_per_min": 5.16,
+          "frame_recall": 0.6802,
+          "event_recall": 0.8897,
+          "handoff_success_rate": 0.8897,
+          "outage_reduction_pct": 79.72
+        }
+      },
+      "lead_time_4b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.8272,
+          "n_events_covered": 516,
+          "event_recall": 0.8488
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.5139,
+          "n_events_covered": 498,
+          "event_recall": 0.6647
+        },
+        "1-1.5s": {
+          "n_frames": 1448,
+          "frame_recall": 0.145,
+          "n_events_covered": 482,
+          "event_recall": 0.2552
+        },
+        "1.5-2s": {
+          "n_frames": 1643,
+          "frame_recall": 0.0432,
+          "n_events_covered": 463,
+          "event_recall": 0.067
+        }
+      },
+      "lead_time_3b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.8272,
+          "n_events_covered": 516,
+          "event_recall": 0.8488
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.5139,
+          "n_events_covered": 498,
+          "event_recall": 0.6647
+        },
+        "1-2s": {
+          "n_frames": 3091,
+          "frame_recall": 0.0909,
+          "n_events_covered": 483,
+          "event_recall": 0.2588
+        }
+      },
+      "handoff_test": {
+        "n_events": 517,
+        "n_success": 450,
+        "n_late": 0,
+        "n_missed": 67,
+        "n_censored": 0,
+        "false_alarms": 488,
+        "duration_min": 138.772,
+        "fa_per_min": 3.517,
+        "success_rate": 0.8704,
+        "detection_rate": 0.8704,
+        "outage_reduction_pct": 80.73
+      },
+      "val_handoff_thr": 0.45,
+      "ckpt": "results/real_data/phase26/phase2_3_4/7_geom_multi_obj_fusion_T10_s0.pt",
+      "elapsed_s": 220.45
+    }
+  },
+  "history_sweep": {
+    "6_geom_aware_traj_tcn_T10": {
+      "name": "hist_6_geom_aware_traj_tcn",
+      "T": 10,
+      "seed": 0,
+      "val_mean_pr": 0.5871,
+      "val_y1_pr": 0.625,
+      "val_metrics": {
+        "y_0.5": {
+          "n": 118009,
+          "pos": 3196,
+          "base_rate": 0.027083,
+          "threshold": 0.25,
+          "pr_auc": 0.6618,
+          "roc_auc": 0.9102,
+          "precision": 0.6602,
+          "recall": 0.6552,
+          "f1": 0.6577,
+          "accuracy": 0.9815,
+          "always_no_accuracy": 0.9729,
+          "ece": 0.0043,
+          "brier": 0.014,
+          "confusion_matrix": {
+            "tn": 113735,
+            "fp": 1078,
+            "fn": 1102,
+            "tp": 2094
+          }
+        },
+        "y_1": {
+          "n": 117994,
+          "pos": 7156,
+          "base_rate": 0.060647,
+          "threshold": 0.25,
+          "pr_auc": 0.625,
+          "roc_auc": 0.8195,
+          "precision": 0.7297,
+          "recall": 0.6026,
+          "f1": 0.6601,
+          "accuracy": 0.9624,
+          "always_no_accuracy": 0.9394,
+          "ece": 0.0073,
+          "brier": 0.0315,
+          "confusion_matrix": {
+            "tn": 109241,
+            "fp": 1597,
+            "fn": 2844,
+            "tp": 4312
+          }
+        },
+        "y_2": {
+          "n": 117961,
+          "pos": 14023,
+          "base_rate": 0.118878,
+          "threshold": 0.25,
+          "pr_auc": 0.4746,
+          "roc_auc": 0.6777,
+          "precision": 0.7042,
+          "recall": 0.377,
+          "f1": 0.4911,
+          "accuracy": 0.9071,
+          "always_no_accuracy": 0.8811,
+          "ece": 0.0063,
+          "brier": 0.0783,
+          "confusion_matrix": {
+            "tn": 101717,
+            "fp": 2221,
+            "fn": 8736,
+            "tp": 5287
+          }
+        }
+      },
+      "test_metrics": {
+        "y_0.5": {
+          "n": 58464,
+          "pos": 1429,
+          "base_rate": 0.024442,
+          "threshold": 0.25,
+          "pr_auc": 0.7326,
+          "roc_auc": 0.933,
+          "precision": 0.7068,
+          "recall": 0.6732,
+          "f1": 0.6896,
+          "accuracy": 0.9852,
+          "always_no_accuracy": 0.9756,
+          "ece": 0.0051,
+          "brier": 0.011,
+          "confusion_matrix": {
+            "tn": 56636,
+            "fp": 399,
+            "fn": 467,
+            "tp": 962
+          }
+        },
+        "y_1": {
+          "n": 58454,
+          "pos": 3155,
+          "base_rate": 0.053974,
+          "threshold": 0.25,
+          "pr_auc": 0.6805,
+          "roc_auc": 0.8424,
+          "precision": 0.7888,
+          "recall": 0.632,
+          "f1": 0.7017,
+          "accuracy": 0.971,
+          "always_no_accuracy": 0.946,
+          "ece": 0.0139,
+          "brier": 0.0252,
+          "confusion_matrix": {
+            "tn": 54765,
+            "fp": 534,
+            "fn": 1161,
+            "tp": 1994
+          }
+        },
+        "y_2": {
+          "n": 58431,
+          "pos": 6245,
+          "base_rate": 0.106878,
+          "threshold": 0.25,
+          "pr_auc": 0.5216,
+          "roc_auc": 0.7065,
+          "precision": 0.8224,
+          "recall": 0.4013,
+          "f1": 0.5394,
+          "accuracy": 0.9268,
+          "always_no_accuracy": 0.8931,
+          "ece": 0.0232,
+          "brier": 0.0664,
+          "confusion_matrix": {
+            "tn": 51645,
+            "fp": 541,
+            "fn": 3739,
+            "tp": 2506
+          }
+        }
+      },
+      "test_y1_ci95": {
+        "point": 0.6805,
+        "mean": 0.6805,
+        "std": 0.011,
+        "ci95": [
+          0.6545,
+          0.6987
+        ],
+        "n_blocks": 21,
+        "n_boot": 300
+      },
+      "recall_at_fa": {
+        "fa_le_2_per_min": {
+          "target_fa_per_min": 2.0,
+          "attainable": true,
+          "threshold": 0.758,
+          "fa_per_min": 1.859,
+          "frame_recall": 0.4114,
+          "event_recall": 0.735,
+          "handoff_success_rate": 0.735,
+          "outage_reduction_pct": 70.14
+        },
+        "fa_le_6_per_min": {
+          "target_fa_per_min": 6.0,
+          "attainable": true,
+          "threshold": 0.201,
+          "fa_per_min": 5.304,
+          "frame_recall": 0.6577,
+          "event_recall": 0.882,
+          "handoff_success_rate": 0.882,
+          "outage_reduction_pct": 78.69
+        }
+      },
+      "lead_time_4b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.8118,
+          "n_events_covered": 516,
+          "event_recall": 0.8411
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.4913,
+          "n_events_covered": 498,
+          "event_recall": 0.6245
+        },
+        "1-1.5s": {
+          "n_frames": 1448,
+          "frame_recall": 0.1388,
+          "n_events_covered": 482,
+          "event_recall": 0.251
+        },
+        "1.5-2s": {
+          "n_frames": 1643,
+          "frame_recall": 0.0396,
+          "n_events_covered": 463,
+          "event_recall": 0.0713
+        }
+      },
+      "lead_time_3b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.8118,
+          "n_events_covered": 516,
+          "event_recall": 0.8411
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.4913,
+          "n_events_covered": 498,
+          "event_recall": 0.6245
+        },
+        "1-2s": {
+          "n_frames": 3091,
+          "frame_recall": 0.0861,
+          "n_events_covered": 483,
+          "event_recall": 0.2567
+        }
+      },
+      "handoff_test": {
+        "n_events": 517,
+        "n_success": 444,
+        "n_late": 0,
+        "n_missed": 73,
+        "n_censored": 0,
+        "false_alarms": 486,
+        "duration_min": 138.772,
+        "fa_per_min": 3.502,
+        "success_rate": 0.8588,
+        "detection_rate": 0.8588,
+        "outage_reduction_pct": 79.59
+      },
+      "val_handoff_thr": 0.4,
+      "ckpt": "results/real_data/phase26/phase2_3_4/hist_6_geom_aware_traj_tcn_T10_s0.pt",
+      "elapsed_s": 144.91
+    },
+    "7_geom_multi_obj_fusion_T10": {
+      "name": "hist_7_geom_multi_obj_fusion",
+      "T": 10,
+      "seed": 0,
+      "val_mean_pr": 0.5927,
+      "val_y1_pr": 0.6382,
+      "val_metrics": {
+        "y_0.5": {
+          "n": 118009,
+          "pos": 3196,
+          "base_rate": 0.027083,
+          "threshold": 0.25,
+          "pr_auc": 0.663,
+          "roc_auc": 0.9309,
+          "precision": 0.633,
+          "recall": 0.6799,
+          "f1": 0.6556,
+          "accuracy": 0.9807,
+          "always_no_accuracy": 0.9729,
+          "ece": 0.0028,
+          "brier": 0.0136,
+          "confusion_matrix": {
+            "tn": 113553,
+            "fp": 1260,
+            "fn": 1023,
+            "tp": 2173
+          }
+        },
+        "y_1": {
+          "n": 117994,
+          "pos": 7156,
+          "base_rate": 0.060647,
+          "threshold": 0.30000000000000004,
+          "pr_auc": 0.6382,
+          "roc_auc": 0.8308,
+          "precision": 0.7441,
+          "recall": 0.6068,
+          "f1": 0.6685,
+          "accuracy": 0.9635,
+          "always_no_accuracy": 0.9394,
+          "ece": 0.0025,
+          "brier": 0.0306,
+          "confusion_matrix": {
+            "tn": 109345,
+            "fp": 1493,
+            "fn": 2814,
+            "tp": 4342
+          }
+        },
+        "y_2": {
+          "n": 117961,
+          "pos": 14023,
+          "base_rate": 0.118878,
+          "threshold": 0.35,
+          "pr_auc": 0.4768,
+          "roc_auc": 0.6987,
+          "precision": 0.8062,
+          "recall": 0.3586,
+          "f1": 0.4964,
+          "accuracy": 0.9135,
+          "always_no_accuracy": 0.8811,
+          "ece": 0.0095,
+          "brier": 0.0777,
+          "confusion_matrix": {
+            "tn": 102729,
+            "fp": 1209,
+            "fn": 8994,
+            "tp": 5029
+          }
+        }
+      },
+      "test_metrics": {
+        "y_0.5": {
+          "n": 58464,
+          "pos": 1429,
+          "base_rate": 0.024442,
+          "threshold": 0.25,
+          "pr_auc": 0.7614,
+          "roc_auc": 0.9457,
+          "precision": 0.6757,
+          "recall": 0.7334,
+          "f1": 0.7034,
+          "accuracy": 0.9849,
+          "always_no_accuracy": 0.9756,
+          "ece": 0.0026,
+          "brier": 0.0103,
+          "confusion_matrix": {
+            "tn": 56532,
+            "fp": 503,
+            "fn": 381,
+            "tp": 1048
+          }
+        },
+        "y_1": {
+          "n": 58454,
+          "pos": 3155,
+          "base_rate": 0.053974,
+          "threshold": 0.30000000000000004,
+          "pr_auc": 0.7309,
+          "roc_auc": 0.9017,
+          "precision": 0.7906,
+          "recall": 0.6593,
+          "f1": 0.719,
+          "accuracy": 0.9722,
+          "always_no_accuracy": 0.946,
+          "ece": 0.0075,
+          "brier": 0.0234,
+          "confusion_matrix": {
+            "tn": 54748,
+            "fp": 551,
+            "fn": 1075,
+            "tp": 2080
+          }
+        },
+        "y_2": {
+          "n": 58431,
+          "pos": 6245,
+          "base_rate": 0.106878,
+          "threshold": 0.35,
+          "pr_auc": 0.5484,
+          "roc_auc": 0.7403,
+          "precision": 0.8847,
+          "recall": 0.3869,
+          "f1": 0.5383,
+          "accuracy": 0.9291,
+          "always_no_accuracy": 0.8931,
+          "ece": 0.0152,
+          "brier": 0.0641,
+          "confusion_matrix": {
+            "tn": 51871,
+            "fp": 315,
+            "fn": 3829,
+            "tp": 2416
+          }
+        }
+      },
+      "test_y1_ci95": {
+        "point": 0.7309,
+        "mean": 0.7327,
+        "std": 0.0165,
+        "ci95": [
+          0.6972,
+          0.7671
+        ],
+        "n_blocks": 21,
+        "n_boot": 300
+      },
+      "recall_at_fa": {
+        "fa_le_2_per_min": {
+          "target_fa_per_min": 2.0,
+          "attainable": true,
+          "threshold": 0.808,
+          "fa_per_min": 1.881,
+          "frame_recall": 0.3788,
+          "event_recall": 0.7408,
+          "handoff_success_rate": 0.7408,
+          "outage_reduction_pct": 70.69
+        },
+        "fa_le_6_per_min": {
+          "target_fa_per_min": 6.0,
+          "attainable": true,
+          "threshold": 0.201,
+          "fa_per_min": 5.16,
+          "frame_recall": 0.6802,
+          "event_recall": 0.8897,
+          "handoff_success_rate": 0.8897,
+          "outage_reduction_pct": 79.72
+        }
+      },
+      "lead_time_4b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.8272,
+          "n_events_covered": 516,
+          "event_recall": 0.8488
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.5139,
+          "n_events_covered": 498,
+          "event_recall": 0.6647
+        },
+        "1-1.5s": {
+          "n_frames": 1448,
+          "frame_recall": 0.145,
+          "n_events_covered": 482,
+          "event_recall": 0.2552
+        },
+        "1.5-2s": {
+          "n_frames": 1643,
+          "frame_recall": 0.0432,
+          "n_events_covered": 463,
+          "event_recall": 0.067
+        }
+      },
+      "lead_time_3b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.8272,
+          "n_events_covered": 516,
+          "event_recall": 0.8488
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.5139,
+          "n_events_covered": 498,
+          "event_recall": 0.6647
+        },
+        "1-2s": {
+          "n_frames": 3091,
+          "frame_recall": 0.0909,
+          "n_events_covered": 483,
+          "event_recall": 0.2588
+        }
+      },
+      "handoff_test": {
+        "n_events": 517,
+        "n_success": 450,
+        "n_late": 0,
+        "n_missed": 67,
+        "n_censored": 0,
+        "false_alarms": 488,
+        "duration_min": 138.772,
+        "fa_per_min": 3.517,
+        "success_rate": 0.8704,
+        "detection_rate": 0.8704,
+        "outage_reduction_pct": 80.73
+      },
+      "val_handoff_thr": 0.45,
+      "ckpt": "results/real_data/phase26/phase2_3_4/hist_7_geom_multi_obj_fusion_T10_s0.pt",
+      "elapsed_s": 217.28
+    },
+    "6_geom_aware_traj_tcn_T27": {
+      "name": "hist_6_geom_aware_traj_tcn",
+      "T": 27,
+      "seed": 0,
+      "val_mean_pr": 0.5887,
+      "val_y1_pr": 0.6337,
+      "val_metrics": {
+        "y_0.5": {
+          "n": 117926,
+          "pos": 3191,
+          "base_rate": 0.027059,
+          "threshold": 0.25,
+          "pr_auc": 0.6548,
+          "roc_auc": 0.9224,
+          "precision": 0.6774,
+          "recall": 0.6377,
+          "f1": 0.657,
+          "accuracy": 0.982,
+          "always_no_accuracy": 0.9729,
+          "ece": 0.0067,
+          "brier": 0.0145,
+          "confusion_matrix": {
+            "tn": 113766,
+            "fp": 969,
+            "fn": 1156,
+            "tp": 2035
+          }
+        },
+        "y_1": {
+          "n": 117911,
+          "pos": 7146,
+          "base_rate": 0.060605,
+          "threshold": 0.25,
+          "pr_auc": 0.6337,
+          "roc_auc": 0.8293,
+          "precision": 0.7037,
+          "recall": 0.621,
+          "f1": 0.6598,
+          "accuracy": 0.9612,
+          "always_no_accuracy": 0.9394,
+          "ece": 0.0063,
+          "brier": 0.0312,
+          "confusion_matrix": {
+            "tn": 108896,
+            "fp": 1869,
+            "fn": 2708,
+            "tp": 4438
+          }
+        },
+        "y_2": {
+          "n": 117878,
+          "pos": 14002,
+          "base_rate": 0.118784,
+          "threshold": 0.25,
+          "pr_auc": 0.4776,
+          "roc_auc": 0.6851,
+          "precision": 0.7261,
+          "recall": 0.3812,
+          "f1": 0.5,
+          "accuracy": 0.9094,
+          "always_no_accuracy": 0.8812,
+          "ece": 0.0075,
+          "brier": 0.0779,
+          "confusion_matrix": {
+            "tn": 101862,
+            "fp": 2014,
+            "fn": 8664,
+            "tp": 5338
+          }
+        }
+      },
+      "test_metrics": {
+        "y_0.5": {
+          "n": 58413,
+          "pos": 1429,
+          "base_rate": 0.024464,
+          "threshold": 0.25,
+          "pr_auc": 0.7453,
+          "roc_auc": 0.9362,
+          "precision": 0.75,
+          "recall": 0.6886,
+          "f1": 0.718,
+          "accuracy": 0.9868,
+          "always_no_accuracy": 0.9755,
+          "ece": 0.0075,
+          "brier": 0.0111,
+          "confusion_matrix": {
+            "tn": 56656,
+            "fp": 328,
+            "fn": 445,
+            "tp": 984
+          }
+        },
+        "y_1": {
+          "n": 58403,
+          "pos": 3155,
+          "base_rate": 0.054021,
+          "threshold": 0.25,
+          "pr_auc": 0.6974,
+          "roc_auc": 0.847,
+          "precision": 0.8047,
+          "recall": 0.6529,
+          "f1": 0.7209,
+          "accuracy": 0.9727,
+          "always_no_accuracy": 0.946,
+          "ece": 0.0115,
+          "brier": 0.024,
+          "confusion_matrix": {
+            "tn": 54748,
+            "fp": 500,
+            "fn": 1095,
+            "tp": 2060
+          }
+        },
+        "y_2": {
+          "n": 58380,
+          "pos": 6245,
+          "base_rate": 0.106972,
+          "threshold": 0.25,
+          "pr_auc": 0.5238,
+          "roc_auc": 0.7094,
+          "precision": 0.8634,
+          "recall": 0.3936,
+          "f1": 0.5407,
+          "accuracy": 0.9285,
+          "always_no_accuracy": 0.893,
+          "ece": 0.0228,
+          "brier": 0.066,
+          "confusion_matrix": {
+            "tn": 51746,
+            "fp": 389,
+            "fn": 3787,
+            "tp": 2458
+          }
+        }
+      },
+      "test_y1_ci95": {
+        "point": 0.6974,
+        "mean": 0.6973,
+        "std": 0.0122,
+        "ci95": [
+          0.6712,
+          0.7189
+        ],
+        "n_blocks": 21,
+        "n_boot": 300
+      },
+      "recall_at_fa": {
+        "fa_le_2_per_min": {
+          "target_fa_per_min": 2.0,
+          "attainable": true,
+          "threshold": 0.707,
+          "fa_per_min": 1.888,
+          "frame_recall": 0.4295,
+          "event_recall": 0.7718,
+          "handoff_success_rate": 0.7718,
+          "outage_reduction_pct": 73.77
+        },
+        "fa_le_6_per_min": {
+          "target_fa_per_min": 6.0,
+          "attainable": true,
+          "threshold": 0.151,
+          "fa_per_min": 5.412,
+          "frame_recall": 0.6742,
+          "event_recall": 0.882,
+          "handoff_success_rate": 0.882,
+          "outage_reduction_pct": 78.5
+        }
+      },
+      "lead_time_4b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.7845,
+          "n_events_covered": 516,
+          "event_recall": 0.8178
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.4351,
+          "n_events_covered": 498,
+          "event_recall": 0.5843
+        },
+        "1-1.5s": {
+          "n_frames": 1448,
+          "frame_recall": 0.096,
+          "n_events_covered": 482,
+          "event_recall": 0.1867
+        },
+        "1.5-2s": {
+          "n_frames": 1643,
+          "frame_recall": 0.0298,
+          "n_events_covered": 463,
+          "event_recall": 0.0497
+        }
+      },
+      "lead_time_3b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.7845,
+          "n_events_covered": 516,
+          "event_recall": 0.8178
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.4351,
+          "n_events_covered": 498,
+          "event_recall": 0.5843
+        },
+        "1-2s": {
+          "n_frames": 3091,
+          "frame_recall": 0.0608,
+          "n_events_covered": 483,
+          "event_recall": 0.1905
+        }
+      },
+      "handoff_test": {
+        "n_events": 517,
+        "n_success": 435,
+        "n_late": 0,
+        "n_missed": 82,
+        "n_censored": 0,
+        "false_alarms": 349,
+        "duration_min": 138.772,
+        "fa_per_min": 2.515,
+        "success_rate": 0.8414,
+        "detection_rate": 0.8414,
+        "outage_reduction_pct": 79.62
+      },
+      "val_handoff_thr": 0.55,
+      "ckpt": "results/real_data/phase26/phase2_3_4/hist_6_geom_aware_traj_tcn_T27_s0.pt",
+      "elapsed_s": 293.99
+    },
+    "7_geom_multi_obj_fusion_T27": {
+      "name": "hist_7_geom_multi_obj_fusion",
+      "T": 27,
+      "seed": 0,
+      "val_mean_pr": 0.5968,
+      "val_y1_pr": 0.6444,
+      "val_metrics": {
+        "y_0.5": {
+          "n": 117926,
+          "pos": 3191,
+          "base_rate": 0.027059,
+          "threshold": 0.30000000000000004,
+          "pr_auc": 0.667,
+          "roc_auc": 0.8897,
+          "precision": 0.6455,
+          "recall": 0.6841,
+          "f1": 0.6642,
+          "accuracy": 0.9813,
+          "always_no_accuracy": 0.9729,
+          "ece": 0.0017,
+          "brier": 0.0133,
+          "confusion_matrix": {
+            "tn": 113536,
+            "fp": 1199,
+            "fn": 1008,
+            "tp": 2183
+          }
+        },
+        "y_1": {
+          "n": 117911,
+          "pos": 7146,
+          "base_rate": 0.060605,
+          "threshold": 0.35,
+          "pr_auc": 0.6444,
+          "roc_auc": 0.8213,
+          "precision": 0.7431,
+          "recall": 0.6031,
+          "f1": 0.6658,
+          "accuracy": 0.9633,
+          "always_no_accuracy": 0.9394,
+          "ece": 0.0049,
+          "brier": 0.0305,
+          "confusion_matrix": {
+            "tn": 109275,
+            "fp": 1490,
+            "fn": 2836,
+            "tp": 4310
+          }
+        },
+        "y_2": {
+          "n": 117878,
+          "pos": 14002,
+          "base_rate": 0.118784,
+          "threshold": 0.30000000000000004,
+          "pr_auc": 0.4791,
+          "roc_auc": 0.6716,
+          "precision": 0.757,
+          "recall": 0.3791,
+          "f1": 0.5052,
+          "accuracy": 0.9118,
+          "always_no_accuracy": 0.8812,
+          "ece": 0.02,
+          "brier": 0.0782,
+          "confusion_matrix": {
+            "tn": 102172,
+            "fp": 1704,
+            "fn": 8694,
+            "tp": 5308
+          }
+        }
+      },
+      "test_metrics": {
+        "y_0.5": {
+          "n": 58413,
+          "pos": 1429,
+          "base_rate": 0.024464,
+          "threshold": 0.30000000000000004,
+          "pr_auc": 0.7536,
+          "roc_auc": 0.9312,
+          "precision": 0.7172,
+          "recall": 0.7047,
+          "f1": 0.7109,
+          "accuracy": 0.986,
+          "always_no_accuracy": 0.9755,
+          "ece": 0.0029,
+          "brier": 0.0105,
+          "confusion_matrix": {
+            "tn": 56587,
+            "fp": 397,
+            "fn": 422,
+            "tp": 1007
+          }
+        },
+        "y_1": {
+          "n": 58403,
+          "pos": 3155,
+          "base_rate": 0.054021,
+          "threshold": 0.35,
+          "pr_auc": 0.7186,
+          "roc_auc": 0.8719,
+          "precision": 0.8384,
+          "recall": 0.625,
+          "f1": 0.7162,
+          "accuracy": 0.9732,
+          "always_no_accuracy": 0.946,
+          "ece": 0.0082,
+          "brier": 0.024,
+          "confusion_matrix": {
+            "tn": 54868,
+            "fp": 380,
+            "fn": 1183,
+            "tp": 1972
+          }
+        },
+        "y_2": {
+          "n": 58380,
+          "pos": 6245,
+          "base_rate": 0.106972,
+          "threshold": 0.30000000000000004,
+          "pr_auc": 0.542,
+          "roc_auc": 0.7189,
+          "precision": 0.9198,
+          "recall": 0.3822,
+          "f1": 0.54,
+          "accuracy": 0.9304,
+          "always_no_accuracy": 0.893,
+          "ece": 0.019,
+          "brier": 0.0656,
+          "confusion_matrix": {
+            "tn": 51927,
+            "fp": 208,
+            "fn": 3858,
+            "tp": 2387
+          }
+        }
+      },
+      "test_y1_ci95": {
+        "point": 0.7186,
+        "mean": 0.72,
+        "std": 0.0175,
+        "ci95": [
+          0.6827,
+          0.7549
+        ],
+        "n_blocks": 21,
+        "n_boot": 300
+      },
+      "recall_at_fa": {
+        "fa_le_2_per_min": {
+          "target_fa_per_min": 2.0,
+          "attainable": true,
+          "threshold": 0.707,
+          "fa_per_min": 1.765,
+          "frame_recall": 0.4368,
+          "event_recall": 0.7524,
+          "handoff_success_rate": 0.7524,
+          "outage_reduction_pct": 72.05
+        },
+        "fa_le_6_per_min": {
+          "target_fa_per_min": 6.0,
+          "attainable": true,
+          "threshold": 0.151,
+          "fa_per_min": 5.671,
+          "frame_recall": 0.6719,
+          "event_recall": 0.8801,
+          "handoff_success_rate": 0.8801,
+          "outage_reduction_pct": 77.84
+        }
+      },
+      "lead_time_4b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.788,
+          "n_events_covered": 516,
+          "event_recall": 0.8178
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.4432,
+          "n_events_covered": 498,
+          "event_recall": 0.5884
+        },
+        "1-1.5s": {
+          "n_frames": 1448,
+          "frame_recall": 0.1174,
+          "n_events_covered": 482,
+          "event_recall": 0.2116
+        },
+        "1.5-2s": {
+          "n_frames": 1643,
+          "frame_recall": 0.0298,
+          "n_events_covered": 463,
+          "event_recall": 0.0475
+        }
+      },
+      "lead_time_3b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.788,
+          "n_events_covered": 516,
+          "event_recall": 0.8178
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.4432,
+          "n_events_covered": 498,
+          "event_recall": 0.5884
+        },
+        "1-2s": {
+          "n_frames": 3091,
+          "frame_recall": 0.0709,
+          "n_events_covered": 483,
+          "event_recall": 0.2153
+        }
+      },
+      "handoff_test": {
+        "n_events": 517,
+        "n_success": 435,
+        "n_late": 0,
+        "n_missed": 82,
+        "n_censored": 0,
+        "false_alarms": 337,
+        "duration_min": 138.772,
+        "fa_per_min": 2.428,
+        "success_rate": 0.8414,
+        "detection_rate": 0.8414,
+        "outage_reduction_pct": 79.77
+      },
+      "val_handoff_thr": 0.55,
+      "ckpt": "results/real_data/phase26/phase2_3_4/hist_7_geom_multi_obj_fusion_T27_s0.pt",
+      "elapsed_s": 301.97
+    },
+    "6_geom_aware_traj_tcn_T45": {
+      "name": "hist_6_geom_aware_traj_tcn",
+      "T": 45,
+      "seed": 0,
+      "val_mean_pr": 0.597,
+      "val_y1_pr": 0.643,
+      "val_metrics": {
+        "y_0.5": {
+          "n": 117838,
+          "pos": 3191,
+          "base_rate": 0.02708,
+          "threshold": 0.25,
+          "pr_auc": 0.6647,
+          "roc_auc": 0.8955,
+          "precision": 0.6936,
+          "recall": 0.6277,
+          "f1": 0.659,
+          "accuracy": 0.9824,
+          "always_no_accuracy": 0.9729,
+          "ece": 0.006,
+          "brier": 0.014,
+          "confusion_matrix": {
+            "tn": 113762,
+            "fp": 885,
+            "fn": 1188,
+            "tp": 2003
+          }
+        },
+        "y_1": {
+          "n": 117823,
+          "pos": 7146,
+          "base_rate": 0.06065,
+          "threshold": 0.30000000000000004,
+          "pr_auc": 0.643,
+          "roc_auc": 0.8199,
+          "precision": 0.7497,
+          "recall": 0.5989,
+          "f1": 0.6659,
+          "accuracy": 0.9635,
+          "always_no_accuracy": 0.9393,
+          "ece": 0.0055,
+          "brier": 0.0306,
+          "confusion_matrix": {
+            "tn": 109248,
+            "fp": 1429,
+            "fn": 2866,
+            "tp": 4280
+          }
+        },
+        "y_2": {
+          "n": 117790,
+          "pos": 14002,
+          "base_rate": 0.118873,
+          "threshold": 0.25,
+          "pr_auc": 0.4834,
+          "roc_auc": 0.6833,
+          "precision": 0.7292,
+          "recall": 0.3797,
+          "f1": 0.4994,
+          "accuracy": 0.9095,
+          "always_no_accuracy": 0.8811,
+          "ece": 0.0057,
+          "brier": 0.0774,
+          "confusion_matrix": {
+            "tn": 101813,
+            "fp": 1975,
+            "fn": 8685,
+            "tp": 5317
+          }
+        }
+      },
+      "test_metrics": {
+        "y_0.5": {
+          "n": 58359,
+          "pos": 1429,
+          "base_rate": 0.024486,
+          "threshold": 0.25,
+          "pr_auc": 0.7399,
+          "roc_auc": 0.9303,
+          "precision": 0.7416,
+          "recall": 0.683,
+          "f1": 0.7111,
+          "accuracy": 0.9864,
+          "always_no_accuracy": 0.9755,
+          "ece": 0.0082,
+          "brier": 0.0109,
+          "confusion_matrix": {
+            "tn": 56590,
+            "fp": 340,
+            "fn": 453,
+            "tp": 976
+          }
+        },
+        "y_1": {
+          "n": 58349,
+          "pos": 3155,
+          "base_rate": 0.054071,
+          "threshold": 0.30000000000000004,
+          "pr_auc": 0.6935,
+          "roc_auc": 0.8412,
+          "precision": 0.8161,
+          "recall": 0.6428,
+          "f1": 0.7191,
+          "accuracy": 0.9729,
+          "always_no_accuracy": 0.9459,
+          "ece": 0.0111,
+          "brier": 0.024,
+          "confusion_matrix": {
+            "tn": 54737,
+            "fp": 457,
+            "fn": 1127,
+            "tp": 2028
+          }
+        },
+        "y_2": {
+          "n": 58326,
+          "pos": 6245,
+          "base_rate": 0.107071,
+          "threshold": 0.25,
+          "pr_auc": 0.5197,
+          "roc_auc": 0.7016,
+          "precision": 0.8389,
+          "recall": 0.3952,
+          "f1": 0.5373,
+          "accuracy": 0.9271,
+          "always_no_accuracy": 0.8929,
+          "ece": 0.0204,
+          "brier": 0.0659,
+          "confusion_matrix": {
+            "tn": 51607,
+            "fp": 474,
+            "fn": 3777,
+            "tp": 2468
+          }
+        }
+      },
+      "test_y1_ci95": {
+        "point": 0.6935,
+        "mean": 0.6934,
+        "std": 0.0123,
+        "ci95": [
+          0.6688,
+          0.7143
+        ],
+        "n_blocks": 21,
+        "n_boot": 300
+      },
+      "recall_at_fa": {
+        "fa_le_2_per_min": {
+          "target_fa_per_min": 2.0,
+          "attainable": true,
+          "threshold": 0.758,
+          "fa_per_min": 1.974,
+          "frame_recall": 0.4155,
+          "event_recall": 0.7485,
+          "handoff_success_rate": 0.7485,
+          "outage_reduction_pct": 71.29
+        },
+        "fa_le_6_per_min": {
+          "target_fa_per_min": 6.0,
+          "attainable": true,
+          "threshold": 0.151,
+          "fa_per_min": 5.895,
+          "frame_recall": 0.6723,
+          "event_recall": 0.8839,
+          "handoff_success_rate": 0.8839,
+          "outage_reduction_pct": 77.82
+        }
+      },
+      "lead_time_4b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.7915,
+          "n_events_covered": 516,
+          "event_recall": 0.814
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.4641,
+          "n_events_covered": 498,
+          "event_recall": 0.5924
+        },
+        "1-1.5s": {
+          "n_frames": 1448,
+          "frame_recall": 0.1153,
+          "n_events_covered": 482,
+          "event_recall": 0.222
+        },
+        "1.5-2s": {
+          "n_frames": 1643,
+          "frame_recall": 0.0316,
+          "n_events_covered": 463,
+          "event_recall": 0.0518
+        }
+      },
+      "lead_time_3b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.7915,
+          "n_events_covered": 516,
+          "event_recall": 0.814
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.4641,
+          "n_events_covered": 498,
+          "event_recall": 0.5924
+        },
+        "1-2s": {
+          "n_frames": 3091,
+          "frame_recall": 0.0709,
+          "n_events_covered": 483,
+          "event_recall": 0.2236
+        }
+      },
+      "handoff_test": {
+        "n_events": 517,
+        "n_success": 435,
+        "n_late": 0,
+        "n_missed": 82,
+        "n_censored": 0,
+        "false_alarms": 408,
+        "duration_min": 138.772,
+        "fa_per_min": 2.94,
+        "success_rate": 0.8414,
+        "detection_rate": 0.8414,
+        "outage_reduction_pct": 78.86
+      },
+      "val_handoff_thr": 0.55,
+      "ckpt": "results/real_data/phase26/phase2_3_4/hist_6_geom_aware_traj_tcn_T45_s0.pt",
+      "elapsed_s": 644.98
+    },
+    "7_geom_multi_obj_fusion_T45": {
+      "name": "hist_7_geom_multi_obj_fusion",
+      "T": 45,
+      "seed": 0,
+      "val_mean_pr": 0.595,
+      "val_y1_pr": 0.6459,
+      "val_metrics": {
+        "y_0.5": {
+          "n": 117838,
+          "pos": 3191,
+          "base_rate": 0.02708,
+          "threshold": 0.4,
+          "pr_auc": 0.6535,
+          "roc_auc": 0.8965,
+          "precision": 0.6667,
+          "recall": 0.6443,
+          "f1": 0.6553,
+          "accuracy": 0.9816,
+          "always_no_accuracy": 0.9729,
+          "ece": 0.0052,
+          "brier": 0.014,
+          "confusion_matrix": {
+            "tn": 113619,
+            "fp": 1028,
+            "fn": 1135,
+            "tp": 2056
+          }
+        },
+        "y_1": {
+          "n": 117823,
+          "pos": 7146,
+          "base_rate": 0.06065,
+          "threshold": 0.45000000000000007,
+          "pr_auc": 0.6459,
+          "roc_auc": 0.8433,
+          "precision": 0.7236,
+          "recall": 0.6026,
+          "f1": 0.6576,
+          "accuracy": 0.9619,
+          "always_no_accuracy": 0.9393,
+          "ece": 0.0056,
+          "brier": 0.031,
+          "confusion_matrix": {
+            "tn": 109032,
+            "fp": 1645,
+            "fn": 2840,
+            "tp": 4306
+          }
+        },
+        "y_2": {
+          "n": 117790,
+          "pos": 14002,
+          "base_rate": 0.118873,
+          "threshold": 0.25,
+          "pr_auc": 0.4856,
+          "roc_auc": 0.6957,
+          "precision": 0.6583,
+          "recall": 0.4053,
+          "f1": 0.5017,
+          "accuracy": 0.9043,
+          "always_no_accuracy": 0.8811,
+          "ece": 0.0119,
+          "brier": 0.0778,
+          "confusion_matrix": {
+            "tn": 100842,
+            "fp": 2946,
+            "fn": 8327,
+            "tp": 5675
+          }
+        }
+      },
+      "test_metrics": {
+        "y_0.5": {
+          "n": 58359,
+          "pos": 1429,
+          "base_rate": 0.024486,
+          "threshold": 0.4,
+          "pr_auc": 0.7049,
+          "roc_auc": 0.9334,
+          "precision": 0.7132,
+          "recall": 0.6508,
+          "f1": 0.6806,
+          "accuracy": 0.985,
+          "always_no_accuracy": 0.9755,
+          "ece": 0.0051,
+          "brier": 0.0117,
+          "confusion_matrix": {
+            "tn": 56556,
+            "fp": 374,
+            "fn": 499,
+            "tp": 930
+          }
+        },
+        "y_1": {
+          "n": 58349,
+          "pos": 3155,
+          "base_rate": 0.054071,
+          "threshold": 0.45000000000000007,
+          "pr_auc": 0.7161,
+          "roc_auc": 0.8862,
+          "precision": 0.8096,
+          "recall": 0.6279,
+          "f1": 0.7072,
+          "accuracy": 0.9719,
+          "always_no_accuracy": 0.9459,
+          "ece": 0.0088,
+          "brier": 0.0242,
+          "confusion_matrix": {
+            "tn": 54728,
+            "fp": 466,
+            "fn": 1174,
+            "tp": 1981
+          }
+        },
+        "y_2": {
+          "n": 58326,
+          "pos": 6245,
+          "base_rate": 0.107071,
+          "threshold": 0.25,
+          "pr_auc": 0.5446,
+          "roc_auc": 0.7299,
+          "precision": 0.7418,
+          "recall": 0.4247,
+          "f1": 0.5401,
+          "accuracy": 0.9226,
+          "always_no_accuracy": 0.8929,
+          "ece": 0.0173,
+          "brier": 0.0652,
+          "confusion_matrix": {
+            "tn": 51158,
+            "fp": 923,
+            "fn": 3593,
+            "tp": 2652
+          }
+        }
+      },
+      "test_y1_ci95": {
+        "point": 0.7161,
+        "mean": 0.7186,
+        "std": 0.0203,
+        "ci95": [
+          0.6761,
+          0.7584
+        ],
+        "n_blocks": 21,
+        "n_boot": 300
+      },
+      "recall_at_fa": {
+        "fa_le_2_per_min": {
+          "target_fa_per_min": 2.0,
+          "attainable": true,
+          "threshold": 0.758,
+          "fa_per_min": 1.65,
+          "frame_recall": 0.3753,
+          "event_recall": 0.7273,
+          "handoff_success_rate": 0.7273,
+          "outage_reduction_pct": 69.74
+        },
+        "fa_le_6_per_min": {
+          "target_fa_per_min": 6.0,
+          "attainable": true,
+          "threshold": 0.302,
+          "fa_per_min": 5.397,
+          "frame_recall": 0.6672,
+          "event_recall": 0.8801,
+          "handoff_success_rate": 0.8801,
+          "outage_reduction_pct": 78.33
+        }
+      },
+      "lead_time_4b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.8341,
+          "n_events_covered": 516,
+          "event_recall": 0.845
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.5197,
+          "n_events_covered": 498,
+          "event_recall": 0.6707
+        },
+        "1-1.5s": {
+          "n_frames": 1448,
+          "frame_recall": 0.1526,
+          "n_events_covered": 482,
+          "event_recall": 0.2656
+        },
+        "1.5-2s": {
+          "n_frames": 1643,
+          "frame_recall": 0.0481,
+          "n_events_covered": 463,
+          "event_recall": 0.0821
+        }
+      },
+      "lead_time_3b": {
+        "<0.5s": {
+          "n_frames": 1429,
+          "frame_recall": 0.8341,
+          "n_events_covered": 516,
+          "event_recall": 0.845
+        },
+        "0.5-1s": {
+          "n_frames": 1726,
+          "frame_recall": 0.5197,
+          "n_events_covered": 498,
+          "event_recall": 0.6707
+        },
+        "1-2s": {
+          "n_frames": 3091,
+          "frame_recall": 0.0971,
+          "n_events_covered": 483,
+          "event_recall": 0.2712
+        }
+      },
+      "handoff_test": {
+        "n_events": 517,
+        "n_success": 447,
+        "n_late": 0,
+        "n_missed": 70,
+        "n_censored": 0,
+        "false_alarms": 562,
+        "duration_min": 138.772,
+        "fa_per_min": 4.05,
+        "success_rate": 0.8646,
+        "detection_rate": 0.8646,
+        "outage_reduction_pct": 79.19
+      },
+      "val_handoff_thr": 0.45,
+      "ckpt": "results/real_data/phase26/phase2_3_4/hist_7_geom_multi_obj_fusion_T45_s0.pt",
+      "elapsed_s": 391.51
+    }
+  },
+  "multiseed": {
+    "6_geom_aware_traj_tcn": {
+      "T": 45,
+      "runs": [
+        {
+          "name": "ms_6_geom_aware_traj_tcn",
+          "T": 45,
+          "seed": 0,
+          "val_mean_pr": 0.597,
+          "val_y1_pr": 0.643,
+          "val_metrics": {
+            "y_0.5": {
+              "n": 117838,
+              "pos": 3191,
+              "base_rate": 0.02708,
+              "threshold": 0.25,
+              "pr_auc": 0.6647,
+              "roc_auc": 0.8955,
+              "precision": 0.6936,
+              "recall": 0.6277,
+              "f1": 0.659,
+              "accuracy": 0.9824,
+              "always_no_accuracy": 0.9729,
+              "ece": 0.006,
+              "brier": 0.014,
+              "confusion_matrix": {
+                "tn": 113762,
+                "fp": 885,
+                "fn": 1188,
+                "tp": 2003
+              }
+            },
+            "y_1": {
+              "n": 117823,
+              "pos": 7146,
+              "base_rate": 0.06065,
+              "threshold": 0.30000000000000004,
+              "pr_auc": 0.643,
+              "roc_auc": 0.8199,
+              "precision": 0.7497,
+              "recall": 0.5989,
+              "f1": 0.6659,
+              "accuracy": 0.9635,
+              "always_no_accuracy": 0.9393,
+              "ece": 0.0055,
+              "brier": 0.0306,
+              "confusion_matrix": {
+                "tn": 109248,
+                "fp": 1429,
+                "fn": 2866,
+                "tp": 4280
+              }
+            },
+            "y_2": {
+              "n": 117790,
+              "pos": 14002,
+              "base_rate": 0.118873,
+              "threshold": 0.25,
+              "pr_auc": 0.4834,
+              "roc_auc": 0.6833,
+              "precision": 0.7292,
+              "recall": 0.3797,
+              "f1": 0.4994,
+              "accuracy": 0.9095,
+              "always_no_accuracy": 0.8811,
+              "ece": 0.0057,
+              "brier": 0.0774,
+              "confusion_matrix": {
+                "tn": 101813,
+                "fp": 1975,
+                "fn": 8685,
+                "tp": 5317
+              }
+            }
+          },
+          "test_metrics": {
+            "y_0.5": {
+              "n": 58359,
+              "pos": 1429,
+              "base_rate": 0.024486,
+              "threshold": 0.25,
+              "pr_auc": 0.7399,
+              "roc_auc": 0.9303,
+              "precision": 0.7416,
+              "recall": 0.683,
+              "f1": 0.7111,
+              "accuracy": 0.9864,
+              "always_no_accuracy": 0.9755,
+              "ece": 0.0082,
+              "brier": 0.0109,
+              "confusion_matrix": {
+                "tn": 56590,
+                "fp": 340,
+                "fn": 453,
+                "tp": 976
+              }
+            },
+            "y_1": {
+              "n": 58349,
+              "pos": 3155,
+              "base_rate": 0.054071,
+              "threshold": 0.30000000000000004,
+              "pr_auc": 0.6935,
+              "roc_auc": 0.8412,
+              "precision": 0.8161,
+              "recall": 0.6428,
+              "f1": 0.7191,
+              "accuracy": 0.9729,
+              "always_no_accuracy": 0.9459,
+              "ece": 0.0111,
+              "brier": 0.024,
+              "confusion_matrix": {
+                "tn": 54737,
+                "fp": 457,
+                "fn": 1127,
+                "tp": 2028
+              }
+            },
+            "y_2": {
+              "n": 58326,
+              "pos": 6245,
+              "base_rate": 0.107071,
+              "threshold": 0.25,
+              "pr_auc": 0.5197,
+              "roc_auc": 0.7016,
+              "precision": 0.8389,
+              "recall": 0.3952,
+              "f1": 0.5373,
+              "accuracy": 0.9271,
+              "always_no_accuracy": 0.8929,
+              "ece": 0.0204,
+              "brier": 0.0659,
+              "confusion_matrix": {
+                "tn": 51607,
+                "fp": 474,
+                "fn": 3777,
+                "tp": 2468
+              }
+            }
+          },
+          "test_y1_ci95": {
+            "point": 0.6935,
+            "mean": 0.6934,
+            "std": 0.0123,
+            "ci95": [
+              0.6688,
+              0.7143
+            ],
+            "n_blocks": 21,
+            "n_boot": 300
+          },
+          "recall_at_fa": {
+            "fa_le_2_per_min": {
+              "target_fa_per_min": 2.0,
+              "attainable": true,
+              "threshold": 0.758,
+              "fa_per_min": 1.974,
+              "frame_recall": 0.4155,
+              "event_recall": 0.7485,
+              "handoff_success_rate": 0.7485,
+              "outage_reduction_pct": 71.29
+            },
+            "fa_le_6_per_min": {
+              "target_fa_per_min": 6.0,
+              "attainable": true,
+              "threshold": 0.151,
+              "fa_per_min": 5.895,
+              "frame_recall": 0.6723,
+              "event_recall": 0.8839,
+              "handoff_success_rate": 0.8839,
+              "outage_reduction_pct": 77.82
+            }
+          },
+          "lead_time_4b": {
+            "<0.5s": {
+              "n_frames": 1429,
+              "frame_recall": 0.7915,
+              "n_events_covered": 516,
+              "event_recall": 0.814
+            },
+            "0.5-1s": {
+              "n_frames": 1726,
+              "frame_recall": 0.4641,
+              "n_events_covered": 498,
+              "event_recall": 0.5924
+            },
+            "1-1.5s": {
+              "n_frames": 1448,
+              "frame_recall": 0.1153,
+              "n_events_covered": 482,
+              "event_recall": 0.222
+            },
+            "1.5-2s": {
+              "n_frames": 1643,
+              "frame_recall": 0.0316,
+              "n_events_covered": 463,
+              "event_recall": 0.0518
+            }
+          },
+          "lead_time_3b": {
+            "<0.5s": {
+              "n_frames": 1429,
+              "frame_recall": 0.7915,
+              "n_events_covered": 516,
+              "event_recall": 0.814
+            },
+            "0.5-1s": {
+              "n_frames": 1726,
+              "frame_recall": 0.4641,
+              "n_events_covered": 498,
+              "event_recall": 0.5924
+            },
+            "1-2s": {
+              "n_frames": 3091,
+              "frame_recall": 0.0709,
+              "n_events_covered": 483,
+              "event_recall": 0.2236
+            }
+          },
+          "handoff_test": {
+            "n_events": 517,
+            "n_success": 435,
+            "n_late": 0,
+            "n_missed": 82,
+            "n_censored": 0,
+            "false_alarms": 408,
+            "duration_min": 138.772,
+            "fa_per_min": 2.94,
+            "success_rate": 0.8414,
+            "detection_rate": 0.8414,
+            "outage_reduction_pct": 78.86
+          },
+          "val_handoff_thr": 0.55,
+          "ckpt": "results/real_data/phase26/phase2_3_4/ms_6_geom_aware_traj_tcn_T45_s0.pt",
+          "elapsed_s": 647.77
+        },
+        {
+          "name": "ms_6_geom_aware_traj_tcn",
+          "T": 45,
+          "seed": 1,
+          "val_mean_pr": 0.6022,
+          "val_y1_pr": 0.6422,
+          "val_metrics": {
+            "y_0.5": {
+              "n": 117838,
+              "pos": 3191,
+              "base_rate": 0.02708,
+              "threshold": 0.2,
+              "pr_auc": 0.6828,
+              "roc_auc": 0.9012,
+              "precision": 0.6567,
+              "recall": 0.6966,
+              "f1": 0.6761,
+              "accuracy": 0.9819,
+              "always_no_accuracy": 0.9729,
+              "ece": 0.0044,
+              "brier": 0.0131,
+              "confusion_matrix": {
+                "tn": 113485,
+                "fp": 1162,
+                "fn": 968,
+                "tp": 2223
+              }
+            },
+            "y_1": {
+              "n": 117823,
+              "pos": 7146,
+              "base_rate": 0.06065,
+              "threshold": 0.25,
+              "pr_auc": 0.6422,
+              "roc_auc": 0.8191,
+              "precision": 0.7488,
+              "recall": 0.6129,
+              "f1": 0.6741,
+              "accuracy": 0.9641,
+              "always_no_accuracy": 0.9393,
+              "ece": 0.005,
+              "brier": 0.0302,
+              "confusion_matrix": {
+                "tn": 109208,
+                "fp": 1469,
+                "fn": 2766,
+                "tp": 4380
+              }
+            },
+            "y_2": {
+              "n": 117790,
+              "pos": 14002,
+              "base_rate": 0.118873,
+              "threshold": 0.25,
+              "pr_auc": 0.4817,
+              "roc_auc": 0.6827,
+              "precision": 0.7638,
+              "recall": 0.3717,
+              "f1": 0.5,
+              "accuracy": 0.9116,
+              "always_no_accuracy": 0.8811,
+              "ece": 0.0054,
+              "brier": 0.077,
+              "confusion_matrix": {
+                "tn": 102179,
+                "fp": 1609,
+                "fn": 8798,
+                "tp": 5204
+              }
+            }
+          },
+          "test_metrics": {
+            "y_0.5": {
+              "n": 58359,
+              "pos": 1429,
+              "base_rate": 0.024486,
+              "threshold": 0.2,
+              "pr_auc": 0.755,
+              "roc_auc": 0.9336,
+              "precision": 0.6887,
+              "recall": 0.7292,
+              "f1": 0.7084,
+              "accuracy": 0.9853,
+              "always_no_accuracy": 0.9755,
+              "ece": 0.004,
+              "brier": 0.0103,
+              "confusion_matrix": {
+                "tn": 56459,
+                "fp": 471,
+                "fn": 387,
+                "tp": 1042
+              }
+            },
+            "y_1": {
+              "n": 58349,
+              "pos": 3155,
+              "base_rate": 0.054071,
+              "threshold": 0.25,
+              "pr_auc": 0.699,
+              "roc_auc": 0.8451,
+              "precision": 0.8161,
+              "recall": 0.6358,
+              "f1": 0.7148,
+              "accuracy": 0.9726,
+              "always_no_accuracy": 0.9459,
+              "ece": 0.0093,
+              "brier": 0.0238,
+              "confusion_matrix": {
+                "tn": 54742,
+                "fp": 452,
+                "fn": 1149,
+                "tp": 2006
+              }
+            },
+            "y_2": {
+              "n": 58326,
+              "pos": 6245,
+              "base_rate": 0.107071,
+              "threshold": 0.25,
+              "pr_auc": 0.5181,
+              "roc_auc": 0.7001,
+              "precision": 0.8593,
+              "recall": 0.3845,
+              "f1": 0.5313,
+              "accuracy": 0.9274,
+              "always_no_accuracy": 0.8929,
+              "ece": 0.019,
+              "brier": 0.066,
+              "confusion_matrix": {
+                "tn": 51688,
+                "fp": 393,
+                "fn": 3844,
+                "tp": 2401
+              }
+            }
+          },
+          "test_y1_ci95": {
+            "point": 0.699,
+            "mean": 0.6987,
+            "std": 0.011,
+            "ci95": [
+              0.6741,
+              0.7181
+            ],
+            "n_blocks": 21,
+            "n_boot": 300
+          },
+          "recall_at_fa": {
+            "fa_le_2_per_min": {
+              "target_fa_per_min": 2.0,
+              "attainable": true,
+              "threshold": 0.758,
+              "fa_per_min": 1.866,
+              "frame_recall": 0.4428,
+              "event_recall": 0.7602,
+              "handoff_success_rate": 0.7602,
+              "outage_reduction_pct": 72.65
+            },
+            "fa_le_6_per_min": {
+              "target_fa_per_min": 6.0,
+              "attainable": true,
+              "threshold": 0.151,
+              "fa_per_min": 5.318,
+              "frame_recall": 0.6567,
+              "event_recall": 0.8839,
+              "handoff_success_rate": 0.8839,
+              "outage_reduction_pct": 78.86
+            }
+          },
+          "lead_time_4b": {
+            "<0.5s": {
+              "n_frames": 1429,
+              "frame_recall": 0.7901,
+              "n_events_covered": 516,
+              "event_recall": 0.8198
+            },
+            "0.5-1s": {
+              "n_frames": 1726,
+              "frame_recall": 0.4774,
+              "n_events_covered": 498,
+              "event_recall": 0.6044
+            },
+            "1-1.5s": {
+              "n_frames": 1448,
+              "frame_recall": 0.1291,
+              "n_events_covered": 482,
+              "event_recall": 0.2365
+            },
+            "1.5-2s": {
+              "n_frames": 1643,
+              "frame_recall": 0.0329,
+              "n_events_covered": 463,
+              "event_recall": 0.0518
+            }
+          },
+          "lead_time_3b": {
+            "<0.5s": {
+              "n_frames": 1429,
+              "frame_recall": 0.7901,
+              "n_events_covered": 516,
+              "event_recall": 0.8198
+            },
+            "0.5-1s": {
+              "n_frames": 1726,
+              "frame_recall": 0.4774,
+              "n_events_covered": 498,
+              "event_recall": 0.6044
+            },
+            "1-2s": {
+              "n_frames": 3091,
+              "frame_recall": 0.078,
+              "n_events_covered": 483,
+              "event_recall": 0.2381
+            }
+          },
+          "handoff_test": {
+            "n_events": 517,
+            "n_success": 436,
+            "n_late": 0,
+            "n_missed": 81,
+            "n_censored": 0,
+            "false_alarms": 400,
+            "duration_min": 138.772,
+            "fa_per_min": 2.882,
+            "success_rate": 0.8433,
+            "detection_rate": 0.8433,
+            "outage_reduction_pct": 79.15
+          },
+          "val_handoff_thr": 0.5,
+          "ckpt": "results/real_data/phase26/phase2_3_4/ms_6_geom_aware_traj_tcn_T45_s1.pt",
+          "elapsed_s": 471.55
+        },
+        {
+          "name": "ms_6_geom_aware_traj_tcn",
+          "T": 45,
+          "seed": 2,
+          "val_mean_pr": 0.5861,
+          "val_y1_pr": 0.633,
+          "val_metrics": {
+            "y_0.5": {
+              "n": 117838,
+              "pos": 3191,
+              "base_rate": 0.02708,
+              "threshold": 0.25,
+              "pr_auc": 0.6469,
+              "roc_auc": 0.9102,
+              "precision": 0.6692,
+              "recall": 0.6346,
+              "f1": 0.6514,
+              "accuracy": 0.9816,
+              "always_no_accuracy": 0.9729,
+              "ece": 0.0066,
+              "brier": 0.0145,
+              "confusion_matrix": {
+                "tn": 113646,
+                "fp": 1001,
+                "fn": 1166,
+                "tp": 2025
+              }
+            },
+            "y_1": {
+              "n": 117823,
+              "pos": 7146,
+              "base_rate": 0.06065,
+              "threshold": 0.30000000000000004,
+              "pr_auc": 0.633,
+              "roc_auc": 0.823,
+              "precision": 0.7415,
+              "recall": 0.6106,
+              "f1": 0.6697,
+              "accuracy": 0.9635,
+              "always_no_accuracy": 0.9393,
+              "ece": 0.0066,
+              "brier": 0.0309,
+              "confusion_matrix": {
+                "tn": 109156,
+                "fp": 1521,
+                "fn": 2783,
+                "tp": 4363
+              }
+            },
+            "y_2": {
+              "n": 117790,
+              "pos": 14002,
+              "base_rate": 0.118873,
+              "threshold": 0.30000000000000004,
+              "pr_auc": 0.4784,
+              "roc_auc": 0.6798,
+              "precision": 0.7522,
+              "recall": 0.3764,
+              "f1": 0.5017,
+              "accuracy": 0.9111,
+              "always_no_accuracy": 0.8811,
+              "ece": 0.0075,
+              "brier": 0.0775,
+              "confusion_matrix": {
+                "tn": 102052,
+                "fp": 1736,
+                "fn": 8732,
+                "tp": 5270
+              }
+            }
+          },
+          "test_metrics": {
+            "y_0.5": {
+              "n": 58359,
+              "pos": 1429,
+              "base_rate": 0.024486,
+              "threshold": 0.25,
+              "pr_auc": 0.7317,
+              "roc_auc": 0.9334,
+              "precision": 0.7294,
+              "recall": 0.6641,
+              "f1": 0.6952,
+              "accuracy": 0.9857,
+              "always_no_accuracy": 0.9755,
+              "ece": 0.0068,
+              "brier": 0.0113,
+              "confusion_matrix": {
+                "tn": 56578,
+                "fp": 352,
+                "fn": 480,
+                "tp": 949
+              }
+            },
+            "y_1": {
+              "n": 58349,
+              "pos": 3155,
+              "base_rate": 0.054071,
+              "threshold": 0.30000000000000004,
+              "pr_auc": 0.6934,
+              "roc_auc": 0.8486,
+              "precision": 0.821,
+              "recall": 0.6396,
+              "f1": 0.719,
+              "accuracy": 0.973,
+              "always_no_accuracy": 0.9459,
+              "ece": 0.0118,
+              "brier": 0.0242,
+              "confusion_matrix": {
+                "tn": 54754,
+                "fp": 440,
+                "fn": 1137,
+                "tp": 2018
+              }
+            },
+            "y_2": {
+              "n": 58326,
+              "pos": 6245,
+              "base_rate": 0.107071,
+              "threshold": 0.30000000000000004,
+              "pr_auc": 0.5173,
+              "roc_auc": 0.701,
+              "precision": 0.8756,
+              "recall": 0.391,
+              "f1": 0.5406,
+              "accuracy": 0.9288,
+              "always_no_accuracy": 0.8929,
+              "ece": 0.0213,
+              "brier": 0.0661,
+              "confusion_matrix": {
+                "tn": 51734,
+                "fp": 347,
+                "fn": 3803,
+                "tp": 2442
+              }
+            }
+          },
+          "test_y1_ci95": {
+            "point": 0.6934,
+            "mean": 0.6927,
+            "std": 0.0108,
+            "ci95": [
+              0.6696,
+              0.7124
+            ],
+            "n_blocks": 21,
+            "n_boot": 300
+          },
+          "recall_at_fa": {
+            "fa_le_2_per_min": {
+              "target_fa_per_min": 2.0,
+              "attainable": true,
+              "threshold": 0.758,
+              "fa_per_min": 1.794,
+              "frame_recall": 0.3746,
+              "event_recall": 0.7389,
+              "handoff_success_rate": 0.7389,
+              "outage_reduction_pct": 70.65
+            },
+            "fa_le_6_per_min": {
+              "target_fa_per_min": 6.0,
+              "attainable": true,
+              "threshold": 0.201,
+              "fa_per_min": 4.792,
+              "frame_recall": 0.6662,
+              "event_recall": 0.8781,
+              "handoff_success_rate": 0.8781,
+              "outage_reduction_pct": 79.22
+            }
+          },
+          "lead_time_4b": {
+            "<0.5s": {
+              "n_frames": 1429,
+              "frame_recall": 0.7929,
+              "n_events_covered": 516,
+              "event_recall": 0.812
+            },
+            "0.5-1s": {
+              "n_frames": 1726,
+              "frame_recall": 0.4907,
+              "n_events_covered": 498,
+              "event_recall": 0.6305
+            },
+            "1-1.5s": {
+              "n_frames": 1448,
+              "frame_recall": 0.1395,
+              "n_events_covered": 482,
+              "event_recall": 0.249
+            },
+            "1.5-2s": {
+              "n_frames": 1643,
+              "frame_recall": 0.039,
+              "n_events_covered": 463,
+              "event_recall": 0.0562
+            }
+          },
+          "lead_time_3b": {
+            "<0.5s": {
+              "n_frames": 1429,
+              "frame_recall": 0.7929,
+              "n_events_covered": 516,
+              "event_recall": 0.812
+            },
+            "0.5-1s": {
+              "n_frames": 1726,
+              "frame_recall": 0.4907,
+              "n_events_covered": 498,
+              "event_recall": 0.6305
+            },
+            "1-2s": {
+              "n_frames": 3091,
+              "frame_recall": 0.0861,
+              "n_events_covered": 483,
+              "event_recall": 0.2526
+            }
+          },
+          "handoff_test": {
+            "n_events": 517,
+            "n_success": 435,
+            "n_late": 0,
+            "n_missed": 82,
+            "n_censored": 0,
+            "false_alarms": 424,
+            "duration_min": 138.772,
+            "fa_per_min": 3.055,
+            "success_rate": 0.8414,
+            "detection_rate": 0.8414,
+            "outage_reduction_pct": 78.65
+          },
+          "val_handoff_thr": 0.45,
+          "ckpt": "results/real_data/phase26/phase2_3_4/ms_6_geom_aware_traj_tcn_T45_s2.pt",
+          "elapsed_s": 409.89
+        }
+      ],
+      "val_y1_mean": 0.6394,
+      "val_y1_std": 0.0045,
+      "y05_mean": 0.7422,
+      "y1_mean": 0.6953,
+      "y1_std": 0.0026,
+      "y2_mean": 0.5184,
+      "lt_lt05_mean": 0.7915,
+      "lt_05_1_mean": 0.4774,
+      "lt_1_2_mean": 0.0783
+    },
+    "7_geom_multi_obj_fusion": {
+      "T": 27,
+      "runs": [
+        {
+          "name": "ms_7_geom_multi_obj_fusion",
+          "T": 27,
+          "seed": 0,
+          "val_mean_pr": 0.5968,
+          "val_y1_pr": 0.6444,
+          "val_metrics": {
+            "y_0.5": {
+              "n": 117926,
+              "pos": 3191,
+              "base_rate": 0.027059,
+              "threshold": 0.30000000000000004,
+              "pr_auc": 0.667,
+              "roc_auc": 0.8897,
+              "precision": 0.6455,
+              "recall": 0.6841,
+              "f1": 0.6642,
+              "accuracy": 0.9813,
+              "always_no_accuracy": 0.9729,
+              "ece": 0.0017,
+              "brier": 0.0133,
+              "confusion_matrix": {
+                "tn": 113536,
+                "fp": 1199,
+                "fn": 1008,
+                "tp": 2183
+              }
+            },
+            "y_1": {
+              "n": 117911,
+              "pos": 7146,
+              "base_rate": 0.060605,
+              "threshold": 0.35,
+              "pr_auc": 0.6444,
+              "roc_auc": 0.8213,
+              "precision": 0.7431,
+              "recall": 0.6031,
+              "f1": 0.6658,
+              "accuracy": 0.9633,
+              "always_no_accuracy": 0.9394,
+              "ece": 0.0049,
+              "brier": 0.0305,
+              "confusion_matrix": {
+                "tn": 109275,
+                "fp": 1490,
+                "fn": 2836,
+                "tp": 4310
+              }
+            },
+            "y_2": {
+              "n": 117878,
+              "pos": 14002,
+              "base_rate": 0.118784,
+              "threshold": 0.30000000000000004,
+              "pr_auc": 0.4791,
+              "roc_auc": 0.6716,
+              "precision": 0.757,
+              "recall": 0.3791,
+              "f1": 0.5052,
+              "accuracy": 0.9118,
+              "always_no_accuracy": 0.8812,
+              "ece": 0.02,
+              "brier": 0.0782,
+              "confusion_matrix": {
+                "tn": 102172,
+                "fp": 1704,
+                "fn": 8694,
+                "tp": 5308
+              }
+            }
+          },
+          "test_metrics": {
+            "y_0.5": {
+              "n": 58413,
+              "pos": 1429,
+              "base_rate": 0.024464,
+              "threshold": 0.30000000000000004,
+              "pr_auc": 0.7536,
+              "roc_auc": 0.9312,
+              "precision": 0.7172,
+              "recall": 0.7047,
+              "f1": 0.7109,
+              "accuracy": 0.986,
+              "always_no_accuracy": 0.9755,
+              "ece": 0.0029,
+              "brier": 0.0105,
+              "confusion_matrix": {
+                "tn": 56587,
+                "fp": 397,
+                "fn": 422,
+                "tp": 1007
+              }
+            },
+            "y_1": {
+              "n": 58403,
+              "pos": 3155,
+              "base_rate": 0.054021,
+              "threshold": 0.35,
+              "pr_auc": 0.7186,
+              "roc_auc": 0.8719,
+              "precision": 0.8384,
+              "recall": 0.625,
+              "f1": 0.7162,
+              "accuracy": 0.9732,
+              "always_no_accuracy": 0.946,
+              "ece": 0.0082,
+              "brier": 0.024,
+              "confusion_matrix": {
+                "tn": 54868,
+                "fp": 380,
+                "fn": 1183,
+                "tp": 1972
+              }
+            },
+            "y_2": {
+              "n": 58380,
+              "pos": 6245,
+              "base_rate": 0.106972,
+              "threshold": 0.30000000000000004,
+              "pr_auc": 0.542,
+              "roc_auc": 0.7189,
+              "precision": 0.9198,
+              "recall": 0.3822,
+              "f1": 0.54,
+              "accuracy": 0.9304,
+              "always_no_accuracy": 0.893,
+              "ece": 0.019,
+              "brier": 0.0656,
+              "confusion_matrix": {
+                "tn": 51927,
+                "fp": 208,
+                "fn": 3858,
+                "tp": 2387
+              }
+            }
+          },
+          "test_y1_ci95": {
+            "point": 0.7186,
+            "mean": 0.72,
+            "std": 0.0175,
+            "ci95": [
+              0.6827,
+              0.7549
+            ],
+            "n_blocks": 21,
+            "n_boot": 300
+          },
+          "recall_at_fa": {
+            "fa_le_2_per_min": {
+              "target_fa_per_min": 2.0,
+              "attainable": true,
+              "threshold": 0.707,
+              "fa_per_min": 1.765,
+              "frame_recall": 0.4368,
+              "event_recall": 0.7524,
+              "handoff_success_rate": 0.7524,
+              "outage_reduction_pct": 72.05
+            },
+            "fa_le_6_per_min": {
+              "target_fa_per_min": 6.0,
+              "attainable": true,
+              "threshold": 0.151,
+              "fa_per_min": 5.671,
+              "frame_recall": 0.6719,
+              "event_recall": 0.8801,
+              "handoff_success_rate": 0.8801,
+              "outage_reduction_pct": 77.84
+            }
+          },
+          "lead_time_4b": {
+            "<0.5s": {
+              "n_frames": 1429,
+              "frame_recall": 0.788,
+              "n_events_covered": 516,
+              "event_recall": 0.8178
+            },
+            "0.5-1s": {
+              "n_frames": 1726,
+              "frame_recall": 0.4432,
+              "n_events_covered": 498,
+              "event_recall": 0.5884
+            },
+            "1-1.5s": {
+              "n_frames": 1448,
+              "frame_recall": 0.1174,
+              "n_events_covered": 482,
+              "event_recall": 0.2116
+            },
+            "1.5-2s": {
+              "n_frames": 1643,
+              "frame_recall": 0.0298,
+              "n_events_covered": 463,
+              "event_recall": 0.0475
+            }
+          },
+          "lead_time_3b": {
+            "<0.5s": {
+              "n_frames": 1429,
+              "frame_recall": 0.788,
+              "n_events_covered": 516,
+              "event_recall": 0.8178
+            },
+            "0.5-1s": {
+              "n_frames": 1726,
+              "frame_recall": 0.4432,
+              "n_events_covered": 498,
+              "event_recall": 0.5884
+            },
+            "1-2s": {
+              "n_frames": 3091,
+              "frame_recall": 0.0709,
+              "n_events_covered": 483,
+              "event_recall": 0.2153
+            }
+          },
+          "handoff_test": {
+            "n_events": 517,
+            "n_success": 435,
+            "n_late": 0,
+            "n_missed": 82,
+            "n_censored": 0,
+            "false_alarms": 337,
+            "duration_min": 138.772,
+            "fa_per_min": 2.428,
+            "success_rate": 0.8414,
+            "detection_rate": 0.8414,
+            "outage_reduction_pct": 79.77
+          },
+          "val_handoff_thr": 0.55,
+          "ckpt": "results/real_data/phase26/phase2_3_4/ms_7_geom_multi_obj_fusion_T27_s0.pt",
+          "elapsed_s": 309.53
+        },
+        {
+          "name": "ms_7_geom_multi_obj_fusion",
+          "T": 27,
+          "seed": 1,
+          "val_mean_pr": 0.607,
+          "val_y1_pr": 0.6542,
+          "val_metrics": {
+            "y_0.5": {
+              "n": 117926,
+              "pos": 3191,
+              "base_rate": 0.027059,
+              "threshold": 0.30000000000000004,
+              "pr_auc": 0.6655,
+              "roc_auc": 0.9071,
+              "precision": 0.6344,
+              "recall": 0.6835,
+              "f1": 0.658,
+              "accuracy": 0.9808,
+              "always_no_accuracy": 0.9729,
+              "ece": 0.0018,
+              "brier": 0.0135,
+              "confusion_matrix": {
+                "tn": 113478,
+                "fp": 1257,
+                "fn": 1010,
+                "tp": 2181
+              }
+            },
+            "y_1": {
+              "n": 117911,
+              "pos": 7146,
+              "base_rate": 0.060605,
+              "threshold": 0.35,
+              "pr_auc": 0.6542,
+              "roc_auc": 0.8417,
+              "precision": 0.7275,
+              "recall": 0.618,
+              "f1": 0.6683,
+              "accuracy": 0.9628,
+              "always_no_accuracy": 0.9394,
+              "ece": 0.0037,
+              "brier": 0.0302,
+              "confusion_matrix": {
+                "tn": 109111,
+                "fp": 1654,
+                "fn": 2730,
+                "tp": 4416
+              }
+            },
+            "y_2": {
+              "n": 117878,
+              "pos": 14002,
+              "base_rate": 0.118784,
+              "threshold": 0.25,
+              "pr_auc": 0.5014,
+              "roc_auc": 0.7062,
+              "precision": 0.7078,
+              "recall": 0.404,
+              "f1": 0.5144,
+              "accuracy": 0.9094,
+              "always_no_accuracy": 0.8812,
+              "ece": 0.0068,
+              "brier": 0.0761,
+              "confusion_matrix": {
+                "tn": 101541,
+                "fp": 2335,
+                "fn": 8345,
+                "tp": 5657
+              }
+            }
+          },
+          "test_metrics": {
+            "y_0.5": {
+              "n": 58413,
+              "pos": 1429,
+              "base_rate": 0.024464,
+              "threshold": 0.30000000000000004,
+              "pr_auc": 0.7663,
+              "roc_auc": 0.9353,
+              "precision": 0.7102,
+              "recall": 0.7341,
+              "f1": 0.722,
+              "accuracy": 0.9862,
+              "always_no_accuracy": 0.9755,
+              "ece": 0.0043,
+              "brier": 0.0102,
+              "confusion_matrix": {
+                "tn": 56556,
+                "fp": 428,
+                "fn": 380,
+                "tp": 1049
+              }
+            },
+            "y_1": {
+              "n": 58403,
+              "pos": 3155,
+              "base_rate": 0.054021,
+              "threshold": 0.35,
+              "pr_auc": 0.728,
+              "roc_auc": 0.8823,
+              "precision": 0.8016,
+              "recall": 0.6583,
+              "f1": 0.7229,
+              "accuracy": 0.9727,
+              "always_no_accuracy": 0.946,
+              "ece": 0.0111,
+              "brier": 0.0232,
+              "confusion_matrix": {
+                "tn": 54734,
+                "fp": 514,
+                "fn": 1078,
+                "tp": 2077
+              }
+            },
+            "y_2": {
+              "n": 58380,
+              "pos": 6245,
+              "base_rate": 0.106972,
+              "threshold": 0.25,
+              "pr_auc": 0.5554,
+              "roc_auc": 0.7314,
+              "precision": 0.8171,
+              "recall": 0.4335,
+              "f1": 0.5664,
+              "accuracy": 0.929,
+              "always_no_accuracy": 0.893,
+              "ece": 0.0225,
+              "brier": 0.0635,
+              "confusion_matrix": {
+                "tn": 51529,
+                "fp": 606,
+                "fn": 3538,
+                "tp": 2707
+              }
+            }
+          },
+          "test_y1_ci95": {
+            "point": 0.728,
+            "mean": 0.73,
+            "std": 0.0197,
+            "ci95": [
+              0.6908,
+              0.7696
+            ],
+            "n_blocks": 21,
+            "n_boot": 300
+          },
+          "recall_at_fa": {
+            "fa_le_2_per_min": {
+              "target_fa_per_min": 2.0,
+              "attainable": true,
+              "threshold": 0.808,
+              "fa_per_min": 1.902,
+              "frame_recall": 0.3563,
+              "event_recall": 0.7311,
+              "handoff_success_rate": 0.7311,
+              "outage_reduction_pct": 69.68
+            },
+            "fa_le_6_per_min": {
+              "target_fa_per_min": 6.0,
+              "attainable": true,
+              "threshold": 0.252,
+              "fa_per_min": 5.361,
+              "frame_recall": 0.6821,
+              "event_recall": 0.8801,
+              "handoff_success_rate": 0.8801,
+              "outage_reduction_pct": 78.39
+            }
+          },
+          "lead_time_4b": {
+            "<0.5s": {
+              "n_frames": 1429,
+              "frame_recall": 0.8055,
+              "n_events_covered": 516,
+              "event_recall": 0.8178
+            },
+            "0.5-1s": {
+              "n_frames": 1726,
+              "frame_recall": 0.4849,
+              "n_events_covered": 498,
+              "event_recall": 0.6225
+            },
+            "1-1.5s": {
+              "n_frames": 1448,
+              "frame_recall": 0.1409,
+              "n_events_covered": 482,
+              "event_recall": 0.2469
+            },
+            "1.5-2s": {
+              "n_frames": 1643,
+              "frame_recall": 0.0396,
+              "n_events_covered": 463,
+              "event_recall": 0.0626
+            }
+          },
+          "lead_time_3b": {
+            "<0.5s": {
+              "n_frames": 1429,
+              "frame_recall": 0.8055,
+              "n_events_covered": 516,
+              "event_recall": 0.8178
+            },
+            "0.5-1s": {
+              "n_frames": 1726,
+              "frame_recall": 0.4849,
+              "n_events_covered": 498,
+              "event_recall": 0.6225
+            },
+            "1-2s": {
+              "n_frames": 3091,
+              "frame_recall": 0.087,
+              "n_events_covered": 483,
+              "event_recall": 0.2505
+            }
+          },
+          "handoff_test": {
+            "n_events": 517,
+            "n_success": 436,
+            "n_late": 0,
+            "n_missed": 81,
+            "n_censored": 0,
+            "false_alarms": 401,
+            "duration_min": 138.772,
+            "fa_per_min": 2.89,
+            "success_rate": 0.8433,
+            "detection_rate": 0.8433,
+            "outage_reduction_pct": 79.14
+          },
+          "val_handoff_thr": 0.6,
+          "ckpt": "results/real_data/phase26/phase2_3_4/ms_7_geom_multi_obj_fusion_T27_s1.pt",
+          "elapsed_s": 384.98
+        },
+        {
+          "name": "ms_7_geom_multi_obj_fusion",
+          "T": 27,
+          "seed": 2,
+          "val_mean_pr": 0.613,
+          "val_y1_pr": 0.6611,
+          "val_metrics": {
+            "y_0.5": {
+              "n": 117926,
+              "pos": 3191,
+              "base_rate": 0.027059,
+              "threshold": 0.25,
+              "pr_auc": 0.6752,
+              "roc_auc": 0.9069,
+              "precision": 0.6438,
+              "recall": 0.707,
+              "f1": 0.6739,
+              "accuracy": 0.9815,
+              "always_no_accuracy": 0.9729,
+              "ece": 0.0018,
+              "brier": 0.0132,
+              "confusion_matrix": {
+                "tn": 113487,
+                "fp": 1248,
+                "fn": 935,
+                "tp": 2256
+              }
+            },
+            "y_1": {
+              "n": 117911,
+              "pos": 7146,
+              "base_rate": 0.060605,
+              "threshold": 0.35,
+              "pr_auc": 0.6611,
+              "roc_auc": 0.8459,
+              "precision": 0.7431,
+              "recall": 0.6166,
+              "f1": 0.674,
+              "accuracy": 0.9638,
+              "always_no_accuracy": 0.9394,
+              "ece": 0.0033,
+              "brier": 0.0298,
+              "confusion_matrix": {
+                "tn": 109242,
+                "fp": 1523,
+                "fn": 2740,
+                "tp": 4406
+              }
+            },
+            "y_2": {
+              "n": 117878,
+              "pos": 14002,
+              "base_rate": 0.118784,
+              "threshold": 0.25,
+              "pr_auc": 0.5026,
+              "roc_auc": 0.7055,
+              "precision": 0.7016,
+              "recall": 0.4108,
+              "f1": 0.5182,
+              "accuracy": 0.9093,
+              "always_no_accuracy": 0.8812,
+              "ece": 0.0117,
+              "brier": 0.0758,
+              "confusion_matrix": {
+                "tn": 101430,
+                "fp": 2446,
+                "fn": 8250,
+                "tp": 5752
+              }
+            }
+          },
+          "test_metrics": {
+            "y_0.5": {
+              "n": 58413,
+              "pos": 1429,
+              "base_rate": 0.024464,
+              "threshold": 0.25,
+              "pr_auc": 0.7767,
+              "roc_auc": 0.9515,
+              "precision": 0.7163,
+              "recall": 0.7299,
+              "f1": 0.7231,
+              "accuracy": 0.9863,
+              "always_no_accuracy": 0.9755,
+              "ece": 0.0041,
+              "brier": 0.0099,
+              "confusion_matrix": {
+                "tn": 56571,
+                "fp": 413,
+                "fn": 386,
+                "tp": 1043
+              }
+            },
+            "y_1": {
+              "n": 58403,
+              "pos": 3155,
+              "base_rate": 0.054021,
+              "threshold": 0.35,
+              "pr_auc": 0.7325,
+              "roc_auc": 0.8957,
+              "precision": 0.8265,
+              "recall": 0.6539,
+              "f1": 0.7301,
+              "accuracy": 0.9739,
+              "always_no_accuracy": 0.946,
+              "ece": 0.0119,
+              "brier": 0.0229,
+              "confusion_matrix": {
+                "tn": 54815,
+                "fp": 433,
+                "fn": 1092,
+                "tp": 2063
+              }
+            },
+            "y_2": {
+              "n": 58380,
+              "pos": 6245,
+              "base_rate": 0.106972,
+              "threshold": 0.25,
+              "pr_auc": 0.5455,
+              "roc_auc": 0.729,
+              "precision": 0.7898,
+              "recall": 0.4296,
+              "f1": 0.5565,
+              "accuracy": 0.9268,
+              "always_no_accuracy": 0.893,
+              "ece": 0.0234,
+              "brier": 0.0642,
+              "confusion_matrix": {
+                "tn": 51421,
+                "fp": 714,
+                "fn": 3562,
+                "tp": 2683
+              }
+            }
+          },
+          "test_y1_ci95": {
+            "point": 0.7325,
+            "mean": 0.7353,
+            "std": 0.0168,
+            "ci95": [
+              0.7033,
+              0.7681
+            ],
+            "n_blocks": 21,
+            "n_boot": 300
+          },
+          "recall_at_fa": {
+            "fa_le_2_per_min": {
+              "target_fa_per_min": 2.0,
+              "attainable": true,
+              "threshold": 0.808,
+              "fa_per_min": 1.83,
+              "frame_recall": 0.3582,
+              "event_recall": 0.7021,
+              "handoff_success_rate": 0.7021,
+              "outage_reduction_pct": 66.9
+            },
+            "fa_le_6_per_min": {
+              "target_fa_per_min": 6.0,
+              "attainable": true,
+              "threshold": 0.252,
+              "fa_per_min": 5.469,
+              "frame_recall": 0.6799,
+              "event_recall": 0.8781,
+              "handoff_success_rate": 0.8781,
+              "outage_reduction_pct": 78.0
+            }
+          },
+          "lead_time_4b": {
+            "<0.5s": {
+              "n_frames": 1429,
+              "frame_recall": 0.8118,
+              "n_events_covered": 516,
+              "event_recall": 0.8236
+            },
+            "0.5-1s": {
+              "n_frames": 1726,
+              "frame_recall": 0.5104,
+              "n_events_covered": 498,
+              "event_recall": 0.6647
+            },
+            "1-1.5s": {
+              "n_frames": 1448,
+              "frame_recall": 0.1416,
+              "n_events_covered": 482,
+              "event_recall": 0.2573
+            },
+            "1.5-2s": {
+              "n_frames": 1643,
+              "frame_recall": 0.042,
+              "n_events_covered": 463,
+              "event_recall": 0.0648
+            }
+          },
+          "lead_time_3b": {
+            "<0.5s": {
+              "n_frames": 1429,
+              "frame_recall": 0.8118,
+              "n_events_covered": 516,
+              "event_recall": 0.8236
+            },
+            "0.5-1s": {
+              "n_frames": 1726,
+              "frame_recall": 0.5104,
+              "n_events_covered": 498,
+              "event_recall": 0.6647
+            },
+            "1-2s": {
+              "n_frames": 3091,
+              "frame_recall": 0.0886,
+              "n_events_covered": 483,
+              "event_recall": 0.265
+            }
+          },
+          "handoff_test": {
+            "n_events": 517,
+            "n_success": 437,
+            "n_late": 0,
+            "n_missed": 80,
+            "n_censored": 0,
+            "false_alarms": 430,
+            "duration_min": 138.772,
+            "fa_per_min": 3.099,
+            "success_rate": 0.8453,
+            "detection_rate": 0.8453,
+            "outage_reduction_pct": 78.96
+          },
+          "val_handoff_thr": 0.5,
+          "ckpt": "results/real_data/phase26/phase2_3_4/ms_7_geom_multi_obj_fusion_T27_s2.pt",
+          "elapsed_s": 381.94
+        }
+      ],
+      "val_y1_mean": 0.6532,
+      "val_y1_std": 0.0069,
+      "y05_mean": 0.7655,
+      "y1_mean": 0.7264,
+      "y1_std": 0.0058,
+      "y2_mean": 0.5476,
+      "lt_lt05_mean": 0.8018,
+      "lt_05_1_mean": 0.4795,
+      "lt_1_2_mean": 0.0822
+    },
+    "1_frame_summary_gru": {
+      "T": 10,
+      "runs": [
+        {
+          "name": "ms_1_frame_summary_gru",
+          "T": 10,
+          "seed": 0,
+          "val_mean_pr": 0.596,
+          "val_y1_pr": 0.6354,
+          "val_metrics": {
+            "y_0.5": {
+              "n": 118009,
+              "pos": 3196,
+              "base_rate": 0.027083,
+              "threshold": 0.35,
+              "pr_auc": 0.6765,
+              "roc_auc": 0.8899,
+              "precision": 0.6598,
+              "recall": 0.6674,
+              "f1": 0.6636,
+              "accuracy": 0.9817,
+              "always_no_accuracy": 0.9729,
+              "ece": 0.0024,
+              "brier": 0.0135,
+              "confusion_matrix": {
+                "tn": 113713,
+                "fp": 1100,
+                "fn": 1063,
+                "tp": 2133
+              }
+            },
+            "y_1": {
+              "n": 117994,
+              "pos": 7156,
+              "base_rate": 0.060647,
+              "threshold": 0.4,
+              "pr_auc": 0.6354,
+              "roc_auc": 0.8135,
+              "precision": 0.7566,
+              "recall": 0.5917,
+              "f1": 0.6641,
+              "accuracy": 0.9637,
+              "always_no_accuracy": 0.9394,
+              "ece": 0.0039,
+              "brier": 0.0308,
+              "confusion_matrix": {
+                "tn": 109476,
+                "fp": 1362,
+                "fn": 2922,
+                "tp": 4234
+              }
+            },
+            "y_2": {
+              "n": 117961,
+              "pos": 14023,
+              "base_rate": 0.118878,
+              "threshold": 0.25,
+              "pr_auc": 0.476,
+              "roc_auc": 0.6851,
+              "precision": 0.7179,
+              "recall": 0.3805,
+              "f1": 0.4974,
+              "accuracy": 0.9086,
+              "always_no_accuracy": 0.8811,
+              "ece": 0.0034,
+              "brier": 0.0776,
+              "confusion_matrix": {
+                "tn": 101841,
+                "fp": 2097,
+                "fn": 8687,
+                "tp": 5336
+              }
+            }
+          },
+          "test_metrics": {
+            "y_0.5": {
+              "n": 58464,
+              "pos": 1429,
+              "base_rate": 0.024442,
+              "threshold": 0.35,
+              "pr_auc": 0.7583,
+              "roc_auc": 0.9274,
+              "precision": 0.7171,
+              "recall": 0.7061,
+              "f1": 0.7116,
+              "accuracy": 0.986,
+              "always_no_accuracy": 0.9756,
+              "ece": 0.0064,
+              "brier": 0.0107,
+              "confusion_matrix": {
+                "tn": 56637,
+                "fp": 398,
+                "fn": 420,
+                "tp": 1009
+              }
+            },
+            "y_1": {
+              "n": 58454,
+              "pos": 3155,
+              "base_rate": 0.053974,
+              "threshold": 0.4,
+              "pr_auc": 0.6979,
+              "roc_auc": 0.8416,
+              "precision": 0.8261,
+              "recall": 0.6384,
+              "f1": 0.7202,
+              "accuracy": 0.9732,
+              "always_no_accuracy": 0.946,
+              "ece": 0.0107,
+              "brier": 0.0239,
+              "confusion_matrix": {
+                "tn": 54875,
+                "fp": 424,
+                "fn": 1141,
+                "tp": 2014
+              }
+            },
+            "y_2": {
+              "n": 58431,
+              "pos": 6245,
+              "base_rate": 0.106878,
+              "threshold": 0.25,
+              "pr_auc": 0.531,
+              "roc_auc": 0.7191,
+              "precision": 0.8121,
+              "recall": 0.3979,
+              "f1": 0.5341,
+              "accuracy": 0.9258,
+              "always_no_accuracy": 0.8931,
+              "ece": 0.0186,
+              "brier": 0.065,
+              "confusion_matrix": {
+                "tn": 51611,
+                "fp": 575,
+                "fn": 3760,
+                "tp": 2485
+              }
+            }
+          },
+          "test_y1_ci95": {
+            "point": 0.6979,
+            "mean": 0.6978,
+            "std": 0.0129,
+            "ci95": [
+              0.6731,
+              0.72
+            ],
+            "n_blocks": 21,
+            "n_boot": 300
+          },
+          "recall_at_fa": {
+            "fa_le_2_per_min": {
+              "target_fa_per_min": 2.0,
+              "attainable": true,
+              "threshold": 0.808,
+              "fa_per_min": 1.578,
+              "frame_recall": 0.3861,
+              "event_recall": 0.7331,
+              "handoff_success_rate": 0.7331,
+              "outage_reduction_pct": 70.45
+            },
+            "fa_le_6_per_min": {
+              "target_fa_per_min": 6.0,
+              "attainable": true,
+              "threshold": 0.201,
+              "fa_per_min": 5.354,
+              "frame_recall": 0.6628,
+              "event_recall": 0.8743,
+              "handoff_success_rate": 0.8743,
+              "outage_reduction_pct": 77.82
+            }
+          },
+          "lead_time_4b": {
+            "<0.5s": {
+              "n_frames": 1429,
+              "frame_recall": 0.8328,
+              "n_events_covered": 516,
+              "event_recall": 0.843
+            },
+            "0.5-1s": {
+              "n_frames": 1726,
+              "frame_recall": 0.5278,
+              "n_events_covered": 498,
+              "event_recall": 0.6627
+            },
+            "1-1.5s": {
+              "n_frames": 1448,
+              "frame_recall": 0.1644,
+              "n_events_covered": 482,
+              "event_recall": 0.278
+            },
+            "1.5-2s": {
+              "n_frames": 1643,
+              "frame_recall": 0.059,
+              "n_events_covered": 463,
+              "event_recall": 0.0821
+            }
+          },
+          "lead_time_3b": {
+            "<0.5s": {
+              "n_frames": 1429,
+              "frame_recall": 0.8328,
+              "n_events_covered": 516,
+              "event_recall": 0.843
+            },
+            "0.5-1s": {
+              "n_frames": 1726,
+              "frame_recall": 0.5278,
+              "n_events_covered": 498,
+              "event_recall": 0.6627
+            },
+            "1-2s": {
+              "n_frames": 3091,
+              "frame_recall": 0.1084,
+              "n_events_covered": 483,
+              "event_recall": 0.2816
+            }
+          },
+          "handoff_test": {
+            "n_events": 517,
+            "n_success": 443,
+            "n_late": 0,
+            "n_missed": 74,
+            "n_censored": 0,
+            "false_alarms": 560,
+            "duration_min": 138.772,
+            "fa_per_min": 4.035,
+            "success_rate": 0.8569,
+            "detection_rate": 0.8569,
+            "outage_reduction_pct": 78.44
+          },
+          "val_handoff_thr": 0.35,
+          "ckpt": "results/real_data/phase26/phase2_3_4/ms_1_frame_summary_gru_T10_s0.pt",
+          "elapsed_s": 155.02
+        },
+        {
+          "name": "ms_1_frame_summary_gru",
+          "T": 10,
+          "seed": 1,
+          "val_mean_pr": 0.5859,
+          "val_y1_pr": 0.6317,
+          "val_metrics": {
+            "y_0.5": {
+              "n": 118009,
+              "pos": 3196,
+              "base_rate": 0.027083,
+              "threshold": 0.30000000000000004,
+              "pr_auc": 0.6565,
+              "roc_auc": 0.9087,
+              "precision": 0.5961,
+              "recall": 0.7071,
+              "f1": 0.6469,
+              "accuracy": 0.9791,
+              "always_no_accuracy": 0.9729,
+              "ece": 0.0028,
+              "brier": 0.0141,
+              "confusion_matrix": {
+                "tn": 113282,
+                "fp": 1531,
+                "fn": 936,
+                "tp": 2260
+              }
+            },
+            "y_1": {
+              "n": 117994,
+              "pos": 7156,
+              "base_rate": 0.060647,
+              "threshold": 0.4,
+              "pr_auc": 0.6317,
+              "roc_auc": 0.8329,
+              "precision": 0.7222,
+              "recall": 0.6146,
+              "f1": 0.664,
+              "accuracy": 0.9623,
+              "always_no_accuracy": 0.9394,
+              "ece": 0.0039,
+              "brier": 0.0313,
+              "confusion_matrix": {
+                "tn": 109146,
+                "fp": 1692,
+                "fn": 2758,
+                "tp": 4398
+              }
+            },
+            "y_2": {
+              "n": 117961,
+              "pos": 14023,
+              "base_rate": 0.118878,
+              "threshold": 0.4,
+              "pr_auc": 0.4694,
+              "roc_auc": 0.6954,
+              "precision": 0.7195,
+              "recall": 0.3784,
+              "f1": 0.4959,
+              "accuracy": 0.9086,
+              "always_no_accuracy": 0.8811,
+              "ece": 0.0114,
+              "brier": 0.0789,
+              "confusion_matrix": {
+                "tn": 101869,
+                "fp": 2069,
+                "fn": 8717,
+                "tp": 5306
+              }
+            }
+          },
+          "test_metrics": {
+            "y_0.5": {
+              "n": 58464,
+              "pos": 1429,
+              "base_rate": 0.024442,
+              "threshold": 0.30000000000000004,
+              "pr_auc": 0.751,
+              "roc_auc": 0.936,
+              "precision": 0.6648,
+              "recall": 0.7383,
+              "f1": 0.6996,
+              "accuracy": 0.9845,
+              "always_no_accuracy": 0.9756,
+              "ece": 0.0047,
+              "brier": 0.0109,
+              "confusion_matrix": {
+                "tn": 56503,
+                "fp": 532,
+                "fn": 374,
+                "tp": 1055
+              }
+            },
+            "y_1": {
+              "n": 58454,
+              "pos": 3155,
+              "base_rate": 0.053974,
+              "threshold": 0.4,
+              "pr_auc": 0.6997,
+              "roc_auc": 0.8506,
+              "precision": 0.8335,
+              "recall": 0.646,
+              "f1": 0.7279,
+              "accuracy": 0.9739,
+              "always_no_accuracy": 0.946,
+              "ece": 0.0079,
+              "brier": 0.0237,
+              "confusion_matrix": {
+                "tn": 54892,
+                "fp": 407,
+                "fn": 1117,
+                "tp": 2038
+              }
+            },
+            "y_2": {
+              "n": 58431,
+              "pos": 6245,
+              "base_rate": 0.106878,
+              "threshold": 0.4,
+              "pr_auc": 0.5279,
+              "roc_auc": 0.7122,
+              "precision": 0.8991,
+              "recall": 0.3853,
+              "f1": 0.5394,
+              "accuracy": 0.9297,
+              "always_no_accuracy": 0.8931,
+              "ece": 0.0168,
+              "brier": 0.0653,
+              "confusion_matrix": {
+                "tn": 51916,
+                "fp": 270,
+                "fn": 3839,
+                "tp": 2406
+              }
+            }
+          },
+          "test_y1_ci95": {
+            "point": 0.6997,
+            "mean": 0.6993,
+            "std": 0.0118,
+            "ci95": [
+              0.676,
+              0.7209
+            ],
+            "n_blocks": 21,
+            "n_boot": 300
+          },
+          "recall_at_fa": {
+            "fa_le_2_per_min": {
+              "target_fa_per_min": 2.0,
+              "attainable": true,
+              "threshold": 0.707,
+              "fa_per_min": 1.931,
+              "frame_recall": 0.5074,
+              "event_recall": 0.7853,
+              "handoff_success_rate": 0.7853,
+              "outage_reduction_pct": 75.05
+            },
+            "fa_le_6_per_min": {
+              "target_fa_per_min": 6.0,
+              "attainable": true,
+              "threshold": 0.201,
+              "fa_per_min": 5.095,
+              "frame_recall": 0.67,
+              "event_recall": 0.8743,
+              "handoff_success_rate": 0.8743,
+              "outage_reduction_pct": 78.29
+            }
+          },
+          "lead_time_4b": {
+            "<0.5s": {
+              "n_frames": 1429,
+              "frame_recall": 0.8041,
+              "n_events_covered": 516,
+              "event_recall": 0.8081
+            },
+            "0.5-1s": {
+              "n_frames": 1726,
+              "frame_recall": 0.5087,
+              "n_events_covered": 498,
+              "event_recall": 0.6566
+            },
+            "1-1.5s": {
+              "n_frames": 1448,
+              "frame_recall": 0.1395,
+              "n_events_covered": 482,
+              "event_recall": 0.2448
+            },
+            "1.5-2s": {
+              "n_frames": 1643,
+              "frame_recall": 0.0371,
+              "n_events_covered": 463,
+              "event_recall": 0.0562
+            }
+          },
+          "lead_time_3b": {
+            "<0.5s": {
+              "n_frames": 1429,
+              "frame_recall": 0.8041,
+              "n_events_covered": 516,
+              "event_recall": 0.8081
+            },
+            "0.5-1s": {
+              "n_frames": 1726,
+              "frame_recall": 0.5087,
+              "n_events_covered": 498,
+              "event_recall": 0.6566
+            },
+            "1-2s": {
+              "n_frames": 3091,
+              "frame_recall": 0.0851,
+              "n_events_covered": 483,
+              "event_recall": 0.2464
+            }
+          },
+          "handoff_test": {
+            "n_events": 517,
+            "n_success": 431,
+            "n_late": 0,
+            "n_missed": 86,
+            "n_censored": 0,
+            "false_alarms": 398,
+            "duration_min": 138.772,
+            "fa_per_min": 2.868,
+            "success_rate": 0.8337,
+            "detection_rate": 0.8337,
+            "outage_reduction_pct": 78.21
+          },
+          "val_handoff_thr": 0.55,
+          "ckpt": "results/real_data/phase26/phase2_3_4/ms_1_frame_summary_gru_T10_s1.pt",
+          "elapsed_s": 117.2
+        },
+        {
+          "name": "ms_1_frame_summary_gru",
+          "T": 10,
+          "seed": 2,
+          "val_mean_pr": 0.5868,
+          "val_y1_pr": 0.6413,
+          "val_metrics": {
+            "y_0.5": {
+              "n": 118009,
+              "pos": 3196,
+              "base_rate": 0.027083,
+              "threshold": 0.35,
+              "pr_auc": 0.6386,
+              "roc_auc": 0.9046,
+              "precision": 0.6012,
+              "recall": 0.6737,
+              "f1": 0.6354,
+              "accuracy": 0.9791,
+              "always_no_accuracy": 0.9729,
+              "ece": 0.0054,
+              "brier": 0.015,
+              "confusion_matrix": {
+                "tn": 113385,
+                "fp": 1428,
+                "fn": 1043,
+                "tp": 2153
+              }
+            },
+            "y_1": {
+              "n": 117994,
+              "pos": 7156,
+              "base_rate": 0.060647,
+              "threshold": 0.45000000000000007,
+              "pr_auc": 0.6413,
+              "roc_auc": 0.8312,
+              "precision": 0.718,
+              "recall": 0.5989,
+              "f1": 0.6531,
+              "accuracy": 0.9614,
+              "always_no_accuracy": 0.9394,
+              "ece": 0.0064,
+              "brier": 0.0319,
+              "confusion_matrix": {
+                "tn": 109155,
+                "fp": 1683,
+                "fn": 2870,
+                "tp": 4286
+              }
+            },
+            "y_2": {
+              "n": 117961,
+              "pos": 14023,
+              "base_rate": 0.118878,
+              "threshold": 0.4,
+              "pr_auc": 0.4805,
+              "roc_auc": 0.6849,
+              "precision": 0.7231,
+              "recall": 0.3722,
+              "f1": 0.4915,
+              "accuracy": 0.9084,
+              "always_no_accuracy": 0.8811,
+              "ece": 0.0082,
+              "brier": 0.0787,
+              "confusion_matrix": {
+                "tn": 101939,
+                "fp": 1999,
+                "fn": 8803,
+                "tp": 5220
+              }
+            }
+          },
+          "test_metrics": {
+            "y_0.5": {
+              "n": 58464,
+              "pos": 1429,
+              "base_rate": 0.024442,
+              "threshold": 0.35,
+              "pr_auc": 0.7334,
+              "roc_auc": 0.9347,
+              "precision": 0.683,
+              "recall": 0.7012,
+              "f1": 0.692,
+              "accuracy": 0.9847,
+              "always_no_accuracy": 0.9756,
+              "ece": 0.0068,
+              "brier": 0.0119,
+              "confusion_matrix": {
+                "tn": 56570,
+                "fp": 465,
+                "fn": 427,
+                "tp": 1002
+              }
+            },
+            "y_1": {
+              "n": 58454,
+              "pos": 3155,
+              "base_rate": 0.053974,
+              "threshold": 0.45000000000000007,
+              "pr_auc": 0.6921,
+              "roc_auc": 0.8629,
+              "precision": 0.8038,
+              "recall": 0.6415,
+              "f1": 0.7136,
+              "accuracy": 0.9722,
+              "always_no_accuracy": 0.946,
+              "ece": 0.0112,
+              "brier": 0.0246,
+              "confusion_matrix": {
+                "tn": 54805,
+                "fp": 494,
+                "fn": 1131,
+                "tp": 2024
+              }
+            },
+            "y_2": {
+              "n": 58431,
+              "pos": 6245,
+              "base_rate": 0.106878,
+              "threshold": 0.4,
+              "pr_auc": 0.5327,
+              "roc_auc": 0.7306,
+              "precision": 0.8341,
+              "recall": 0.3984,
+              "f1": 0.5392,
+              "accuracy": 0.9272,
+              "always_no_accuracy": 0.8931,
+              "ece": 0.0218,
+              "brier": 0.0658,
+              "confusion_matrix": {
+                "tn": 51691,
+                "fp": 495,
+                "fn": 3757,
+                "tp": 2488
+              }
+            }
+          },
+          "test_y1_ci95": {
+            "point": 0.6921,
+            "mean": 0.692,
+            "std": 0.0132,
+            "ci95": [
+              0.6671,
+              0.7157
+            ],
+            "n_blocks": 21,
+            "n_boot": 300
+          },
+          "recall_at_fa": {
+            "fa_le_2_per_min": {
+              "target_fa_per_min": 2.0,
+              "attainable": true,
+              "threshold": 0.758,
+              "fa_per_min": 1.564,
+              "frame_recall": 0.3905,
+              "event_recall": 0.7427,
+              "handoff_success_rate": 0.7427,
+              "outage_reduction_pct": 71.5
+            },
+            "fa_le_6_per_min": {
+              "target_fa_per_min": 6.0,
+              "attainable": true,
+              "threshold": 0.302,
+              "fa_per_min": 5.498,
+              "frame_recall": 0.6669,
+              "event_recall": 0.8762,
+              "handoff_success_rate": 0.8762,
+              "outage_reduction_pct": 77.76
+            }
+          },
+          "lead_time_4b": {
+            "<0.5s": {
+              "n_frames": 1429,
+              "frame_recall": 0.8188,
+              "n_events_covered": 516,
+              "event_recall": 0.8217
+            },
+            "0.5-1s": {
+              "n_frames": 1726,
+              "frame_recall": 0.5226,
+              "n_events_covered": 498,
+              "event_recall": 0.6707
+            },
+            "1-1.5s": {
+              "n_frames": 1448,
+              "frame_recall": 0.1575,
+              "n_events_covered": 482,
+              "event_recall": 0.2739
+            },
+            "1.5-2s": {
+              "n_frames": 1643,
+              "frame_recall": 0.0481,
+              "n_events_covered": 463,
+              "event_recall": 0.0734
+            }
+          },
+          "lead_time_3b": {
+            "<0.5s": {
+              "n_frames": 1429,
+              "frame_recall": 0.8188,
+              "n_events_covered": 516,
+              "event_recall": 0.8217
+            },
+            "0.5-1s": {
+              "n_frames": 1726,
+              "frame_recall": 0.5226,
+              "n_events_covered": 498,
+              "event_recall": 0.6707
+            },
+            "1-2s": {
+              "n_frames": 3091,
+              "frame_recall": 0.0993,
+              "n_events_covered": 483,
+              "event_recall": 0.2816
+            }
+          },
+          "handoff_test": {
+            "n_events": 517,
+            "n_success": 437,
+            "n_late": 0,
+            "n_missed": 80,
+            "n_censored": 0,
+            "false_alarms": 485,
+            "duration_min": 138.772,
+            "fa_per_min": 3.495,
+            "success_rate": 0.8453,
+            "detection_rate": 0.8453,
+            "outage_reduction_pct": 78.25
+          },
+          "val_handoff_thr": 0.5,
+          "ckpt": "results/real_data/phase26/phase2_3_4/ms_1_frame_summary_gru_T10_s2.pt",
+          "elapsed_s": 103.21
+        }
+      ],
+      "val_y1_mean": 0.6361,
+      "val_y1_std": 0.004,
+      "y05_mean": 0.7476,
+      "y1_mean": 0.6966,
+      "y1_std": 0.0032,
+      "y2_mean": 0.5305,
+      "lt_lt05_mean": 0.8186,
+      "lt_05_1_mean": 0.5197,
+      "lt_1_2_mean": 0.0976
+    }
+  },
+  "paired_ci_7fus_T10_vs_p22_mm6": {
+    "point_diff": -0.0051,
+    "diff_mean": -0.0046,
+    "diff_std": 0.0111,
+    "ci95": [
+      -0.0246,
+      0.0191
+    ],
+    "excludes_zero": false,
+    "n_blocks": 21,
+    "n_boot": 400
+  },
+  "paired_ci_6geom_T10_vs_1frame_gru": {
+    "point_diff": -0.0174,
+    "diff_mean": -0.0174,
+    "diff_std": 0.0071,
+    "ci95": [
+      -0.032,
+      -0.0052
+    ],
+    "excludes_zero": true,
+    "n_blocks": 21,
+    "n_boot": 400
+  }
+}

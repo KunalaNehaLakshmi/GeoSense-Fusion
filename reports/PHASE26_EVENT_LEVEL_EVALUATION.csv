@@ -1,0 +1,14 @@
+phase,model,split,n_events,n_success,n_late,n_missed,detection_rate,fa_per_min,outage_reduction_pct_sim,recall_at_2fa_min,recall_at_6fa_min,lt_0_05s,lt_05_1s,lt_1_2s
+phase2_3,1_frame_summary_gru,mm6_v2_test,517,443,0,74,0.8569,4.035,78.44,0.3861,0.6628,0.8328,0.5278,0.1084
+phase2_3,2_per_obj_gru,mm6_v2_test,517,410,0,107,0.793,4.533,71.16,0.2288,0.5084,0.6235,0.4079,0.0744
+phase2_3,3_per_obj_causal_tcn,mm6_v2_test,517,411,0,106,0.795,4.316,71.74,0.2311,0.4792,0.6249,0.3841,0.0676
+phase2_3,4_traj_transformer,mm6_v2_test,517,446,0,71,0.8627,4.619,77.98,0.2304,0.4815,0.6613,0.4102,0.0731
+phase2_3,5_object_set_temporal,mm6_v2_test,517,430,0,87,0.8317,3.257,77.32,0.4735,0.6529,0.8118,0.5075,0.0974
+phase2_3,6_geom_aware_traj_tcn,mm6_v2_test,517,444,0,73,0.8588,3.502,79.59,0.4114,0.6577,0.8118,0.4913,0.0861
+phase2_3,7_geom_multi_obj_fusion,mm6_v2_test,517,450,0,67,0.8704,3.517,80.73,0.3788,0.6802,0.8272,0.5139,0.0909
+phase11_ens3,p11_2_cam_traj_only_ens3,mm6_v2_test,517,447,0,70,0.8646,3.041,81.0,0.5528,0.6875,0.8251,0.5104,0.1333
+phase11_ens3,p11_7_full_geom_fusion_ens3,mm6_v2_test,517,448,0,69,0.8665,8.222,71.91,0.5391,0.6555,0.8446,0.5365,0.1761
+phase12_locked,full_geom_fusion_ens3,locked_holdout_18_29,1303,1243,0,59,0.954,8.217,80.38,0.3689,0.6556,0.9104,0.57,0.1757
+phase12_locked,cam_traj_only_ens3,locked_holdout_18_29,1303,1221,0,81,0.9371,4.799,85.21,0.3968,0.6957,0.8642,0.5143,0.1304
+phase26_champion,p26_geom_fusion_p4_ens3,mm6_v2_test,517,431,0,86,0.8337,2.623,78.65,0.4101,0.6897,0.7992,0.471,0.1291
+phase26_champion,p26_geom_fusion_p4_ens3,locked_18_29,1303,1240,0,62,0.9517,6.542,83.38,0.0888,0.6008,0.8948,0.5504,0.1559

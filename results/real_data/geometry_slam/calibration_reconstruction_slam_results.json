@@ -1,0 +1,62 @@
+{
+  "calibrated_geometry_validation": {
+    "intrinsic_calib_rms_px": 0.1826,
+    "intrinsic_fx_rel_err_pct": 0.2613,
+    "extrinsic_inliers": 37,
+    "extrinsic_reproj_rmse_px": 0.4681,
+    "extrinsic_rot_err_deg": 0.0483,
+    "extrinsic_trans_err_m": 0.0047,
+    "two_view_reproj_rmse_px": 0.3959,
+    "two_view_n_3d_points": 194,
+    "two_view_mean_depth_unc_m": 0.9721
+  },
+  "real_deepsense_epipolar_and_stationarity": {
+    "s21": {
+      "img_resolution": [
+        960,
+        540
+      ],
+      "n_matches": 452,
+      "n_epipolar_inliers": 400,
+      "median_sampson_err_px": 0.0,
+      "median_pixel_disp_px": 1.44,
+      "static_background_fraction_lt_1.5px": 0.5088
+    },
+    "s32": {
+      "img_resolution": [
+        960,
+        540
+      ],
+      "n_matches": 746,
+      "n_epipolar_inliers": 641,
+      "median_sampson_err_px": 0.2746,
+      "median_pixel_disp_px": 1.2,
+      "static_background_fraction_lt_1.5px": 0.6542
+    },
+    "s32_gps_motion": {
+      "unit1_bs_position_std_m": 0.0,
+      "unit2_tx_path_length_m": 1127.56,
+      "platform_conclusion": "unit1 camera/LiDAR/Radar is strictly stationary; moving vehicle is unit2 TX."
+    }
+  },
+  "moving_platform_vo_ate_rpe_benchmark": {
+    "n_frames": 25,
+    "n_keyframes": 25,
+    "tracking_losses": 0,
+    "n_triangulated_map_pts": 7864,
+    "ate_rmse_m": 0.7359,
+    "ate_mean_m": 0.6811,
+    "rpe_rmse_m": 0.4066,
+    "final_drift_m": 1.0804,
+    "drift_pct_of_path": 17.9299,
+    "scale_est": 1.8585,
+    "path_length_m": 6.0259
+  },
+  "calibration_blocker_audit": {
+    "camera_intrinsics_in_raw_zips": false,
+    "checkerboard_images_in_raw_zips": false,
+    "lidar_camera_extrinsics_in_raw_zips": false,
+    "orbslam3_binary_installed": false,
+    "note": "Metric 2D-to-3D projection of real DeepSense camera detections onto real LiDAR/world frames remains blocked until camera K and T_lidar_camera are physically measured or surveyed."
+  }
+}

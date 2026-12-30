@@ -1,0 +1,5 @@
+batch_size: 256
+device: cuda
+epochs: 20
+horizon: y_1
+model: GRUBlockageClassifier

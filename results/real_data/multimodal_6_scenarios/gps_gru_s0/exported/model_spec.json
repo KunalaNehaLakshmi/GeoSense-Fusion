@@ -1,0 +1,36 @@
+{
+  "fusion": "concat",
+  "head": "gru",
+  "modalities": {
+    "gps": [
+      "gps_dx_m",
+      "gps_dy_m",
+      "gps_dist_m",
+      "gps_vx",
+      "gps_vy",
+      "gps_speed"
+    ]
+  },
+  "names": [
+    "gps"
+  ],
+  "calibration": {
+    "a": [
+      1.6567710638046265,
+      7.723139762878418,
+      23.640220642089844
+    ],
+    "b": [
+      -2.475301742553711,
+      -2.5066325664520264,
+      0.5465449094772339
+    ]
+  },
+  "T": 10,
+  "horizons": [
+    "y_0.5",
+    "y_1",
+    "y_2"
+  ],
+  "torchscript": true
+}

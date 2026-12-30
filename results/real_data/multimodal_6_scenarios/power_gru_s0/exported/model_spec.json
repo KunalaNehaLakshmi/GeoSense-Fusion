@@ -1,0 +1,44 @@
+{
+  "fusion": "concat",
+  "head": "gru",
+  "modalities": {
+    "power": [
+      "pwr_max",
+      "pwr_mean",
+      "pwr_std",
+      "pwr_min",
+      "pwr_sum",
+      "pwr_top3_mean",
+      "pwr_best_beam",
+      "pwr_entropy",
+      "pow_d1",
+      "pow_mean5",
+      "pow_std5",
+      "pow_drop5",
+      "pow_drop20",
+      "pow_ratio20"
+    ]
+  },
+  "names": [
+    "power"
+  ],
+  "calibration": {
+    "a": [
+      -0.0007504429086111486,
+      -0.041334811598062515,
+      -0.083439901471138
+    ],
+    "b": [
+      -3.5805041790008545,
+      -2.6559457778930664,
+      -1.876869559288025
+    ]
+  },
+  "T": 10,
+  "horizons": [
+    "y_0.5",
+    "y_1",
+    "y_2"
+  ],
+  "torchscript": true
+}

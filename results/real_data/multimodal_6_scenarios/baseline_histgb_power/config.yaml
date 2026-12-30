@@ -1,0 +1,7 @@
+modalities:
+- power
+model: histgb
+thresholds:
+- 0.9
+- 0.05
+- 0.05

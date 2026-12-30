@@ -1,0 +1,41 @@
+{
+ "held_out_mountings": [
+  "B",
+  "E"
+ ],
+ "per_class_recall": {
+  "pedestrian": {
+   "recall": 0.832,
+   "n": 689
+  },
+  "vehicle": {
+   "recall": 0.995,
+   "n": 187
+  },
+  "truck": {
+   "recall": 0.754,
+   "n": 195
+  }
+ },
+ "balanced_accuracy": 0.86,
+ "overall_accuracy": 0.846,
+ "nees_held_out_after_calibration": {
+  "radar": {
+   "mean_nees": 2.61558290953414,
+   "median_nees": 1.384380754371206,
+   "n": 1597
+  },
+  "lidar": {
+   "mean_nees": 23.301608906025717,
+   "median_nees": 0.40239931596268413,
+   "n": 1724
+  },
+  "camera": {
+   "mean_nees": 16.72725482299533,
+   "median_nees": 1.2968259689247084,
+   "n": 1071
+  }
+ },
+ "in_sample_camera_class_accuracy": 0.9911638475132543,
+ "note": "calibration fitted on mountings A,C,D,F,G only; held-out samples use seeds 950-953"
+}

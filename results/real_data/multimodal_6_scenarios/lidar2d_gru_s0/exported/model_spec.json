@@ -1,0 +1,41 @@
+{
+  "fusion": "concat",
+  "head": "gru",
+  "modalities": {
+    "lidar_2d": [
+      "lid_n_valid",
+      "lid_min_range",
+      "lid_p10_range",
+      "lid_med_range",
+      "lid_scr_n_valid",
+      "lid_scr_min_range",
+      "lid_scr_med_range",
+      "lid_scr_angle_mean",
+      "lid_scr_angle_std",
+      "lid_scr_n_clusters",
+      "lid_scr_closest_cluster_range"
+    ]
+  },
+  "names": [
+    "lidar_2d"
+  ],
+  "calibration": {
+    "a": [
+      1.3340952396392822,
+      0.6689842343330383,
+      0.45304545760154724
+    ],
+    "b": [
+      -7.01623010635376,
+      -3.914515972137451,
+      -2.7110183238983154
+    ]
+  },
+  "T": 10,
+  "horizons": [
+    "y_0.5",
+    "y_1",
+    "y_2"
+  ],
+  "torchscript": true
+}

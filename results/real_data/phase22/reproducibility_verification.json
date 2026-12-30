@@ -1,0 +1,273 @@
+{
+  "phase21_preserved_checkpoints": {
+    "champion_exported_model_state": {
+      "exists": true,
+      "sha256": "2c71fb005fdfcf0c480dc00201fd6675622c03a78781941de7c248158c366bdb",
+      "preserved_exact": true
+    },
+    "champion_s0": {
+      "exists": true,
+      "sha256": "ceb61fbf9fc9107613a07056235090bee3b66c179cacf9133c104a667bf22c50",
+      "preserved_exact": true
+    },
+    "champion_s1": {
+      "exists": true,
+      "sha256": "99094483e576886d857e07a90a915f8057517d236d4a163fe1ea105f28b1c988",
+      "preserved_exact": true
+    },
+    "champion_s2": {
+      "exists": true,
+      "sha256": "fba0bd3b332a67aeab4f061d7467af4f8cf33ce5556c303dda5704136da20a4f",
+      "preserved_exact": true
+    }
+  },
+  "phase22_checkpoint_and_prediction_repro": {
+    "lidar2d": {
+      "lidar2d_handcrafted_gru": {
+        "checkpoint_sha256_match": true,
+        "recomputed_y1_pr_auc": 0.2128,
+        "reported_y1_pr_auc": 0.2128,
+        "exact_match": true,
+        "recomputed_y1_roc_auc": 0.7113,
+        "reload_max_abs_diff": 0.0
+      },
+      "lidar2d_polar_cnn_gru": {
+        "checkpoint_sha256_match": true,
+        "recomputed_y1_pr_auc": 0.3691,
+        "reported_y1_pr_auc": 0.3691,
+        "exact_match": true,
+        "recomputed_y1_roc_auc": 0.7458,
+        "reload_max_abs_diff": 0.0
+      },
+      "lidar2d_bev_cnn_gru": {
+        "checkpoint_sha256_match": true,
+        "recomputed_y1_pr_auc": 0.7394,
+        "reported_y1_pr_auc": 0.7394,
+        "exact_match": true,
+        "recomputed_y1_roc_auc": 0.9079,
+        "reload_max_abs_diff": 0.0
+      },
+      "lidar2d_pointnet_gru": {
+        "checkpoint_sha256_match": true,
+        "recomputed_y1_pr_auc": 0.377,
+        "reported_y1_pr_auc": 0.377,
+        "exact_match": true,
+        "recomputed_y1_roc_auc": 0.8411,
+        "reload_max_abs_diff": 0.0
+      },
+      "lidar2d_polar_cnn_tcn": {
+        "checkpoint_sha256_match": true,
+        "recomputed_y1_pr_auc": 0.3501,
+        "reported_y1_pr_auc": 0.3501,
+        "exact_match": true,
+        "recomputed_y1_roc_auc": 0.7204,
+        "reload_max_abs_diff": 0.0
+      }
+    },
+    "unified": {
+      "mm6_all_gated_tcn_d48_s0": {
+        "checkpoint_sha256_match": true,
+        "recomputed_y1_pr_auc": 0.702,
+        "reported_y1_pr_auc": 0.702,
+        "exact_match": true,
+        "recomputed_y1_roc_auc": 0.8969,
+        "reload_max_abs_diff": 0.0
+      },
+      "mm6_all_gated_tcn_d48_s1": {
+        "checkpoint_sha256_match": true,
+        "recomputed_y1_pr_auc": 0.6778,
+        "reported_y1_pr_auc": 0.6778,
+        "exact_match": true,
+        "recomputed_y1_roc_auc": 0.8757,
+        "reload_max_abs_diff": 0.0
+      },
+      "mm6_all_gated_tcn_d48_s2": {
+        "checkpoint_sha256_match": true,
+        "recomputed_y1_pr_auc": 0.736,
+        "reported_y1_pr_auc": 0.736,
+        "exact_match": true,
+        "recomputed_y1_roc_auc": 0.8942,
+        "reload_max_abs_diff": 0.0
+      }
+    }
+  },
+  "executed_notebooks_validation": [
+    {
+      "notebook": "00_environment.ipynb",
+      "recorded_mode": "Executed",
+      "code_cells": 2,
+      "executed_cells": 2,
+      "errors": [],
+      "is_gated_missing_calibration": false,
+      "is_isolated_synthetic": false,
+      "real_outputs_valid": true,
+      "output_preview": [
+        "OpenCV: 5.1.0",
+        "",
+        "pandas: 3.1.1"
+      ]
+    },
+    {
+      "notebook": "01_dataset_audit.ipynb",
+      "recorded_mode": "Executed",
+      "code_cells": 3,
+      "executed_cells": 3,
+      "errors": [],
+      "is_gated_missing_calibration": false,
+      "is_isolated_synthetic": false,
+      "real_outputs_valid": true,
+      "output_preview": [
+        "3                          0.0  ",
+        "4                          0.0  ",
+        "Saved: data\\processed\\dataset_inventory.csv"
+      ]
+    },
+    {
+      "notebook": "02_eda_labels.ipynb",
+      "recorded_mode": "Executed",
+      "code_cells": 2,
+      "executed_cells": 2,
+      "errors": [],
+      "is_gated_missing_calibration": false,
+      "is_isolated_synthetic": false,
+      "real_outputs_valid": true,
+      "output_preview": [
+        "",
+        "<Figure size 640x480 with 1 Axes>",
+        "<Figure size 640x480 with 1 Axes>"
+      ]
+    },
+    {
+      "notebook": "03_baselines.ipynb",
+      "recorded_mode": "Executed",
+      "code_cells": 2,
+      "executed_cells": 2,
+      "errors": [],
+      "is_gated_missing_calibration": false,
+      "is_isolated_synthetic": false,
+      "real_outputs_valid": true,
+      "output_preview": [
+        "  \"pr_auc\": 0.5131447811942388,",
+        "  \"roc_auc\": 0.7949287894601114",
+        "}"
+      ]
+    },
+    {
+      "notebook": "04_detection_tracking.ipynb",
+      "recorded_mode": "Executed",
+      "code_cells": 2,
+      "executed_cells": 2,
+      "errors": [],
+      "is_gated_missing_calibration": false,
+      "is_isolated_synthetic": false,
+      "real_outputs_valid": true,
+      "output_preview": [
+        "",
+        "Detection results available for 50 images; completed items are reused on rerun.",
+        "Cache: artifacts\\detection_cache"
+      ]
+    },
+    {
+      "notebook": "05_camera_geometry.ipynb",
+      "recorded_mode": "Gated_Missing_Calibration",
+      "code_cells": 2,
+      "executed_cells": 2,
+      "errors": [],
+      "is_gated_missing_calibration": true,
+      "is_isolated_synthetic": false,
+      "real_outputs_valid": false,
+      "output_preview": [
+        "Provide a calibrated 3x3 homography before converting image points to road-plane coordinates.",
+        "",
+        "Geometry primitive test passed; distance = 1.0"
+      ]
+    },
+    {
+      "notebook": "06_3d_reconstruction.ipynb",
+      "recorded_mode": "Gated_Missing_Calibration",
+      "code_cells": 1,
+      "executed_cells": 1,
+      "errors": [],
+      "is_gated_missing_calibration": true,
+      "is_isolated_synthetic": false,
+      "real_outputs_valid": false,
+      "output_preview": [
+        "3D branch is gated until actual point-cloud files and calibration matrices are found."
+      ]
+    },
+    {
+      "notebook": "07_los_risk_features.ipynb",
+      "recorded_mode": "Executed",
+      "code_cells": 2,
+      "executed_cells": 2,
+      "errors": [],
+      "is_gated_missing_calibration": false,
+      "is_isolated_synthetic": false,
+      "real_outputs_valid": true,
+      "output_preview": [
+        "Distance to LOS segment: 1.044030650891055 coordinate units",
+        "Only interpret as metres if all coordinates are metric and in the same frame."
+      ]
+    },
+    {
+      "notebook": "08_temporal_fusion.ipynb",
+      "recorded_mode": "Executed",
+      "code_cells": 3,
+      "executed_cells": 3,
+      "errors": [],
+      "is_gated_missing_calibration": false,
+      "is_isolated_synthetic": false,
+      "real_outputs_valid": true,
+      "output_preview": [
+        "  \"pr_auc\": 0.5422671989343547,",
+        "  \"roc_auc\": 0.8456891618110973",
+        "}"
+      ]
+    },
+    {
+      "notebook": "09_evaluation_handoff.ipynb",
+      "recorded_mode": "Executed",
+      "code_cells": 1,
+      "executed_cells": 1,
+      "errors": [],
+      "is_gated_missing_calibration": false,
+      "is_isolated_synthetic": false,
+      "real_outputs_valid": true,
+      "output_preview": [
+        "    \"mean_lead_time_s\": 0.29858426966309076",
+        "  }",
+        "}"
+      ]
+    },
+    {
+      "notebook": "10_final_results.ipynb",
+      "recorded_mode": "Executed",
+      "code_cells": 1,
+      "executed_cells": 1,
+      "errors": [],
+      "is_gated_missing_calibration": false,
+      "is_isolated_synthetic": false,
+      "real_outputs_valid": true,
+      "output_preview": [
+        "",
+        "[37 rows x 26 columns]",
+        "Saved results\\master_metrics.csv"
+      ]
+    },
+    {
+      "notebook": "11_end_to_end_synthetic.ipynb",
+      "recorded_mode": "Executed_Isolated_Synthetic",
+      "code_cells": 4,
+      "executed_cells": 4,
+      "errors": [],
+      "is_gated_missing_calibration": false,
+      "is_isolated_synthetic": true,
+      "real_outputs_valid": false,
+      "output_preview": [
+        "| test_w05 | 0.162 (p90 0.88) · 0.86/obj | 0.114 (p90 0.27) · 1.11/obj | 0.017 (p90 0.12) · 1.09/obj | 0.022 (p90 0.12) · 1.38/obj |",
+        "| test_w09 | no tracks / sensor down | 0.112 (p90 0.26) · 1.10/obj | 0.017 (p90 0.13) · 1.07/obj | 0.021 (p90 0.12) · 1.14/obj |",
+        "| test_out | 0.158 (p90 0.86) · 0.89/obj | 0.113 (p90 0.27) · 1.13/obj | 0.017 (p90 0.10) · 1.11/obj | 0.025 (p90 0.16) · 1.27/obj |"
+      ]
+    }
+  ]
+}

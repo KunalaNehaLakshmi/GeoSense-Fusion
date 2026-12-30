@@ -1,0 +1,176 @@
+{
+  "s24": {
+    "rows": 40000,
+    "cols": [
+      "index",
+      "unit1_rgb",
+      "unit1_pwr_60ghz",
+      "unit1_lidar",
+      "unit1_lidar_SCR",
+      "unit1_blockage",
+      "unit1_loc",
+      "unit2_loc",
+      "time_stamp[UTC]",
+      "seq_index"
+    ],
+    "sample_lbl": "0.0",
+    "scr_example": "unit1/LiDAR_SCR_data/lidar_SCR_data_1.mat",
+    "scr_keys": {
+      "data": [
+        [
+          216,
+          2
+        ],
+        "float64"
+      ]
+    },
+    "raw_example": "unit1/LiDAR_data/lidar_data_1.mat",
+    "dt_median_s": 0.111,
+    "est_hz": 9.01
+  },
+  "s25": {
+    "rows": 78549,
+    "cols": [
+      "index",
+      "unit1_rgb",
+      "unit1_pwr_60ghz",
+      "unit1_lidar",
+      "unit1_lidar_SCR",
+      "unit1_blockage",
+      "unit1_loc",
+      "unit2_loc",
+      "time_stamp[UTC]",
+      "seq_index"
+    ],
+    "sample_lbl": "0.0",
+    "scr_example": "unit1/LiDAR_SCR_data/lidar_SCR_data_1.mat",
+    "scr_keys": {
+      "data": [
+        [
+          216,
+          2
+        ],
+        "float64"
+      ]
+    },
+    "raw_example": "unit1/LiDAR_data/lidar_data_1.mat",
+    "dt_median_s": 0.111,
+    "est_hz": 9.01
+  },
+  "s26": {
+    "rows": 80000,
+    "cols": [
+      "index",
+      "unit1_rgb",
+      "unit1_pwr_60ghz",
+      "unit1_lidar",
+      "unit1_lidar_SCR",
+      "unit1_blockage",
+      "unit1_loc",
+      "unit2_loc",
+      "time_stamp[UTC]",
+      "seq_index"
+    ],
+    "sample_lbl": "0.0",
+    "scr_example": "unit1/LiDAR_SCR_data/lidar_SCR_data_1.mat",
+    "scr_keys": {
+      "data": [
+        [
+          216,
+          2
+        ],
+        "float64"
+      ]
+    },
+    "raw_example": "unit1/LiDAR_data/lidar_data_1.mat",
+    "dt_median_s": 0.111,
+    "est_hz": 9.01
+  },
+  "s27": {
+    "rows": 100000,
+    "cols": [
+      "index",
+      "unit1_rgb",
+      "unit1_pwr_60ghz",
+      "unit1_lidar",
+      "unit1_lidar_SCR",
+      "unit1_blockage",
+      "unit1_loc",
+      "unit2_loc",
+      "time_stamp[UTC]",
+      "seq_index"
+    ],
+    "sample_lbl": "0.0",
+    "scr_example": "unit1/LiDAR_SCR_data/lidar_SCR_data_1.mat",
+    "scr_keys": {
+      "data": [
+        [
+          216,
+          2
+        ],
+        "float64"
+      ]
+    },
+    "raw_example": "unit1/LiDAR_data/lidar_data_1.mat",
+    "dt_median_s": 0.111,
+    "est_hz": 9.01
+  },
+  "s28": {
+    "rows": 63824,
+    "cols": [
+      "index",
+      "unit1_rgb",
+      "unit1_pwr_60ghz",
+      "unit1_lidar",
+      "unit1_lidar_SCR",
+      "unit1_blockage",
+      "unit1_loc",
+      "unit2_loc",
+      "time_stamp[UTC]",
+      "seq_index"
+    ],
+    "sample_lbl": "0.0",
+    "scr_example": "unit1/LiDAR_SCR_data/lidar_SCR_data_1.mat",
+    "scr_keys": {
+      "data": [
+        [
+          216,
+          2
+        ],
+        "float64"
+      ]
+    },
+    "raw_example": "unit1/LiDAR_data/lidar_data_1.mat",
+    "dt_median_s": 0.111,
+    "est_hz": 9.01
+  },
+  "s29": {
+    "rows": 100000,
+    "cols": [
+      "index",
+      "unit1_rgb",
+      "unit1_pwr_60ghz",
+      "unit1_lidar",
+      "unit1_lidar_SCR",
+      "unit1_blockage",
+      "unit1_loc",
+      "unit2_loc",
+      "time_stamp[UTC]",
+      "seq_index"
+    ],
+    "sample_lbl": "0.0",
+    "scr_example": "unit1/LiDAR_SCR_data/lidar_SCR_data_1.mat",
+    "scr_keys": {
+      "data": [
+        [
+          216,
+          2
+        ],
+        "float64"
+      ]
+    },
+    "raw_example": "unit1/LiDAR_data/lidar_data_1.npy",
+    "dt_median_s": 0.111,
+    "est_hz": 9.01
+  }
+}

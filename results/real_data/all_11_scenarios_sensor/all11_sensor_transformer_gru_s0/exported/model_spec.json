@@ -1,0 +1,67 @@
+{
+  "fusion": "transformer",
+  "head": "gru",
+  "modalities": {
+    "power": [
+      "pwr_max",
+      "pwr_mean",
+      "pwr_std",
+      "pwr_min",
+      "pwr_sum",
+      "pwr_top3_mean",
+      "pwr_best_beam",
+      "pwr_entropy",
+      "pow_d1",
+      "pow_mean5",
+      "pow_std5",
+      "pow_drop5",
+      "pow_drop20",
+      "pow_ratio20"
+    ],
+    "gps": [
+      "gps_dx_m",
+      "gps_dy_m",
+      "gps_dist_m",
+      "gps_vx",
+      "gps_vy",
+      "gps_speed"
+    ],
+    "lidar_2d": [
+      "lid_n_valid",
+      "lid_min_range",
+      "lid_p10_range",
+      "lid_med_range",
+      "lid_scr_n_valid",
+      "lid_scr_min_range",
+      "lid_scr_med_range",
+      "lid_scr_angle_mean",
+      "lid_scr_angle_std",
+      "lid_scr_n_clusters",
+      "lid_scr_closest_cluster_range"
+    ]
+  },
+  "names": [
+    "power",
+    "gps",
+    "lidar_2d"
+  ],
+  "calibration": {
+    "a": [
+      0.8409707546234131,
+      0.7818534970283508,
+      0.7561160326004028
+    ],
+    "b": [
+      -3.6589481830596924,
+      -2.9466874599456787,
+      -2.034365653991699
+    ]
+  },
+  "T": 10,
+  "horizons": [
+    "y_0.5",
+    "y_1",
+    "y_2"
+  ],
+  "torchscript": "failed: TracingCheckError"
+}

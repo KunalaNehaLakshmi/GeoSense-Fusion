@@ -1,0 +1,69 @@
+{
+  "fusion": "concat",
+  "head": "gru",
+  "modalities": {
+    "vision": [
+      "vis_contrast",
+      "vis_sharpness",
+      "vis_brightness",
+      "vis_flow_center",
+      "vis_flow_edge",
+      "vis_flow_u",
+      "vis_flow_v",
+      "yolo_n_det",
+      "yolo_person_cnt",
+      "yolo_veh_cnt",
+      "yolo_max_conf",
+      "yolo_max_area",
+      "yolo_max_h",
+      "yolo_center_occ",
+      "yolo_center_conf",
+      "yolo_center_area",
+      "yolo_center_h",
+      "yolo_min_cdist",
+      "trk_n_active",
+      "trk_center_vx",
+      "trk_center_vy",
+      "trk_center_closing"
+    ],
+    "power": [
+      "pwr_max",
+      "pwr_mean",
+      "pwr_std",
+      "pwr_min",
+      "pwr_sum",
+      "pwr_top3_mean",
+      "pwr_best_beam",
+      "pwr_entropy",
+      "pow_d1",
+      "pow_mean5",
+      "pow_std5",
+      "pow_drop5",
+      "pow_drop20",
+      "pow_ratio20"
+    ]
+  },
+  "names": [
+    "vision",
+    "power"
+  ],
+  "calibration": {
+    "a": [
+      0.7953548431396484,
+      0.8783915638923645,
+      0.8707945346832275
+    ],
+    "b": [
+      -3.019585132598877,
+      -2.8628382682800293,
+      -1.9786266088485718
+    ]
+  },
+  "T": 10,
+  "horizons": [
+    "y_0.5",
+    "y_1",
+    "y_2"
+  ],
+  "torchscript": true
+}

@@ -1,0 +1,113 @@
+{
+  "notebooks": [
+    {
+      "notebook": "00_environment.ipynb",
+      "mode": "Executed",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_s": 15.22,
+      "output_path": "results\\real_data\\executed_notebooks\\00_environment.ipynb",
+      "stderr_tail": []
+    },
+    {
+      "notebook": "01_dataset_audit.ipynb",
+      "mode": "Executed",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_s": 81.36,
+      "output_path": "results\\real_data\\executed_notebooks\\01_dataset_audit.ipynb",
+      "stderr_tail": []
+    },
+    {
+      "notebook": "02_eda_labels.ipynb",
+      "mode": "Executed",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_s": 12.09,
+      "output_path": "results\\real_data\\executed_notebooks\\02_eda_labels.ipynb",
+      "stderr_tail": []
+    },
+    {
+      "notebook": "03_baselines.ipynb",
+      "mode": "Executed",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_s": 9.73,
+      "output_path": "results\\real_data\\executed_notebooks\\03_baselines.ipynb",
+      "stderr_tail": []
+    },
+    {
+      "notebook": "04_detection_tracking.ipynb",
+      "mode": "Executed",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_s": 11.27,
+      "output_path": "results\\real_data\\executed_notebooks\\04_detection_tracking.ipynb",
+      "stderr_tail": []
+    },
+    {
+      "notebook": "05_camera_geometry.ipynb",
+      "mode": "Gated_Missing_Calibration",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_s": 6.5,
+      "output_path": "results\\real_data\\executed_notebooks\\05_camera_geometry.ipynb",
+      "stderr_tail": []
+    },
+    {
+      "notebook": "06_3d_reconstruction.ipynb",
+      "mode": "Gated_Missing_Calibration",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_s": 6.36,
+      "output_path": "results\\real_data\\executed_notebooks\\06_3d_reconstruction.ipynb",
+      "stderr_tail": []
+    },
+    {
+      "notebook": "07_los_risk_features.ipynb",
+      "mode": "Executed",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_s": 6.99,
+      "output_path": "results\\real_data\\executed_notebooks\\07_los_risk_features.ipynb",
+      "stderr_tail": []
+    },
+    {
+      "notebook": "08_temporal_fusion.ipynb",
+      "mode": "Executed",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_s": 16.91,
+      "output_path": "results\\real_data\\executed_notebooks\\08_temporal_fusion.ipynb",
+      "stderr_tail": []
+    },
+    {
+      "notebook": "09_evaluation_handoff.ipynb",
+      "mode": "Executed",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_s": 8.74,
+      "output_path": "results\\real_data\\executed_notebooks\\09_evaluation_handoff.ipynb",
+      "stderr_tail": []
+    },
+    {
+      "notebook": "10_final_results.ipynb",
+      "mode": "Executed",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_s": 7.64,
+      "output_path": "results\\real_data\\executed_notebooks\\10_final_results.ipynb",
+      "stderr_tail": []
+    },
+    {
+      "notebook": "11_end_to_end_synthetic.ipynb",
+      "mode": "Executed_Isolated_Synthetic",
+      "passed": true,
+      "returncode": 0,
+      "elapsed_s": 14.0,
+      "output_path": "results\\real_data\\executed_notebooks\\11_end_to_end_synthetic.ipynb",
+      "stderr_tail": []
+    }
+  ],
+  "all_passed": true
+}

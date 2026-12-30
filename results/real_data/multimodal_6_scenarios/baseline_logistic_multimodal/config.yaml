@@ -1,0 +1,10 @@
+modalities:
+- vision
+- power
+- gps
+- lidar_2d
+model: logistic
+thresholds:
+- 0.9
+- 0.9
+- 0.7

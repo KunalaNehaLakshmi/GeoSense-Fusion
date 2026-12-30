@@ -1,0 +1,67 @@
+{
+  "fusion": "gated",
+  "head": "gru",
+  "modalities": {
+    "power": [
+      "pwr_max",
+      "pwr_mean",
+      "pwr_std",
+      "pwr_min",
+      "pwr_sum",
+      "pwr_top3_mean",
+      "pwr_best_beam",
+      "pwr_entropy",
+      "pow_d1",
+      "pow_mean5",
+      "pow_std5",
+      "pow_drop5",
+      "pow_drop20",
+      "pow_ratio20"
+    ],
+    "gps": [
+      "gps_dx_m",
+      "gps_dy_m",
+      "gps_dist_m",
+      "gps_vx",
+      "gps_vy",
+      "gps_speed"
+    ],
+    "lidar_2d": [
+      "lid_n_valid",
+      "lid_min_range",
+      "lid_p10_range",
+      "lid_med_range",
+      "lid_scr_n_valid",
+      "lid_scr_min_range",
+      "lid_scr_med_range",
+      "lid_scr_angle_mean",
+      "lid_scr_angle_std",
+      "lid_scr_n_clusters",
+      "lid_scr_closest_cluster_range"
+    ]
+  },
+  "names": [
+    "power",
+    "gps",
+    "lidar_2d"
+  ],
+  "calibration": {
+    "a": [
+      0.8103820085525513,
+      0.8144630789756775,
+      0.8063232898712158
+    ],
+    "b": [
+      -3.6118030548095703,
+      -2.7887015342712402,
+      -1.9462345838546753
+    ]
+  },
+  "T": 10,
+  "horizons": [
+    "y_0.5",
+    "y_1",
+    "y_2"
+  ],
+  "torchscript": true
+}

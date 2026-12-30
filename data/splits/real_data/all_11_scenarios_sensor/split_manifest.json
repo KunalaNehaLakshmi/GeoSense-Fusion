@@ -1,0 +1,229 @@
+{
+  "bundle": "all_11_scenarios_sensor",
+  "excluded_duplicates": {
+    "22": 21
+  },
+  "horizons": [
+    "y_0.5",
+    "y_1",
+    "y_2"
+  ],
+  "feature_groups": {
+    "power": [
+      "pwr_max",
+      "pwr_mean",
+      "pwr_std",
+      "pwr_min",
+      "pwr_sum",
+      "pwr_top3_mean",
+      "pwr_best_beam",
+      "pwr_entropy",
+      "pow_d1",
+      "pow_mean5",
+      "pow_std5",
+      "pow_drop5",
+      "pow_drop20",
+      "pow_ratio20"
+    ],
+    "gps": [
+      "gps_dx_m",
+      "gps_dy_m",
+      "gps_dist_m",
+      "gps_vx",
+      "gps_vy",
+      "gps_speed"
+    ],
+    "lidar_2d": [
+      "lid_n_valid",
+      "lid_min_range",
+      "lid_p10_range",
+      "lid_med_range",
+      "lid_scr_n_valid",
+      "lid_scr_min_range",
+      "lid_scr_med_range",
+      "lid_scr_angle_mean",
+      "lid_scr_angle_std",
+      "lid_scr_n_clusters",
+      "lid_scr_closest_cluster_range"
+    ],
+    "vision": [
+      "vis_contrast",
+      "vis_sharpness",
+      "vis_brightness",
+      "vis_flow_center",
+      "vis_flow_edge",
+      "vis_flow_u",
+      "vis_flow_v",
+      "yolo_n_det",
+      "yolo_person_cnt",
+      "yolo_veh_cnt",
+      "yolo_max_conf",
+      "yolo_max_area",
+      "yolo_max_h",
+      "yolo_center_occ",
+      "yolo_center_conf",
+      "yolo_center_area",
+      "yolo_center_h",
+      "yolo_min_cdist",
+      "trk_n_active",
+      "trk_center_vx",
+      "trk_center_vy",
+      "trk_center_closing"
+    ]
+  },
+  "avail_map": {
+    "power": "pwr_valid",
+    "gps": "gps_ok",
+    "lidar_2d": "lid_ok",
+    "vision": "cam_ok"
+  },
+  "splits": {
+    "train": {
+      "scenarios": [
+        17,
+        18,
+        19,
+        25,
+        26,
+        29
+      ],
+      "n_episodes": 25,
+      "episode_ids": [
+        "s17_seq1_ep000",
+        "s17_seq2_ep001",
+        "s17_seq3_ep002",
+        "s17_seq4_ep003",
+        "s18_seq1_ep000",
+        "s18_seq2_ep001",
+        "s18_seq3_ep002",
+        "s18_seq4_ep003",
+        "s18_seq5_ep004",
+        "s18_seq6_ep005",
+        "s19_seq1_ep000",
+        "s19_seq2_ep001",
+        "s19_seq3_ep002",
+        "s19_seq4_ep003",
+        "s19_seq5_ep004",
+        "s19_seq6_ep005",
+        "s19_seq7_ep006",
+        "s19_seq8_ep007",
+        "s25_seq1_ep000",
+        "s25_seq1_ep001",
+        "s25_seq1_ep002",
+        "s25_seq1_ep003",
+        "s25_seq1_ep004",
+        "s26_seq1_ep000",
+        "s29_seq1_ep000"
+      ],
+      "total_rows": 608549,
+      "valid_labels": 608549,
+      "blocked_1": 16604,
+      "unblocked_0": 591945,
+      "modality_availability": {
+        "power": 1.0,
+        "gps": 1.0,
+        "lidar_2d": 0.4249,
+        "vision": 0.2441
+      },
+      "horizon_onset_counts": {
+        "y_0.5": {
+          "n": 591860,
+          "pos": 17385,
+          "pos_rate": 0.02937
+        },
+        "y_1": {
+          "n": 591770,
+          "pos": 37284,
+          "pos_rate": 0.063
+        },
+        "y_2": {
+          "n": 591540,
+          "pos": 72779,
+          "pos_rate": 0.12303
+        }
+      }
+    },
+    "val": {
+      "scenarios": [
+        20,
+        28
+      ],
+      "n_episodes": 5,
+      "episode_ids": [
+        "s20_seq1_ep000",
+        "s20_seq2_ep001",
+        "s20_seq3_ep002",
+        "s20_seq4_ep003",
+        "s28_seq1_ep000"
+      ],
+      "total_rows": 128078,
+      "valid_labels": 121495,
+      "blocked_1": 3427,
+      "unblocked_0": 118068,
+      "modality_availability": {
+        "power": 1.0,
+        "gps": 1.0,
+        "lidar_2d": 0.4983,
+        "vision": 1.0
+      },
+      "horizon_onset_counts": {
+        "y_0.5": {
+          "n": 118052,
+          "pos": 3199,
+          "pos_rate": 0.0271
+        },
+        "y_1": {
+          "n": 118037,
+          "pos": 7159,
+          "pos_rate": 0.06065
+        },
+        "y_2": {
+          "n": 118004,
+          "pos": 14027,
+          "pos_rate": 0.11887
+        }
+      }
+    },
+    "test": {
+      "scenarios": [
+        21,
+        24,
+        27
+      ],
+      "n_episodes": 4,
+      "episode_ids": [
+        "s21_seq1_ep000",
+        "s24_seq1_ep000",
+        "s24_seq1_ep001",
+        "s27_seq1_ep000"
+      ],
+      "total_rows": 160000,
+      "valid_labels": 159653,
+      "blocked_1": 4120,
+      "unblocked_0": 155533,
+      "modality_availability": {
+        "power": 1.0,
+        "gps": 1.0,
+        "lidar_2d": 0.875,
+        "vision": 0.375
+      },
+      "horizon_onset_counts": {
+        "y_0.5": {
+          "n": 155504,
+          "pos": 3726,
+          "pos_rate": 0.02396
+        },
+        "y_1": {
+          "n": 155470,
+          "pos": 8288,
+          "pos_rate": 0.05331
+        },
+        "y_2": {
+          "n": 155402,
+          "pos": 16362,
+          "pos_rate": 0.10529
+        }
+      }
+    }
+  }
+}

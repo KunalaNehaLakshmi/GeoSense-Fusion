@@ -1,0 +1,24 @@
+bundle: multimodal_6_scenarios
+device: cuda
+experiment: lidar2d_gru_s0
+fusion: concat
+head: gru
+modalities:
+- lidar_2d
+seed: 0
+thresholds:
+- 0.15
+- 0.15
+- 0.15
+train_config:
+  batch_size: 256
+  clip: 1.0
+  epochs: 20
+  lr: 0.0015
+  min_lr: 1.0e-05
+  modality_dropout: 0.0
+  patience: 6
+  seed: 0
+  use_amp: true
+  use_scheduler: true
+  weight_decay: 0.0001

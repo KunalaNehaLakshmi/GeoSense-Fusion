@@ -1,0 +1,34 @@
+module_or_component,file_path,status,implemented,unit_tested,real_data_executed,trained,evaluated,research_validated,notes
+data.audit,src/geosense/data/audit.py,Unit tested,True,True,True,False,False,False,Directory & CSV inventory utility
+data.deepsense,src/geosense/data/deepsense.py,Unit tested,True,True,True,False,False,False,Conservative scenario inventory
+data.extractor,src/geosense/data/extractor.py,Real-data executed,True,True,True,False,False,False,Safe zip extraction (s16/21/24/32 verified)
+data.adapters,src/geosense/data/adapters.py,Research validated,True,True,True,False,False,True,8 typed adapters + causal align_asynchronous_streams
+data.real_dataset,src/geosense/data/real_dataset.py,Research validated,True,True,True,False,False,True,Extracted & streaming ZIPs + episode split (s09/16-29/31-34)
+data.real_features,src/geosense/data/real_features.py,Research validated,True,True,True,False,False,True,Causal features + train-only norm + scenario splits
+data.labels,src/geosense/data/labels.py,Research validated,True,True,True,False,False,True,Timestamp-aware future blockage horizons
+data.splits,src/geosense/data/splits.py,Unit tested,True,True,True,False,False,False,Grouped & chronological splitting
+data.synchronization,src/geosense/data/synchronization.py,Unit tested,True,True,False,False,False,False,Causal backward merge_asof
+data.scenario_adapter,src/geosense/data/scenario_adapter.py,Unit tested,True,True,False,False,False,False,Synthetic-tested legacy folder adapter
+perception.detector,src/geosense/perception/detector.py,Real-data executed,True,True,True,False,False,True,YOLOv8n batched GPU extraction (346k frames) + YOLOv8s ablation
+perception.classical_detector,src/geosense/perception/classical_detector.py,Unit tested,True,True,False,False,False,False,MOG2 classical detector
+perception.optical_flow,src/geosense/perception/optical_flow.py,Real-data executed,True,True,True,False,False,True,Dense Farneback optical flow + consistency
+perception.tracking,src/geosense/perception/tracking.py,Real-data executed,True,True,True,False,False,True,8-state Kalman DeepSORT (without ReID)
+perception.byte_tracker,src/geosense/perception/byte_tracker.py,Real-data executed,True,True,True,False,False,True,ByteTrack high/low occlusion rescue (3.0x track continuity)
+features.selection,src/geosense/features/selection.py,Research validated,True,True,True,False,False,True,MI + Logistic + Val Permutation Importance ranking
+sensors.lidar2d,src/geosense/sensors/lidar2d.py,Research validated,True,True,True,True,True,True,Polar/BEV/Point2D; BEV CNN+GRU reaches 0.7536 1s AP on s24+s27
+sensors.lidar,src/geosense/sensors/lidar.py,Evaluated,True,True,True,True,True,False,Voxel+RANSAC+3D clusters+BEV; trained on s31-34 aux (no blockage labels)
+sensors.radar,src/geosense/sensors/radar.py,Evaluated,True,True,True,True,True,False,Range-Doppler+MTI+CA-CFAR+Bartlett/Capon AoA; trained on s31-34 aux (no blockage labels)
+models.sensor_encoders,src/geosense/models/sensor_encoders.py,Evaluated,True,True,True,True,True,False,PointNet++/DGCNN/PointTF/VoxelBEV/Radar2DCNN/PolarCNN/BEVRangeCNN
+geometry.camera_model,src/geosense/geometry/camera_model.py,Unit tested,True,True,False,False,False,False,Verified on synthetic K; blocked on real data (no K in ZIPs)
+geometry.calibration,src/geosense/geometry/calibration.py,Unit tested,True,True,False,False,False,False,Intrinsic + LM LiDAR-camera extrinsic calib validated (0.18px/0.47px); blocked on real data
+geometry.reconstruction,src/geosense/geometry/reconstruction.py,Real-data executed,True,True,True,False,False,False,SfM validated (0.396px); epipolar verified on s21/s32; metric 3D blocked by missing K
+geometry.visual_odometry,src/geosense/geometry/visual_odometry.py,Unit tested,True,True,True,False,False,False,ATE/RPE validated (0.736m ATE); static unit1 verified (0.0m span)
+geometry.slam,src/geosense/geometry/slam.py,Implemented,True,True,False,False,False,False,Subprocess ORB-SLAM3 wrapper (binary not installed; unit1 static)
+models.baselines,src/geosense/models/baselines.py,Research validated,True,True,True,True,True,True,Trained & evaluated on real s17-28 splits
+models.gru,src/geosense/models/gru.py,Research validated,True,True,True,True,True,True,Single-horizon GRU trained & evaluated on real data
+models.training,src/geosense/models/training.py,Research validated,True,True,True,True,True,True,Fixed CUDA ByteTensor RNG resume bug; verified in notebook 08 & tests
+models.fusion,src/geosense/models/fusion.py,Research validated,True,True,True,True,True,True,Concat/Gated/Transformer/CrossAttn/UncertaintyMoE/Late; MoE Optuna winner
+models.temporal,src/geosense/models/temporal.py,Research validated,True,True,True,True,True,True,GRU/LSTM/CNN-LSTM/CNN-GRU/Causal-TCN/Transformer/SSM
+models.fusion_model,src/geosense/models/fusion_model.py,Research validated,True,True,True,True,True,True,Unified multi-horizon fusion temporal wrapper
+models.trainer,src/geosense/models/trainer.py,Research validated,True,True,True,True,True,True,CPU-backed GPU streaming + AMP + Focal loss + Platt + TorchScript
+decision.handoff,src/geosense/decision/handoff.py,Research validated,True,True,True,False,True,True,Cost-tuned (81.14% red) & reliability-aware hysteresis (2.36 FA/min)

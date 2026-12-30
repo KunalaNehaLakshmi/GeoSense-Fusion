@@ -1,0 +1,77 @@
+experiment_group,track,model_or_variant,seeds,val_y1_pr_auc,test_y1_pr_auc,test_y1_roc_auc,test_y1_f1,s21_y1_pr_auc,s24_y1_pr_auc,s27_y1_pr_auc,test_y1_ece,handoff_fa_per_min,status_decision
+0_baseline,MM6_Multimodal,mm6_all_gated_tcn_d48_p22,"0,1,2",,0.7053,,,,,,,,Baseline (Retained Ref)
+0_baseline,LiDAR2D,lidar2d_bev_cnn_gru_p22,"0,1,2",,0.7397,,,,,,,,Baseline (Champion 2D LiDAR)
+0_baseline,MM6_Camera,mm6_camera_only_p22,0,,0.6792,,,,,,,,Baseline
+0_baseline,MM6_Power_V1,power_gru_v1_s0,0,,0.0457,0.4151,,,,,,,Baseline (Failure Mode)
+0_baseline,MM6_Power_P22,mm6_power_only_p22,0,,0.0543,,,,,,,,Baseline
+0_baseline,ALL11_Power_P22,all11_power_only_p22,0,,0.1583,,,,,,,,Baseline
+0_baseline,MM6_GPS_V1,gps_gru_v1_s0,0,,0.0698,0.5989,,,,,,,Baseline (Static Shortcut)
+0_baseline,ALL11_Sensor,all11_lidar2d_power_gps_p22,0,,0.5587,,,,,,,,Baseline
+1_diversity_overlap,ALL11_or_MM6,div_2scen_lidar_pow_gps,0,0.1695,0.4831,0.8343,0.4084,0.1476,0.4142,0.6257,0.0188,11.12,Diagnostic
+1_diversity_overlap,ALL11_or_MM6,div_6scen_lidar_pow_gps,0,0.2521,0.5176,0.8444,0.4841,0.179,0.3717,0.6764,0.0071,11.22,Diagnostic
+1_diversity_overlap,ALL11_or_MM6,div_2scen_power_only,0,0.1069,0.1263,0.6051,0.1645,0.1855,0.1148,0.1544,0.0105,2.56,Diagnostic
+1_diversity_overlap,ALL11_or_MM6,div_6scen_power_only,0,0.1699,0.1604,0.607,0.1545,0.1782,0.1517,0.1596,0.0041,1.46,Diagnostic
+1_diversity_overlap,ALL11_or_MM6,mm6_stride_1,0,0.6406,0.7162,0.9086,0.6875,0.7,0.7302,,0.0125,3.91,Diagnostic
+1_diversity_overlap,ALL11_or_MM6,mm6_stride_3,0,0.6384,0.6761,0.8891,0.5946,0.6892,0.6844,,0.0266,6.31,Diagnostic
+1_diversity_overlap,ALL11_or_MM6,mm6_stride_5,0,0.6351,0.6903,0.8812,0.6716,0.6849,0.714,,0.0137,4.97,Diagnostic
+2_imbalance,MM6_Multimodal,imb_pw_10,0,0.6397,0.726,0.9062,0.7061,0.6987,0.7543,,0.0099,5.51,Ablated
+2_imbalance,MM6_Multimodal,imb_pw_20_base,0,0.6406,0.7162,0.9086,0.6875,0.7,0.7302,,0.0125,3.91,Ablated
+2_imbalance,MM6_Multimodal,imb_pw_30,0,0.6434,0.7183,0.9002,0.6811,0.6989,0.7439,,0.0153,4.58,Ablated
+2_imbalance,MM6_Multimodal,imb_pw_35,0,0.6478,0.7077,0.8957,0.6814,0.6969,0.7344,,0.014,5.04,Ablated
+2_imbalance,MM6_Multimodal,imb_pw_exact,0,0.6465,0.7102,0.8976,0.6838,0.6946,0.7383,,0.0153,4.39,Ablated
+2_imbalance,MM6_Multimodal,imb_focal_0.5,0,0.6361,0.729,0.9111,0.7014,0.6992,0.7576,,0.0141,4.99,Ablated
+2_imbalance,MM6_Multimodal,imb_focal_1.5,0,0.6459,0.6944,0.8935,0.6731,0.6873,0.7153,,0.0113,4.78,Ablated
+2_imbalance,MM6_Multimodal,imb_focal_2.0,0,0.6527,0.6979,0.8908,0.6817,0.699,0.7178,,0.0118,4.54,Runner-Up
+2_imbalance,MM6_Multimodal,imb_bal_sampler_25,0,0.6535,0.737,0.8937,0.7128,0.7312,0.7595,,0.0095,2.46,Val Winner (Retained)
+2_imbalance,MM6_Multimodal,imb_hard_neg_30,0,0.6397,0.7488,0.8969,0.7319,0.7279,0.7839,,0.0114,2.37,Ablated
+3_power64_mm6,MM6_Power,mm6_pwr14_gru,0,0.0894,0.1382,0.5863,0.0,0.1516,0.1469,,0.007,,Ablated
+3_power64_mm6,MM6_Power,mm6_pwr64_eng17_gru,0,0.1097,0.0726,0.4657,0.0199,0.1304,0.0882,,0.0088,,Ablated
+3_power64_mm6,MM6_Power,mm6_pwr64_eng17_tcn,0,0.1232,0.1183,0.5261,0.1319,0.1164,0.1713,,0.0115,,Ablated
+3_power64_mm6,MM6_Power,mm6_pwr64_raw_cnn_gru,0,0.1121,0.1549,0.6048,0.1698,0.1384,0.1685,,0.0105,,Ablated
+3_power64_mm6,MM6_Power,mm6_pwr64_cnn_gru,0,0.2519,0.1803,0.5595,0.121,0.1714,0.2504,,0.0342,,Ablated
+3_power64_mm6,MM6_Power,mm6_pwr64_cnn_tcn,0,0.2577,0.1743,0.5419,0.1522,0.1773,0.2408,,0.0338,,Winner (Retained)
+3_power64_mm6,MM6_Power,mm6_pwr64_beam_attn,0,0.2448,0.1414,0.5419,0.1205,0.1681,0.1862,,0.0549,,Ablated
+3_power64_mm6,MM6_Power,mm6_pwr64_hybrid_tcn,0,0.2371,0.1596,0.5245,0.128,0.1873,0.2225,,0.0374,,Ablated
+3_power64_all11,ALL11_Power,all11_pwr14_gru,0,0.1561,0.1779,0.6039,0.1714,0.1561,0.1641,0.1907,0.0128,,Ablated
+3_power64_all11,ALL11_Power,all11_pwr64_eng17_gru,0,0.2584,0.2381,0.6344,0.2142,0.1861,0.236,0.3123,0.0187,,Ablated
+3_power64_all11,ALL11_Power,all11_pwr64_eng17_tcn,0,0.2671,0.2474,0.6359,0.1831,0.1924,0.2466,0.3189,0.0211,,Ablated
+3_power64_all11,ALL11_Power,all11_pwr64_raw_cnn_gru,0,0.2249,0.1693,0.6182,0.1891,0.1314,0.174,0.2301,0.003,,Ablated
+3_power64_all11,ALL11_Power,all11_pwr64_cnn_gru,0,0.3159,0.3035,0.6827,0.2866,0.2429,0.2777,0.3507,0.0153,,Ablated
+3_power64_all11,ALL11_Power,all11_pwr64_cnn_tcn,0,0.3173,0.3093,0.6884,0.3047,0.2536,0.2797,0.3591,0.0126,,Ablated
+3_power64_all11,ALL11_Power,all11_pwr64_beam_attn,0,0.291,0.2944,0.6891,0.3031,0.2159,0.254,0.3464,0.0099,,Ablated
+3_power64_all11,ALL11_Power,all11_pwr64_hybrid_tcn,0,0.3213,0.3197,0.6906,0.3268,0.2575,0.2799,0.3579,0.0084,,Winner (Retained)
+4a_gps_diagnosis,Multimodal,mm6_with_gps,0,0.6377,0.703,0.8981,0.6885,0.6841,0.727,,0.0087,,Ref
+4a_gps_diagnosis,Multimodal,mm6_gps_zeroed,0,0.6506,0.7051,0.8944,0.6901,0.7005,0.7043,,0.0086,,Retained (Zero Static GPS)
+4a_gps_diagnosis,Multimodal,mm6_drop_gps,0,0.5991,0.6629,0.8765,0.6215,0.6866,0.6786,,0.016,,Retained (Zero Static GPS)
+4a_gps_diagnosis,Multimodal,all11_with_gps,0,0.2715,0.4858,0.8395,0.4773,0.1769,0.3452,0.6622,0.0067,,Ref
+4a_gps_diagnosis,Multimodal,all11_drop_gps,0,0.242,0.4981,0.8381,0.4352,0.1789,0.3903,0.685,0.0129,,Retained (Zero Static GPS)
+4b_lidar2d,LiDAR2D,l2d_bev_cnn_gru,0,0.5422,0.7409,0.9054,0.5882,,0.7528,0.7616,0.0308,1.45,Retained Baseline (Multi-Seed Winner)
+4b_lidar2d,LiDAR2D,l2d_polar_cnn_gru,0,0.4752,0.3713,0.7631,0.3044,,0.0862,0.5392,0.063,37.76,Ablated
+4b_lidar2d,LiDAR2D,l2d_pointnet_gru,0,0.2297,0.3881,0.8394,0.427,,0.328,0.4303,0.0274,14.75,Ablated
+4b_lidar2d,LiDAR2D,l2d_bev_cnn_tcn,0,0.5573,0.6295,0.8568,0.6593,,0.6561,0.7279,0.0063,2.7,Ablated
+4b_lidar2d,LiDAR2D,l2d_bev_attn_gru,0,0.6353,0.6751,0.9005,0.6123,,0.6051,0.7258,0.0155,2.82,Rejected in 3-Seed
+4b_lidar2d,LiDAR2D,l2d_bev_attn_xfmr,0,0.4553,0.6941,0.929,0.6426,,0.747,0.7472,0.0143,10.05,Ablated
+5b_camera_seq,MM6_Camera,cam_v2_gru_base,0,0.5987,0.6816,0.8436,0.7016,0.6648,0.6804,,0.0091,,Ablated
+5b_camera_seq,MM6_Camera,cam_p24_gru,0,0.6097,0.6897,0.8525,0.7031,0.6849,0.6816,,0.0082,,Ablated
+5b_camera_seq,MM6_Camera,cam_p24_tcn,0,0.6087,0.6985,0.8573,0.7127,0.7039,0.6827,,0.0085,,Ablated
+5b_camera_seq,MM6_Camera,cam_p24_transformer,0,0.6344,0.6982,0.8572,0.712,0.6999,0.6841,,0.0117,,Winner (Retained)
+5b_camera_seq,MM6_Camera,cam_p24_gru_foc1,0,0.6166,0.6927,0.8579,0.6959,0.697,0.6831,,0.009,,Ablated
+6_mm6_fusion_reg,MM6_Multimodal,mm6_p22_base_recheck,0,0.6288,0.6756,0.8895,0.5833,0.7082,0.6579,,0.0202,11.97,Diagnostic
+6_mm6_fusion_reg,MM6_Multimodal,mm6_reg_wd5e4_drop25,0,0.6335,0.6749,0.8862,0.6657,0.6732,0.6981,,0.0121,6.74,Diagnostic
+6_mm6_fusion_reg,MM6_Multimodal,mm6_p24_feats_nogps,0,0.6014,0.6437,0.8751,0.5657,0.7008,0.6554,,0.0243,14.92,Diagnostic
+6_mm6_fusion_reg,MM6_Multimodal,mm6_p24_feats_bal25,0,0.5931,0.6586,0.8631,0.5381,0.7299,0.6669,,0.0252,22.04,Diagnostic
+6_mm6_fusion_reg,MM6_Multimodal,mm6_p24_feats_bal25_reg,0,0.5794,0.6788,0.8606,0.5943,0.7251,0.7065,,0.0197,22.63,Diagnostic
+6_mm6_fusion_reg,MM6_Multimodal,mm6_p24_moe_tcn_bal25,0,0.5508,0.6988,0.8833,0.6896,0.7385,0.6677,,0.0068,6.85,Diagnostic
+6_mm6_fusion_reg,MM6_Multimodal,mm6_p24_crossattn_tcn_bal25,0,0.5334,0.6609,0.8549,0.6583,0.729,0.6139,,0.0105,7.02,Diagnostic
+6_mm6_fusion_reg,MM6_Multimodal,mm6_p24_gated_tfenc_bal25,0,0.6164,0.6786,0.8754,0.5982,0.7287,0.6491,,0.0171,11.49,Diagnostic
+6_mm6_fusion_reg,MM6_Multimodal,mm6_p24_spatial_p64_bal25,0,0.6404,0.6918,0.8881,0.6411,0.7183,0.6838,,0.0175,7.8,Diagnostic
+6_mm6_fusion_reg,MM6_Multimodal,mm6_p24_additive_bal25_reg,0,0.6302,0.6668,0.9025,0.5138,0.7266,0.6437,,0.0353,16.13,Diagnostic
+6_mm6_fusion_reg,MM6_Multimodal,mm6_v2_bal25_reg_wd5e4,0,0.6225,0.6976,0.8939,0.6285,0.7197,0.6996,,0.0204,12.32,Diagnostic
+7a_all11_fusion,ALL11_Sensor,all11_p22_base,0,0.2939,0.5082,0.8478,0.5016,0.1803,0.3641,0.6762,0.0062,9.07,Tested
+7a_all11_fusion,ALL11_Sensor,all11_p24_l2d_pwr64_nogps,0,0.2898,0.5166,0.8411,0.4915,0.1689,0.4792,0.6913,0.0149,11.89,Tested
+7a_all11_fusion,ALL11_Sensor,all11_p24_l2d_pwr64_bal25,0,0.3076,0.5339,0.8284,0.5344,0.1827,0.515,0.7087,0.0173,7.44,Tested
+7b_multiseed_3seed_mean,mm6_p24_bal25_gpszero,mm6_p24_bal25_gpszero_3seed_mean,"0,1,2",0.6373,0.7126,0.8836,0.6646,0.7203,0.7304,,0.016,11.98,RETAINED (3-Seed Verified)
+7b_multiseed_3seed_mean,cam_p24_tfenc,cam_p24_tfenc_3seed_mean,"0,1,2",0.6208,0.692,0.8535,0.7051,0.6978,0.6789,,0.01,,RETAINED (3-Seed Verified)
+7b_multiseed_3seed_mean,all11_pwr64_hybrid_tcn,all11_pwr64_hybrid_tcn_3seed_mean,"0,1,2",0.3215,0.3109,0.6815,0.3098,0.2637,0.2783,0.354,0.0113,,RETAINED (3-Seed Verified)
+7b_multiseed_3seed_mean,all11_p24_l2d_pwr64_bal25,all11_p24_l2d_pwr64_bal25_3seed_mean,"0,1,2",0.2613,0.5214,0.831,0.5036,0.1966,0.466,0.7131,0.0193,12.58,Mixed (High Val Variance)
+7b_multiseed_3seed_mean,l2d_bev_attn_gru,l2d_bev_attn_gru_3seed_mean,"0,1,2",0.4189,0.5982,0.8858,0.3509,,0.5972,0.6621,0.0236,2.82,REJECTED (Unstable 3-Seed)

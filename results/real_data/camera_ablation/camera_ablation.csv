@@ -1,0 +1,8 @@
+model,imgsz,conf,tracker,n_frames,fps,elapsed_s,peak_vram_mb,mean_dets,mean_active_tracks,unique_track_ids,track_continuity_ratio,center_occ_raw_ap_y1
+yolov8n,320,0.25,deepsort,600,37.8,15.87,113.5,0.307,0.043,15,1.73,0.3077
+yolov8n,416,0.25,deepsort,600,404.6,1.48,187.5,0.297,0.053,12,2.67,0.2999
+yolov8n,640,0.25,deepsort,600,264.5,2.27,414.1,0.337,0.062,21,1.76,0.2959
+yolov8n,416,0.15,bytetrack,600,559.7,1.07,187.5,0.36,0.235,17,8.29,0.2985
+yolov8n,416,0.25,bytetrack,600,559.0,1.07,187.5,0.297,0.23,17,8.12,0.2999
+yolov8n,416,0.4,bytetrack,600,591.4,1.01,187.5,0.25,0.192,13,8.85,0.302
+yolov8s,416,0.25,bytetrack,600,272.8,2.2,355.1,0.3,0.225,17,7.94,0.2901

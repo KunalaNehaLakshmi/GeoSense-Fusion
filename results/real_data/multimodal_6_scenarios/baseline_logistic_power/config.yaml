@@ -1,0 +1,7 @@
+modalities:
+- power
+model: logistic
+thresholds:
+- 0.3
+- 0.1
+- 0.15

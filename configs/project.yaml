@@ -1,0 +1,74 @@
+project:
+  name: GeoSense-Fusion
+  version: 0.4.1
+  seed: 42
+  timezone: UTC
+  task: future_blockage_prediction
+  # Set only after choosing a scenario and auditing its actual files.
+dataset:
+  root: data/raw
+  scenario_id: null
+  schema:
+    timestamp: timestamp
+    blockage_label: blockage
+    sequence_id: sequence_id
+    image_path: image_path
+    gps_columns: []
+    receive_power_columns: []
+    radar_path: null
+    lidar_path: null
+  synchronization:
+    reference_stream: communication
+    tolerance_ms: 50
+    direction: backward
+labels:
+  horizons_seconds: [0.1, 0.5, 1.0]
+  # Remove horizons unsupported by the real sample cadence.
+  positive_label: 1
+  negative_label: 0
+perception:
+  yolo_weights: artifacts/yolo/best.pt
+  confidence: 0.25
+  image_size: 640
+  tracker: deepsort_style
+  reid_weights: null
+geometry:
+  camera_calibration: configs/calibration/camera.yaml
+  enable_slam: false
+  slam_command: []
+  slam_vocabulary: null
+  slam_settings: null
+  coordinate_frames: [camera, lidar, radar, world, transmitter, receiver]
+models:
+  baseline: gru
+  compare: [gru, cnn_lstm, mamba_lite]
+  fusion: amber_lite
+  missing_modality_dropout: 0.2
+  checkpoint_every_epochs: 1
+training:
+  batch_size: 32
+  epochs: 50
+  learning_rate: 0.001
+  early_stopping_patience: 8
+  chronological_split: true
+  group_split: true
+handoff:
+  probability_threshold: 0.7
+  minimum_lead_time_ms: 100
+  switching_delay_ms: 50
+recovery:
+  root: artifacts
+  cache_root: cache
+  atomic_writes: true
+  resume_downloads: true
+  invalidate_downstream_on_fingerprint_change: true
+synthetic:
+  # used by scripts/run_end_to_end.py (SyntheticPipeline); real-data runs use data/scenario_adapter.py instead
+  cache_dir: data/processed/synthetic
+  results_dir: results
+  epochs: 20
+  seeds: [0, 1, 2]
+  handoff:
+    switch_delay_s: 0.05
+    reactive_detect_delay_s: 0.10
+    false_alarm_interruption_s: 0.01

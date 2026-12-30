@@ -1,0 +1,26 @@
+bundle: all_11_scenarios_sensor
+device: cuda
+experiment: all11_sensor_transformer_gru_s0
+fusion: transformer
+head: gru
+modalities:
+- power
+- gps
+- lidar_2d
+seed: 0
+thresholds:
+- 0.2
+- 0.25
+- 0.15
+train_config:
+  batch_size: 256
+  clip: 1.0
+  epochs: 20
+  lr: 0.0015
+  min_lr: 1.0e-05
+  modality_dropout: 0.25
+  patience: 6
+  seed: 0
+  use_amp: true
+  use_scheduler: true
+  weight_decay: 0.0001

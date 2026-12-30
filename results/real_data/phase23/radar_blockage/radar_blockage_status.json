@@ -1,0 +1,5 @@
+{
+  "status": "Blocked by missing data",
+  "reason": "Official DeepSense6G Radar-aided blockage archive (`Scenario30_v2.zip` / `VABT.zip`) is absent locally and requires authenticated Sign-In on https://www.deepsense6g.net/radar-aided-blockage-prediction/.",
+  "models_evaluated": {}
+}

@@ -1,0 +1,52 @@
+{
+  "fusion": "concat",
+  "head": "gru",
+  "modalities": {
+    "vision": [
+      "vis_contrast",
+      "vis_sharpness",
+      "vis_brightness",
+      "vis_flow_center",
+      "vis_flow_edge",
+      "vis_flow_u",
+      "vis_flow_v",
+      "yolo_n_det",
+      "yolo_person_cnt",
+      "yolo_veh_cnt",
+      "yolo_max_conf",
+      "yolo_max_area",
+      "yolo_max_h",
+      "yolo_center_occ",
+      "yolo_center_conf",
+      "yolo_center_area",
+      "yolo_center_h",
+      "yolo_min_cdist",
+      "trk_n_active",
+      "trk_center_vx",
+      "trk_center_vy",
+      "trk_center_closing"
+    ]
+  },
+  "names": [
+    "vision"
+  ],
+  "calibration": {
+    "a": [
+      0.7125709652900696,
+      0.7033970952033997,
+      0.6650050282478333
+    ],
+    "b": [
+      -3.321321725845337,
+      -3.3880226612091064,
+      -2.5010826587677
+    ]
+  },
+  "T": 10,
+  "horizons": [
+    "y_0.5",
+    "y_1",
+    "y_2"
+  ],
+  "torchscript": true
+}

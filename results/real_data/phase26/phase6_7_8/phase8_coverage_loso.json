@@ -1,0 +1,300 @@
+{
+  "matrix_csv": "results/real_data/phase26/phase6_7_8/scenario_eligibility_matrix.csv",
+  "matrix": [
+    {
+      "scenario_id": 16,
+      "rows": 9827,
+      "episodes": 150,
+      "blocked_frames": 1790,
+      "blk_pct": 18.22,
+      "rgb_frac": 1.0,
+      "pwr_frac": 0.9994,
+      "gps_frac": 0.0,
+      "lid2d_frac": 0.0,
+      "p64_cached": false,
+      "y8s_cached": false,
+      "role": "auxiliary_no_gps (short 150-ep)",
+      "duplicate_note": "Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+    },
+    {
+      "scenario_id": 17,
+      "rows": 70000,
+      "episodes": 4,
+      "blocked_frames": 1449,
+      "blk_pct": 2.07,
+      "rgb_frac": 1.0,
+      "pwr_frac": 1.0,
+      "gps_frac": 1.0,
+      "lid2d_frac": 0.0,
+      "p64_cached": true,
+      "y8s_cached": true,
+      "role": "dev_train (MM6/ALL11)",
+      "duplicate_note": "Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+    },
+    {
+      "scenario_id": 18,
+      "rows": 120000,
+      "episodes": 6,
+      "blocked_frames": 3802,
+      "blk_pct": 3.17,
+      "rgb_frac": 1.0,
+      "pwr_frac": 1.0,
+      "gps_frac": 1.0,
+      "lid2d_frac": 0.0,
+      "p64_cached": true,
+      "y8s_cached": false,
+      "role": "fresh_locked_holdout (Phase26)",
+      "duplicate_note": "Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+    },
+    {
+      "scenario_id": 19,
+      "rows": 160000,
+      "episodes": 8,
+      "blocked_frames": 4621,
+      "blk_pct": 2.89,
+      "rgb_frac": 1.0,
+      "pwr_frac": 1.0,
+      "gps_frac": 1.0,
+      "lid2d_frac": 0.0,
+      "p64_cached": true,
+      "y8s_cached": false,
+      "role": "sensor_train_no_cam_cache",
+      "duplicate_note": "Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+    },
+    {
+      "scenario_id": 20,
+      "rows": 64254,
+      "episodes": 4,
+      "blocked_frames": 1759,
+      "blk_pct": 2.74,
+      "rgb_frac": 1.0,
+      "pwr_frac": 1.0,
+      "gps_frac": 1.0,
+      "lid2d_frac": 0.0,
+      "p64_cached": true,
+      "y8s_cached": true,
+      "role": "dev_val (MM6/ALL11)",
+      "duplicate_note": "Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+    },
+    {
+      "scenario_id": 21,
+      "rows": 20000,
+      "episodes": 1,
+      "blocked_frames": 780,
+      "blk_pct": 3.9,
+      "rgb_frac": 1.0,
+      "pwr_frac": 1.0,
+      "gps_frac": 1.0,
+      "lid2d_frac": 0.0,
+      "p64_cached": true,
+      "y8s_cached": true,
+      "role": "burned_test_legacy (MM6/ALL11)",
+      "duplicate_note": "Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+    },
+    {
+      "scenario_id": 24,
+      "rows": 40000,
+      "episodes": 2,
+      "blocked_frames": 721,
+      "blk_pct": 1.8,
+      "rgb_frac": 1.0,
+      "pwr_frac": 1.0,
+      "gps_frac": 1.0,
+      "lid2d_frac": 1.0,
+      "p64_cached": true,
+      "y8s_cached": true,
+      "role": "burned_test_legacy (MM6/ALL11)",
+      "duplicate_note": "Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+    },
+    {
+      "scenario_id": 25,
+      "rows": 78549,
+      "episodes": 5,
+      "blocked_frames": 2162,
+      "blk_pct": 2.75,
+      "rgb_frac": 1.0,
+      "pwr_frac": 1.0,
+      "gps_frac": 1.0,
+      "lid2d_frac": 1.0,
+      "p64_cached": true,
+      "y8s_cached": true,
+      "role": "dev_train (MM6/ALL11)",
+      "duplicate_note": "Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+    },
+    {
+      "scenario_id": 26,
+      "rows": 80000,
+      "episodes": 1,
+      "blocked_frames": 2376,
+      "blk_pct": 2.97,
+      "rgb_frac": 1.0,
+      "pwr_frac": 1.0,
+      "gps_frac": 1.0,
+      "lid2d_frac": 1.0,
+      "p64_cached": true,
+      "y8s_cached": false,
+      "role": "sensor_train_no_cam_cache",
+      "duplicate_note": "Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+    },
+    {
+      "scenario_id": 27,
+      "rows": 100000,
+      "episodes": 1,
+      "blocked_frames": 2619,
+      "blk_pct": 2.62,
+      "rgb_frac": 1.0,
+      "pwr_frac": 1.0,
+      "gps_frac": 1.0,
+      "lid2d_frac": 1.0,
+      "p64_cached": true,
+      "y8s_cached": false,
+      "role": "burned_test_legacy (MM6/ALL11)",
+      "duplicate_note": "Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+    },
+    {
+      "scenario_id": 28,
+      "rows": 63824,
+      "episodes": 1,
+      "blocked_frames": 1668,
+      "blk_pct": 2.61,
+      "rgb_frac": 1.0,
+      "pwr_frac": 1.0,
+      "gps_frac": 1.0,
+      "lid2d_frac": 1.0,
+      "p64_cached": true,
+      "y8s_cached": true,
+      "role": "dev_val (MM6/ALL11)",
+      "duplicate_note": "Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+    },
+    {
+      "scenario_id": 29,
+      "rows": 100000,
+      "episodes": 1,
+      "blocked_frames": 2194,
+      "blk_pct": 2.19,
+      "rgb_frac": 1.0,
+      "pwr_frac": 1.0,
+      "gps_frac": 1.0,
+      "lid2d_frac": 1.0,
+      "p64_cached": true,
+      "y8s_cached": false,
+      "role": "fresh_locked_holdout (Phase26)",
+      "duplicate_note": "Scenario 22 excluded as verified duplicate of 21; Scenarios 9,31-34 excluded as non-blockage auxiliary tasks."
+    }
+  ],
+  "dev_loso_cv": {
+    "folds": [
+      {
+        "holdout_scenario": 17,
+        "y05_pr_auc": 0.2416,
+        "y1_pr_auc": 0.3674,
+        "y2_pr_auc": 0.3238,
+        "y1_roc_auc": 0.7222,
+        "lead_time": {
+          "<0.5s": {
+            "n_frames": 1865,
+            "frame_recall": 0.963,
+            "n_events_covered": 361,
+            "event_recall": 0.9751
+          },
+          "0.5-1s": {
+            "n_frames": 2049,
+            "frame_recall": 0.9741,
+            "n_events_covered": 332,
+            "event_recall": 0.994
+          },
+          "1-2s": {
+            "n_frames": 3733,
+            "frame_recall": 0.9764,
+            "n_events_covered": 325,
+            "event_recall": 1.0
+          }
+        }
+      },
+      {
+        "holdout_scenario": 20,
+        "y05_pr_auc": 0.1194,
+        "y1_pr_auc": 0.1999,
+        "y2_pr_auc": 0.2453,
+        "y1_roc_auc": 0.6233,
+        "lead_time": {
+          "<0.5s": {
+            "n_frames": 1752,
+            "frame_recall": 0.887,
+            "n_events_covered": 737,
+            "event_recall": 0.9335
+          },
+          "0.5-1s": {
+            "n_frames": 2204,
+            "frame_recall": 0.8811,
+            "n_events_covered": 715,
+            "event_recall": 0.9245
+          },
+          "1-2s": {
+            "n_frames": 3867,
+            "frame_recall": 0.8415,
+            "n_events_covered": 694,
+            "event_recall": 0.9207
+          }
+        }
+      },
+      {
+        "holdout_scenario": 25,
+        "y05_pr_auc": 0.444,
+        "y1_pr_auc": 0.3424,
+        "y2_pr_auc": 0.272,
+        "y1_roc_auc": 0.6593,
+        "lead_time": {
+          "<0.5s": {
+            "n_frames": 2030,
+            "frame_recall": 0.9931,
+            "n_events_covered": 512,
+            "event_recall": 0.9961
+          },
+          "0.5-1s": {
+            "n_frames": 2471,
+            "frame_recall": 0.9891,
+            "n_events_covered": 502,
+            "event_recall": 0.996
+          },
+          "1-2s": {
+            "n_frames": 4321,
+            "frame_recall": 0.9884,
+            "n_events_covered": 497,
+            "event_recall": 0.994
+          }
+        }
+      },
+      {
+        "holdout_scenario": 28,
+        "y05_pr_auc": 0.4978,
+        "y1_pr_auc": 0.3714,
+        "y2_pr_auc": 0.2854,
+        "y1_roc_auc": 0.6921,
+        "lead_time": {
+          "<0.5s": {
+            "n_frames": 1439,
+            "frame_recall": 0.9805,
+            "n_events_covered": 361,
+            "event_recall": 0.9945
+          },
+          "0.5-1s": {
+            "n_frames": 1751,
+            "frame_recall": 0.9429,
+            "n_events_covered": 355,
+            "event_recall": 0.9859
+          },
+          "1-2s": {
+            "n_frames": 2989,
+            "frame_recall": 0.9251,
+            "n_events_covered": 345,
+            "event_recall": 0.9623
+          }
+        }
+      }
+    ],
+    "mean_y1_pr_auc": 0.3203,
+    "std_y1_pr_auc": 0.0704,
+    "mean_y2_pr_auc": 0.2816
+  }
+}

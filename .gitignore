@@ -1,0 +1,71 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+dist/
+build/
+
+# Secrets & local overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Node / frontend
+geosense-fusion-web/node_modules/
+geosense-fusion-web/dist/
+*.local
+
+# Raw, extracted & unpermitted derived datasets (keep data/README.md and split JSON metadata)
+data/raw/*
+data/extracted/*
+data/interim/*
+data/features/*
+data/processed/*
+data/cache/*
+data/splits/**/*.pkl
+!data/**/.gitkeep
+!data/README.md
+!data/splits/**/*manifest*.json
+data/splits/**/norm_stats*.json
+reports/sample_index.csv
+
+# Model weights, normalization stats, binary caches, databases & backups
+artifacts/*
+!artifacts/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+*.pt
+*.pth
+*.onnx
+**/norm_stats*.json
+**/los_norm_stats*.json
+*.db
+*.sqlite
+*.sqlite3
+*.npz
+backups/
+notebooks/originals_backup/
+
+# DeepSense6G-derived camera frame images & local stdout notebooks
+results/real_data/phase0/label_audit_montages/
+results/real_data/phase0/error_examples/
+results/real_data/phase26/event_review_seqs/
+results/real_data/executed_notebooks/
+reports/PHASE26_CAMERA_SCENE_ANNOTATIONS/*.jpg
+results/real_data/**/*.pt
+results/real_data/advanced_research/optuna_geosense_v2.db
+results/real_data/phase0/detector_audit_sample_500.json
+results/real_data/phase0/hand_labels_200.json
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp

@@ -1,0 +1,305 @@
+{
+  "device": "cuda",
+  "blockage_labels_available_in_radar_or_lidar3d": false,
+  "supervised_blockage_status": "Blocked by missing data (s09 and s31-34 have beam/GPS labels only; 0 blockage labels)",
+  "real_iq_angle_doppler_verification": {
+    "s09_mat_4x256x128": {
+      "n_frames_checked": 20,
+      "iq_shape": [
+        4,
+        256,
+        128
+      ],
+      "mean_cfar_peaks": 18.9,
+      "mean_peak_snr_db": 22.41,
+      "ad_map_shape": [
+        64,
+        128
+      ],
+      "mean_ad_energy_std": 0.0669,
+      "all_finite": true
+    },
+    "s32_npy_4x256x250": {
+      "n_frames_checked": 20,
+      "iq_shape": [
+        4,
+        256,
+        250
+      ],
+      "mean_cfar_peaks": 19.15,
+      "mean_peak_snr_db": 20.63,
+      "ad_map_shape": [
+        64,
+        250
+      ],
+      "mean_ad_energy_std": 0.0005,
+      "all_finite": true
+    }
+  },
+  "episode_split_sizes": {
+    "n_train": 4963,
+    "n_val": 1295,
+    "n_test": 1573
+  },
+  "auxiliary_beam8_models": {
+    "radar_cnn_gru_beam8_ep": {
+      "params": 81832,
+      "elapsed_s": 155.3,
+      "val_acc": 0.2757,
+      "test_top1_acc": 0.1685,
+      "test_top2_acc": 0.2931,
+      "test_balanced_acc": 0.125,
+      "per_scenario": {
+        "s31": {
+          "n": 317,
+          "top1_acc": 0.265,
+          "top2_acc": 0.5426,
+          "balanced_acc": 0.125
+        },
+        "s32": {
+          "n": 454,
+          "top1_acc": 0.0463,
+          "top2_acc": 0.0727,
+          "balanced_acc": 0.125
+        },
+        "s33": {
+          "n": 519,
+          "top1_acc": 0.0539,
+          "top2_acc": 0.0867,
+          "balanced_acc": 0.125
+        },
+        "s34": {
+          "n": 283,
+          "top1_acc": 0.4664,
+          "top2_acc": 0.7456,
+          "balanced_acc": 0.1429
+        }
+      },
+      "checkpoint": "results/real_data/phase22/radar_lidar3d/radar_cnn_gru_beam8_ep.pt",
+      "checkpoint_sha256": "663095cf2072c23c81ea0bc797b866cd04bd7387606c8b2978cdeee8d84e0771",
+      "predictions_file": "results/real_data/phase22/radar_lidar3d/radar_cnn_gru_beam8_ep_test_preds.npz"
+    },
+    "radar_cnn_tcn_beam8_ep": {
+      "params": 135912,
+      "elapsed_s": 127.11,
+      "val_acc": 0.2857,
+      "test_top1_acc": 0.3859,
+      "test_top2_acc": 0.4774,
+      "test_balanced_acc": 0.1625,
+      "per_scenario": {
+        "s31": {
+          "n": 317,
+          "top1_acc": 0.1767,
+          "top2_acc": 0.2808,
+          "balanced_acc": 0.161
+        },
+        "s32": {
+          "n": 454,
+          "top1_acc": 0.5485,
+          "top2_acc": 0.6762,
+          "balanced_acc": 0.1108
+        },
+        "s33": {
+          "n": 519,
+          "top1_acc": 0.5279,
+          "top2_acc": 0.6204,
+          "balanced_acc": 0.125
+        },
+        "s34": {
+          "n": 283,
+          "top1_acc": 0.0989,
+          "top2_acc": 0.1166,
+          "balanced_acc": 0.125
+        }
+      },
+      "checkpoint": "results/real_data/phase22/radar_lidar3d/radar_cnn_tcn_beam8_ep.pt",
+      "checkpoint_sha256": "7f9f8129f4efa0ac9bb681619968070759adbddd6285e75f1b298db88190ce2c",
+      "predictions_file": "results/real_data/phase22/radar_lidar3d/radar_cnn_tcn_beam8_ep_test_preds.npz"
+    },
+    "radar_transformer_tf_beam8_ep": {
+      "params": 151112,
+      "elapsed_s": 64.74,
+      "val_acc": 0.3181,
+      "test_top1_acc": 0.3668,
+      "test_top2_acc": 0.5518,
+      "test_balanced_acc": 0.1883,
+      "per_scenario": {
+        "s31": {
+          "n": 317,
+          "top1_acc": 0.3312,
+          "top2_acc": 0.6151,
+          "balanced_acc": 0.2104
+        },
+        "s32": {
+          "n": 454,
+          "top1_acc": 0.4978,
+          "top2_acc": 0.6057,
+          "balanced_acc": 0.1309
+        },
+        "s33": {
+          "n": 519,
+          "top1_acc": 0.2524,
+          "top2_acc": 0.4046,
+          "balanced_acc": 0.1155
+        },
+        "s34": {
+          "n": 283,
+          "top1_acc": 0.4064,
+          "top2_acc": 0.6643,
+          "balanced_acc": 0.1481
+        }
+      },
+      "checkpoint": "results/real_data/phase22/radar_lidar3d/radar_transformer_tf_beam8_ep.pt",
+      "checkpoint_sha256": "6fa7737d82f92e00e9868b2cec9fe83d95aae35820e8e8576ccca6feae90c51e",
+      "predictions_file": "results/real_data/phase22/radar_lidar3d/radar_transformer_tf_beam8_ep_test_preds.npz"
+    },
+    "lidar3d_voxel_bev_gru_beam8_ep": {
+      "params": 82408,
+      "elapsed_s": 73.77,
+      "val_acc": 0.2757,
+      "test_top1_acc": 0.1685,
+      "test_top2_acc": 0.2924,
+      "test_balanced_acc": 0.125,
+      "per_scenario": {
+        "s31": {
+          "n": 317,
+          "top1_acc": 0.265,
+          "top2_acc": 0.5426,
+          "balanced_acc": 0.125
+        },
+        "s32": {
+          "n": 454,
+          "top1_acc": 0.0463,
+          "top2_acc": 0.0705,
+          "balanced_acc": 0.125
+        },
+        "s33": {
+          "n": 519,
+          "top1_acc": 0.0539,
+          "top2_acc": 0.0867,
+          "balanced_acc": 0.125
+        },
+        "s34": {
+          "n": 283,
+          "top1_acc": 0.4664,
+          "top2_acc": 0.7456,
+          "balanced_acc": 0.1429
+        }
+      },
+      "checkpoint": "results/real_data/phase22/radar_lidar3d/lidar3d_voxel_bev_gru_beam8_ep.pt",
+      "checkpoint_sha256": "1d961d1deeb1c5c940ff43807d358946cc5d6e6ef19372390daefa9158ea96b1",
+      "predictions_file": "results/real_data/phase22/radar_lidar3d/lidar3d_voxel_bev_gru_beam8_ep_test_preds.npz"
+    },
+    "lidar3d_pointnetpp_gru_beam8_ep": {
+      "params": 53544,
+      "elapsed_s": 57.28,
+      "val_acc": 0.366,
+      "test_top1_acc": 0.4908,
+      "test_top2_acc": 0.7038,
+      "test_balanced_acc": 0.2201,
+      "per_scenario": {
+        "s31": {
+          "n": 317,
+          "top1_acc": 0.2681,
+          "top2_acc": 0.5426,
+          "balanced_acc": 0.1264
+        },
+        "s32": {
+          "n": 454,
+          "top1_acc": 0.6189,
+          "top2_acc": 0.7665,
+          "balanced_acc": 0.125
+        },
+        "s33": {
+          "n": 519,
+          "top1_acc": 0.5279,
+          "top2_acc": 0.7245,
+          "balanced_acc": 0.125
+        },
+        "s34": {
+          "n": 283,
+          "top1_acc": 0.4664,
+          "top2_acc": 0.7456,
+          "balanced_acc": 0.1429
+        }
+      },
+      "checkpoint": "results/real_data/phase22/radar_lidar3d/lidar3d_pointnetpp_gru_beam8_ep.pt",
+      "checkpoint_sha256": "a4c6a8e58c913f80f2aad037d817390a196885c579510fcbee1ad8d0861e87bf",
+      "predictions_file": "results/real_data/phase22/radar_lidar3d/lidar3d_pointnetpp_gru_beam8_ep_test_preds.npz"
+    },
+    "lidar3d_dgcnn_gru_beam8_ep": {
+      "params": 49192,
+      "elapsed_s": 101.32,
+      "val_acc": 0.3668,
+      "test_top1_acc": 0.4901,
+      "test_top2_acc": 0.698,
+      "test_balanced_acc": 0.2195,
+      "per_scenario": {
+        "s31": {
+          "n": 317,
+          "top1_acc": 0.265,
+          "top2_acc": 0.5426,
+          "balanced_acc": 0.125
+        },
+        "s32": {
+          "n": 454,
+          "top1_acc": 0.6189,
+          "top2_acc": 0.7467,
+          "balanced_acc": 0.125
+        },
+        "s33": {
+          "n": 519,
+          "top1_acc": 0.5279,
+          "top2_acc": 0.7245,
+          "balanced_acc": 0.125
+        },
+        "s34": {
+          "n": 283,
+          "top1_acc": 0.4664,
+          "top2_acc": 0.7456,
+          "balanced_acc": 0.1429
+        }
+      },
+      "checkpoint": "results/real_data/phase22/radar_lidar3d/lidar3d_dgcnn_gru_beam8_ep.pt",
+      "checkpoint_sha256": "5ebec235f8e31710712478596c6d65b06a6ce62fa5824f8accf401b82060dd30",
+      "predictions_file": "results/real_data/phase22/radar_lidar3d/lidar3d_dgcnn_gru_beam8_ep_test_preds.npz"
+    },
+    "lidar3d_pointtransformer_gru_beam8_ep": {
+      "params": 93256,
+      "elapsed_s": 84.22,
+      "val_acc": 0.3668,
+      "test_top1_acc": 0.4895,
+      "test_top2_acc": 0.6821,
+      "test_balanced_acc": 0.2193,
+      "per_scenario": {
+        "s31": {
+          "n": 317,
+          "top1_acc": 0.265,
+          "top2_acc": 0.5426,
+          "balanced_acc": 0.125
+        },
+        "s32": {
+          "n": 454,
+          "top1_acc": 0.6167,
+          "top2_acc": 0.6762,
+          "balanced_acc": 0.1246
+        },
+        "s33": {
+          "n": 519,
+          "top1_acc": 0.5279,
+          "top2_acc": 0.738,
+          "balanced_acc": 0.125
+        },
+        "s34": {
+          "n": 283,
+          "top1_acc": 0.4664,
+          "top2_acc": 0.7456,
+          "balanced_acc": 0.1429
+        }
+      },
+      "checkpoint": "results/real_data/phase22/radar_lidar3d/lidar3d_pointtransformer_gru_beam8_ep.pt",
+      "checkpoint_sha256": "5a9077aa7c99d245ddf3fbf4f9db4fd2b75fd4169d4d6e651ea12d1317096d32",
+      "predictions_file": "results/real_data/phase22/radar_lidar3d/lidar3d_pointtransformer_gru_beam8_ep_test_preds.npz"
+    }
+  }
+}

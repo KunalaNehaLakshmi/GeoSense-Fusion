@@ -1,0 +1,113 @@
+{
+  "fusion": "moe",
+  "head": "cnn_gru",
+  "modalities": {
+    "vision": [
+      "vis_contrast",
+      "vis_sharpness",
+      "vis_brightness",
+      "vis_flow_center",
+      "vis_flow_edge",
+      "vis_flow_u",
+      "vis_flow_v",
+      "yolo_n_det",
+      "yolo_person_cnt",
+      "yolo_veh_cnt",
+      "yolo_max_conf",
+      "yolo_max_area",
+      "yolo_max_h",
+      "yolo_center_occ",
+      "yolo_center_conf",
+      "yolo_center_area",
+      "yolo_center_h",
+      "yolo_min_cdist",
+      "trk_n_active",
+      "trk_center_vx",
+      "trk_center_vy",
+      "trk_center_closing",
+      "vis_flow_consistency",
+      "trk_center_ax",
+      "trk_center_ay",
+      "trk_center_speed",
+      "yolo_center_area_rate",
+      "trk_tti_norm"
+    ],
+    "power": [
+      "pwr_max",
+      "pwr_mean",
+      "pwr_std",
+      "pwr_min",
+      "pwr_sum",
+      "pwr_top3_mean",
+      "pwr_best_beam",
+      "pwr_entropy",
+      "pow_d1",
+      "pow_mean5",
+      "pow_std5",
+      "pow_drop5",
+      "pow_drop20",
+      "pow_ratio20",
+      "pow_d3",
+      "pow_std20",
+      "pow_drop_rate"
+    ],
+    "gps": [
+      "gps_dx_m",
+      "gps_dy_m",
+      "gps_dist_m",
+      "gps_vx",
+      "gps_vy",
+      "gps_speed"
+    ],
+    "lidar_2d": [
+      "lid_n_valid",
+      "lid_min_range",
+      "lid_p10_range",
+      "lid_med_range",
+      "lid_scr_n_valid",
+      "lid_scr_min_range",
+      "lid_scr_med_range",
+      "lid_scr_angle_mean",
+      "lid_scr_angle_std",
+      "lid_scr_n_clusters",
+      "lid_scr_closest_cluster_range"
+    ],
+    "quality": [
+      "qual_dt_s",
+      "qual_dt_jitter",
+      "qual_modality_count"
+    ]
+  },
+  "names": [
+    "vision",
+    "power",
+    "gps",
+    "lidar_2d",
+    "quality"
+  ],
+  "calibration": {
+    "a": [
+      2.1991679668426514,
+      2.0071537494659424,
+      1.789371132850647
+    ],
+    "b": [
+      -3.708122491836548,
+      -3.283186197280884,
+      -2.225853681564331
+    ]
+  },
+  "T": 10,
+  "optuna_params": {
+    "fusion": "moe",
+    "head": "cnn_gru",
+    "d": 64,
+    "T": 10,
+    "lr": 0.00045704808920491363,
+    "weight_decay": 0.00010162333672201386,
+    "modality_dropout": 0.3465737599085934,
+    "focal_gamma": 0.9453599662091214,
+    "batch_size": 128
+  },
+  "torchscript": true
+}

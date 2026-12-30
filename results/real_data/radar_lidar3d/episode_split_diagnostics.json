@@ -1,0 +1,62 @@
+{
+  "scenario_stats": {
+    "s31": {
+      "n_ep": 15,
+      "dist_mean_m": 34.38,
+      "dist_std_m": 14.52,
+      "beam_unique": 58
+    },
+    "s32": {
+      "n_ep": 10,
+      "dist_mean_m": 35.5,
+      "dist_std_m": 11.08,
+      "beam_unique": 61
+    },
+    "s33": {
+      "n_ep": 9,
+      "dist_mean_m": 35.24,
+      "dist_std_m": 12.57,
+      "beam_unique": 61
+    },
+    "s34": {
+      "n_ep": 12,
+      "dist_mean_m": 34.27,
+      "dist_std_m": 15.38,
+      "beam_unique": 64
+    }
+  },
+  "disjoint_episode_eval": {
+    "radar_cnn_gru_range": {
+      "params": 81507,
+      "elapsed_s": 147.84,
+      "val_range_mae_m": 11.043,
+      "test_range_mae_m": 10.071,
+      "test_range_rmse_m": 13.695,
+      "test_euclid_xy_err_m": 16.311,
+      "test_range_r2": -0.2895
+    },
+    "lidar3d_voxel_gru_range": {
+      "params": 82083,
+      "elapsed_s": 71.6,
+      "val_range_mae_m": 10.699,
+      "test_range_mae_m": 10.357,
+      "test_range_rmse_m": 12.297,
+      "test_euclid_xy_err_m": 12.063,
+      "test_range_r2": -0.0396
+    },
+    "radar_cnn_gru_beam8": {
+      "params": 81832,
+      "elapsed_s": 122.37,
+      "val_acc": 0.2811,
+      "test_beam_sector_acc": 0.3522,
+      "test_top2_sector_acc": 0.52
+    },
+    "lidar3d_voxel_beam8": {
+      "params": 82408,
+      "elapsed_s": 72.47,
+      "val_acc": 0.3622,
+      "test_beam_sector_acc": 0.4876,
+      "test_top2_sector_acc": 0.6542
+    }
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "config": {
+    "risk_threshold": 0.5,
+    "switch_delay_s": 0.05,
+    "reactive_detect_delay_s": 0.1,
+    "false_alarm_interruption_s": 0.01,
+    "cooldown_s": 0.5,
+    "validity_window_s": 1.5
+  },
+  "cost_tuned": {
+    "reactive_baseline": {
+      "threshold": 0.5,
+      "test": {
+        "n_events": 517,
+        "n_success": 0,
+        "n_late": 0,
+        "n_missed": 517,
+        "n_censored": 0,
+        "n_triggers": 0,
+        "false_alarms": 0,
+        "reactive_outage_s": 77.4720000000013,
+        "proactive_outage_s": 77.4720000000013,
+        "minutes": 138.7721666666667,
+        "outage_reduction_pct": 0.0,
+        "false_alarms_per_min": 0.0,
+        "success_rate": 0.0,
+        "missed_rate": 1.0
+      }
+    },
+    "power_drop_rule": {
+      "threshold": 0.7500000000000002,
+      "test": {
+        "n_events": 517,
+        "n_success": 168,
+        "n_late": 335,
+        "n_missed": 14,
+        "n_censored": 0,
+        "n_triggers": 1379,
+        "false_alarms": 876,
+        "reactive_outage_s": 77.4720000000013,
+        "proactive_outage_s": 29.210000000000115,
+        "minutes": 138.7721666666667,
+        "outage_reduction_pct": 62.296055349029814,
+        "false_alarms_per_min": 6.3125050292265605,
+        "success_rate": 0.32495164410058025,
+        "missed_rate": 0.027079303675048357
+      }
+    },
+    "oracle_upper_bound": {
+      "threshold": 0.5,
+      "test": {
+        "n_events": 517,
+        "n_success": 515,
+        "n_late": 0,
+        "n_missed": 2,
+        "n_censored": 0,
+        "n_triggers": 515,
+        "false_alarms": 0,
+        "reactive_outage_s": 77.4720000000013,
+        "proactive_outage_s": 0.30000000000000004,
+        "minutes": 138.7721666666667,
+        "outage_reduction_pct": 99.61276332094178,
+        "false_alarms_per_min": 0.0,
+        "success_rate": 0.9961315280464217,
+        "missed_rate": 0.0038684719535783366
+      }
+    },
+    "power_gru": {
+      "threshold": 0.20000000000000004,
+      "test": {
+        "n_events": 517,
+        "n_success": 0,
+        "n_late": 0,
+        "n_missed": 517,
+        "n_censored": 0,
+        "n_triggers": 0,
+        "false_alarms": 0,
+        "reactive_outage_s": 77.4720000000013,
+        "proactive_outage_s": 77.4720000000013,
+        "minutes": 138.7721666666667,
+        "outage_reduction_pct": 0.0,
+        "false_alarms_per_min": 0.0,
+        "success_rate": 0.0,
+        "missed_rate": 1.0
+      }
+    },
+    "vision_gru": {
+      "threshold": 0.5500000000000002,
+      "test": {
+        "n_events": 517,
+        "n_success": 438,
+        "n_late": 0,
+        "n_missed": 79,
+        "n_censored": 0,
+        "n_triggers": 771,
+        "false_alarms": 333,
+        "reactive_outage_s": 77.4720000000013,
+        "proactive_outage_s": 15.180000000000017,
+        "minutes": 138.7721666666667,
+        "outage_reduction_pct": 80.40582403965334,
+        "false_alarms_per_min": 2.3996166378224255,
+        "success_rate": 0.8471953578336557,
+        "missed_rate": 0.1528046421663443
+      }
+    },
+    "full_concat_gru": {
+      "threshold": 0.5000000000000001,
+      "test": {
+        "n_events": 517,
+        "n_success": 424,
+        "n_late": 0,
+        "n_missed": 93,
+        "n_censored": 0,
+        "n_triggers": 742,
+        "false_alarms": 318,
+        "reactive_outage_s": 77.4720000000013,
+        "proactive_outage_s": 17.091000000000808,
+        "minutes": 138.7721666666667,
+        "outage_reduction_pct": 77.93912639405137,
+        "false_alarms_per_min": 2.2915257982808748,
+        "success_rate": 0.8201160541586073,
+        "missed_rate": 0.17988394584139264
+      }
+    },
+    "full_gated_gru": {
+      "threshold": 0.5000000000000001,
+      "test": {
+        "n_events": 517,
+        "n_success": 424,
+        "n_late": 0,
+        "n_missed": 93,
+        "n_censored": 0,
+        "n_triggers": 955,
+        "false_alarms": 531,
+        "reactive_outage_s": 77.4720000000013,
+        "proactive_outage_s": 19.26000000000002,
+        "minutes": 138.7721666666667,
+        "outage_reduction_pct": 75.13940520446135,
+        "false_alarms_per_min": 3.826415719770895,
+        "success_rate": 0.8201160541586073,
+        "missed_rate": 0.17988394584139264
+      }
+    },
+    "full_transformer_gru": {
+      "threshold": 0.5000000000000001,
+      "test": {
+        "n_events": 517,
+        "n_success": 430,
+        "n_late": 0,
+        "n_missed": 87,
+        "n_censored": 0,
+        "n_triggers": 1691,
+        "false_alarms": 1261,
+        "reactive_outage_s": 77.4720000000013,
+        "proactive_outage_s": 25.621000000000805,
+        "minutes": 138.7721666666667,
+        "outage_reduction_pct": 66.92869681949558,
+        "false_alarms_per_min": 9.086836577459696,
+        "success_rate": 0.8317214700193424,
+        "missed_rate": 0.16827852998065765
+      }
+    },
+    "full_transformer_ssm": {
+      "threshold": 0.5000000000000001,
+      "test": {
+        "n_events": 517,
+        "n_success": 439,
+        "n_late": 0,
+        "n_missed": 78,
+        "n_censored": 0,
+        "n_triggers": 1065,
+        "false_alarms": 626,
+        "reactive_outage_s": 77.4720000000013,
+        "proactive_outage_s": 17.960000000000015,
+        "minutes": 138.7721666666667,
+        "outage_reduction_pct": 76.81743081371371,
+        "false_alarms_per_min": 4.510991036867383,
+        "success_rate": 0.8491295938104448,
+        "missed_rate": 0.15087040618955513
+      }
+    }
+  },
+  "fa_budget_6_per_min": {
+    "power_drop_rule": {
+      "threshold": 0.6400000000000001,
+      "budget_met_on_val": true,
+      "test": {
+        "n_events": 517,
+        "n_success": 211,
+        "n_late": 295,
+        "n_missed": 11,
+        "n_censored": 0,
+        "n_triggers": 3090,
+        "false_alarms": 2584,
+        "reactive_outage_s": 77.4720000000013,
+        "proactive_outage_s": 42.840000000000096,
+        "minutes": 138.7721666666667,
+        "outage_reduction_pct": 44.70260223048408,
+        "false_alarms_per_min": 18.620448625024466,
+        "success_rate": 0.4081237911025145,
+        "missed_rate": 0.02127659574468085
+      }
+    },
+    "oracle_upper_bound": {
+      "threshold": 1.0,
+      "budget_met_on_val": true,
+      "test": {
+        "n_events": 517,
+        "n_success": 515,
+        "n_late": 0,
+        "n_missed": 2,
+        "n_censored": 0,
+        "n_triggers": 515,
+        "false_alarms": 0,
+        "reactive_outage_s": 77.4720000000013,
+        "proactive_outage_s": 0.30000000000000004,
+        "minutes": 138.7721666666667,
+        "outage_reduction_pct": 99.61276332094178,
+        "false_alarms_per_min": 0.0,
+        "success_rate": 0.9961315280464217,
+        "missed_rate": 0.0038684719535783366
+      }
+    },
+    "power_gru": {
+      "threshold": 0.16000000000000003,
+      "budget_met_on_val": true,
+      "test": {
+        "n_events": 517,
+        "n_success": 0,
+        "n_late": 0,
+        "n_missed": 517,
+        "n_censored": 0,
+        "n_triggers": 0,
+        "false_alarms": 0,
+        "reactive_outage_s": 77.4720000000013,
+        "proactive_outage_s": 77.4720000000013,
+        "minutes": 138.7721666666667,
+        "outage_reduction_pct": 0.0,
+        "false_alarms_per_min": 0.0,
+        "success_rate": 0.0,
+        "missed_rate": 1.0
+      }
+    },
+    "vision_gru": {
+      "threshold": 0.38,
+      "budget_met_on_val": true,
+      "test": {
+        "n_events": 517,
+        "n_success": 454,
+        "n_late": 0,
+        "n_missed": 63,
+        "n_censored": 0,
+        "n_triggers": 1045,
+        "false_alarms": 591,
+        "reactive_outage_s": 77.4720000000013,
+        "proactive_outage_s": 15.36000000000001,
+        "minutes": 138.7721666666667,
+        "outage_reduction_pct": 80.17348203221842,
+        "false_alarms_per_min": 4.258779077937097,
+        "success_rate": 0.8781431334622823,
+        "missed_rate": 0.1218568665377176
+      }
+    },
+    "full_concat_gru": {
+      "threshold": 0.3400000000000001,
+      "budget_met_on_val": true,
+      "test": {
+        "n_events": 517,
+        "n_success": 440,
+        "n_late": 0,
+        "n_missed": 77,
+        "n_censored": 0,
+        "n_triggers": 2014,
+        "false_alarms": 1574,
+        "reactive_outage_s": 77.4720000000013,
+        "proactive_outage_s": 27.29000000000002,
+        "minutes": 138.7721666666667,
+        "outage_reduction_pct": 64.77437009500262,
+        "false_alarms_per_min": 11.342332095893386,
+        "success_rate": 0.851063829787234,
+        "missed_rate": 0.14893617021276595
+      }
+    },
+    "full_gated_gru": {
+      "threshold": 0.38,
+      "budget_met_on_val": true,
+      "test": {
+        "n_events": 517,
+        "n_success": 441,
+        "n_late": 0,
+        "n_missed": 76,
+        "n_censored": 0,
+        "n_triggers": 1876,
+        "false_alarms": 1435,
+        "reactive_outage_s": 77.4720000000013,
+        "proactive_outage_s": 25.750000000000014,
+        "minutes": 138.7721666666667,
+        "outage_reduction_pct": 66.76218504750157,
+        "false_alarms_per_min": 10.340690316141684,
+        "success_rate": 0.8529980657640233,
+        "missed_rate": 0.1470019342359768
+      }
+    },
+    "full_transformer_gru": {
+      "threshold": 0.3600000000000001,
+      "budget_met_on_val": true,
+      "test": {
+        "n_events": 517,
+        "n_success": 447,
+        "n_late": 0,
+        "n_missed": 70,
+        "n_censored": 0,
+        "n_triggers": 2420,
+        "false_alarms": 1973,
+        "reactive_outage_s": 77.4720000000013,
+        "proactive_outage_s": 30.230000000000015,
+        "minutes": 138.7721666666667,
+        "outage_reduction_pct": 60.97945064023194,
+        "false_alarms_per_min": 14.217548427698635,
+        "success_rate": 0.8646034816247582,
+        "missed_rate": 0.13539651837524178
+      }
+    },
+    "full_transformer_ssm": {
+      "threshold": 0.32000000000000006,
+      "budget_met_on_val": true,
+      "test": {
+        "n_events": 517,
+        "n_success": 454,
+        "n_late": 0,
+        "n_missed": 63,
+        "n_censored": 0,
+        "n_triggers": 1446,
+        "false_alarms": 992,
+        "reactive_outage_s": 77.4720000000013,
+        "proactive_outage_s": 19.37000000000001,
+        "minutes": 138.7721666666667,
+        "outage_reduction_pct": 74.99741842214002,
+        "false_alarms_per_min": 7.14840752168122,
+        "success_rate": 0.8781431334622823,
+        "missed_rate": 0.1218568665377176
+      }
+    }
+  }
+}

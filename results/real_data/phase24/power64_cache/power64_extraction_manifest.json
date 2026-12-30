@@ -1,0 +1,75 @@
+{
+  "total_elapsed_s": 11.62,
+  "scenarios": [
+    {
+      "sid": 17,
+      "rows": 70000,
+      "cached": true,
+      "max_diff": 0.0
+    },
+    {
+      "sid": 18,
+      "rows": 120000,
+      "cached": true,
+      "max_diff": 0.0
+    },
+    {
+      "sid": 19,
+      "rows": 160000,
+      "cached": true,
+      "max_diff": 0.0
+    },
+    {
+      "sid": 20,
+      "rows": 64254,
+      "cached": true,
+      "max_diff": 0.0
+    },
+    {
+      "sid": 21,
+      "rows": 20000,
+      "cached": true,
+      "max_diff": 0.0
+    },
+    {
+      "sid": 24,
+      "mode": "zip",
+      "rows": 40000,
+      "valid_rows": 40000,
+      "nan_beam_fraction": 0.0025,
+      "max_diff_vs_interim_pwrmax": 0.0,
+      "elapsed_s": 8.97,
+      "cached": false
+    },
+    {
+      "sid": 25,
+      "rows": 78549,
+      "cached": true,
+      "max_diff": 0.0
+    },
+    {
+      "sid": 26,
+      "rows": 80000,
+      "cached": true,
+      "max_diff": 0.0
+    },
+    {
+      "sid": 27,
+      "rows": 100000,
+      "cached": true,
+      "max_diff": 0.0
+    },
+    {
+      "sid": 28,
+      "rows": 63824,
+      "cached": true,
+      "max_diff": 0.0
+    },
+    {
+      "sid": 29,
+      "rows": 100000,
+      "cached": true,
+      "max_diff": 0.0
+    }
+  ]
+}
