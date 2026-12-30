@@ -308,9 +308,6 @@ npm run preview  # Preview production bundle
 - **Kunala Neha Lakshmi** (`KunalaNehaLakshmi`)
 - **Ponugoti Sai Mahesh** (`PonugotiSaiMahesh`)
 - **Mutyala Aditya Ram** (`MutyalaAdityaRam`)
-
-*(Individual role labels are intentionally omitted because none are documented in repository metadata.)*
-
 ---
 
 ## References & Dataset Acknowledgement
