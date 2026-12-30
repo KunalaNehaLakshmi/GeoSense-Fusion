@@ -318,4 +318,3 @@ npm run preview  # Preview production bundle
 - **DeepSense6G Dataset:** Alkhateeb et al., *DeepSense 6G: A Large-Scale Real-World Multi-Modal Sensing and Communication Dataset*, Arizona State University Wireless Intelligence Lab — <https://www.deepsense6g.net/>. Users must register and comply with DeepSense6G terms of use before downloading or redistributing derived data.
 - **Proactive Vision/LiDAR Blockage Literature:** Charan & Alkhateeb (2022), *Computer Vision Aided Blockage Prediction in Real-World Millimeter Wave Systems*; Demirhan & Alkhateeb, *Radar-Aided Blockage Prediction* (<https://github.com/umut-demirhan/Radar-aided-blockage-prediction>).
 - **Perception & Tracking:** Ultralytics YOLOv8, ByteTrack, and DeepSORT.
-- **Repository License:** Pending team confirmation (no `LICENSE` file is included yet).
